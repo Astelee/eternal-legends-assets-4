@@ -1,0 +1,436 @@
+{
+    "t_s_turntablereward": [
+        {
+            "Hierarchy": 1,
+            "Id": 1,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 1,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 2,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 2,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 3,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 3,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 4,
+            "Random": 60,
+            "Reward": 2,
+            "Sort": 4,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 5,
+            "Random": 60,
+            "Reward": 2,
+            "Sort": 5,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 6,
+            "Random": 30,
+            "Reward": 3,
+            "Sort": 6,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 7,
+            "Random": 100,
+            "Reward": 2030102,
+            "Sort": 1,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 8,
+            "Random": 100,
+            "Reward": 2030102,
+            "Sort": 2,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 9,
+            "Random": 100,
+            "Reward": 2030102,
+            "Sort": 3,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 10,
+            "Random": 100,
+            "Reward": 2030102,
+            "Sort": 4,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 11,
+            "Random": 100,
+            "Reward": 2030102,
+            "Sort": 5,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 12,
+            "Random": 100,
+            "Reward": 2030102,
+            "Sort": 6,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 13,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 1,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 14,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 2,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 15,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 3,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 16,
+            "Random": 60,
+            "Reward": 200,
+            "Sort": 4,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 17,
+            "Random": 60,
+            "Reward": 200,
+            "Sort": 5,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 18,
+            "Random": 30,
+            "Reward": 300,
+            "Sort": 6,
+            "TurntableId": 1001
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 19,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 1,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 20,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 2,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 21,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 3,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 22,
+            "Random": 60,
+            "Reward": 2,
+            "Sort": 4,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 23,
+            "Random": 60,
+            "Reward": 2,
+            "Sort": 5,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 24,
+            "Random": 30,
+            "Reward": 3,
+            "Sort": 6,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 25,
+            "Random": 100,
+            "Reward": 2030202,
+            "Sort": 1,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 26,
+            "Random": 100,
+            "Reward": 2031003,
+            "Sort": 2,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 27,
+            "Random": 100,
+            "Reward": 2030202,
+            "Sort": 3,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 28,
+            "Random": 100,
+            "Reward": 2031003,
+            "Sort": 4,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 29,
+            "Random": 100,
+            "Reward": 2030202,
+            "Sort": 5,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 30,
+            "Random": 100,
+            "Reward": 2031003,
+            "Sort": 6,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 31,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 1,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 32,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 2,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 33,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 3,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 34,
+            "Random": 60,
+            "Reward": 200,
+            "Sort": 4,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 35,
+            "Random": 60,
+            "Reward": 200,
+            "Sort": 5,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 36,
+            "Random": 30,
+            "Reward": 300,
+            "Sort": 6,
+            "TurntableId": 1002
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 37,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 1,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 38,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 2,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 39,
+            "Random": 150,
+            "Reward": 1,
+            "Sort": 3,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 40,
+            "Random": 60,
+            "Reward": 2,
+            "Sort": 4,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 41,
+            "Random": 60,
+            "Reward": 2,
+            "Sort": 5,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 1,
+            "Id": 42,
+            "Random": 30,
+            "Reward": 3,
+            "Sort": 6,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 43,
+            "Random": 150,
+            "Reward": 3020010,
+            "Sort": 1,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 44,
+            "Random": 150,
+            "Reward": 3020010,
+            "Sort": 2,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 45,
+            "Random": 150,
+            "Reward": 3020010,
+            "Sort": 3,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 46,
+            "Random": 60,
+            "Reward": 3020011,
+            "Sort": 4,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 47,
+            "Random": 60,
+            "Reward": 3020011,
+            "Sort": 5,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 2,
+            "Id": 48,
+            "Random": 30,
+            "Reward": 3020012,
+            "Sort": 6,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 49,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 1,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 50,
+            "Random": 150,
+            "Reward": 200,
+            "Sort": 2,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 51,
+            "Random": 150,
+            "Reward": 100,
+            "Sort": 3,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 52,
+            "Random": 60,
+            "Reward": 200,
+            "Sort": 4,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 53,
+            "Random": 60,
+            "Reward": 200,
+            "Sort": 5,
+            "TurntableId": 1003
+        },
+        {
+            "Hierarchy": 3,
+            "Id": 54,
+            "Random": 30,
+            "Reward": 300,
+            "Sort": 6,
+            "TurntableId": 1003
+        }
+    ]
+}

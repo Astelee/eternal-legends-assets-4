@@ -1,0 +1,10 @@
+{
+    "t_s_dropmacro": [
+        {
+            "HourInterval": 1,
+            "Id": 1,
+            "ItemTemplateId": 1000,
+            "MaxCount": 1
+        }
+    ]
+}

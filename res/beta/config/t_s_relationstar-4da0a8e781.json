@@ -1,0 +1,100 @@
+{
+    "t_s_relationstar": [
+        {
+            "DayEnd": 19,
+            "DayStart": 21,
+            "Id": 1,
+            "MonthEnd": 4,
+            "MonthStart": 3,
+            "StarName": "白羊座"
+        },
+        {
+            "DayEnd": 20,
+            "DayStart": 20,
+            "Id": 2,
+            "MonthEnd": 5,
+            "MonthStart": 4,
+            "StarName": "金牛座"
+        },
+        {
+            "DayEnd": 21,
+            "DayStart": 21,
+            "Id": 3,
+            "MonthEnd": 6,
+            "MonthStart": 5,
+            "StarName": "双子座"
+        },
+        {
+            "DayEnd": 22,
+            "DayStart": 22,
+            "Id": 4,
+            "MonthEnd": 7,
+            "MonthStart": 6,
+            "StarName": "巨蟹座"
+        },
+        {
+            "DayEnd": 22,
+            "DayStart": 23,
+            "Id": 5,
+            "MonthEnd": 8,
+            "MonthStart": 7,
+            "StarName": "狮子座"
+        },
+        {
+            "DayEnd": 22,
+            "DayStart": 23,
+            "Id": 6,
+            "MonthEnd": 9,
+            "MonthStart": 8,
+            "StarName": "处女座"
+        },
+        {
+            "DayEnd": 23,
+            "DayStart": 23,
+            "Id": 7,
+            "MonthEnd": 10,
+            "MonthStart": 9,
+            "StarName": "天秤座"
+        },
+        {
+            "DayEnd": 22,
+            "DayStart": 24,
+            "Id": 8,
+            "MonthEnd": 11,
+            "MonthStart": 10,
+            "StarName": "天蝎座"
+        },
+        {
+            "DayEnd": 21,
+            "DayStart": 23,
+            "Id": 9,
+            "MonthEnd": 12,
+            "MonthStart": 11,
+            "StarName": "射手座"
+        },
+        {
+            "DayEnd": 19,
+            "DayStart": 22,
+            "Id": 10,
+            "MonthEnd": 1,
+            "MonthStart": 12,
+            "StarName": "摩羯座"
+        },
+        {
+            "DayEnd": 18,
+            "DayStart": 20,
+            "Id": 11,
+            "MonthEnd": 2,
+            "MonthStart": 1,
+            "StarName": "水瓶座"
+        },
+        {
+            "DayEnd": 20,
+            "DayStart": 19,
+            "Id": 12,
+            "MonthEnd": 3,
+            "MonthStart": 2,
+            "StarName": "双鱼座"
+        }
+    ]
+}

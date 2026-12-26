@@ -1,0 +1,193 @@
+{
+    "t_s_singlearenarewards": [
+        {
+            "Id": 1001,
+            "Property1": 1100,
+            "RewardItemCount1": 20000,
+            "RewardItemCount2": 0,
+            "RewardItemID1": -100,
+            "RewardItemID2": 0,
+            "Type": 1
+        },
+        {
+            "Id": 1002,
+            "Property1": 1200,
+            "RewardItemCount1": 40000,
+            "RewardItemCount2": 0,
+            "RewardItemID1": -100,
+            "RewardItemID2": 0,
+            "Type": 1
+        },
+        {
+            "Id": 1003,
+            "Property1": 1300,
+            "RewardItemCount1": 60000,
+            "RewardItemCount2": 0,
+            "RewardItemID1": -100,
+            "RewardItemID2": 0,
+            "Type": 1
+        },
+        {
+            "Id": 1004,
+            "Property1": 1400,
+            "RewardItemCount1": 80000,
+            "RewardItemCount2": 0,
+            "RewardItemID1": -100,
+            "RewardItemID2": 0,
+            "Type": 1
+        },
+        {
+            "Id": 1005,
+            "Property1": 1500,
+            "RewardItemCount1": 100000,
+            "RewardItemCount2": 0,
+            "RewardItemID1": -100,
+            "RewardItemID2": 0,
+            "Type": 1
+        },
+        {
+            "Id": 1006,
+            "Property1": 1700,
+            "RewardItemCount1": 150000,
+            "RewardItemCount2": 10,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1007,
+            "Property1": 1900,
+            "RewardItemCount1": 200000,
+            "RewardItemCount2": 20,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1008,
+            "Property1": 2100,
+            "RewardItemCount1": 250000,
+            "RewardItemCount2": 30,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1009,
+            "Property1": 2300,
+            "RewardItemCount1": 300000,
+            "RewardItemCount2": 40,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1010,
+            "Property1": 2500,
+            "RewardItemCount1": 350000,
+            "RewardItemCount2": 50,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1011,
+            "Property1": 2800,
+            "RewardItemCount1": 400000,
+            "RewardItemCount2": 60,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1012,
+            "Property1": 3100,
+            "RewardItemCount1": 450000,
+            "RewardItemCount2": 70,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1013,
+            "Property1": 3400,
+            "RewardItemCount1": 500000,
+            "RewardItemCount2": 80,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1014,
+            "Property1": 3700,
+            "RewardItemCount1": 550000,
+            "RewardItemCount2": 90,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1015,
+            "Property1": 4000,
+            "RewardItemCount1": 600000,
+            "RewardItemCount2": 100,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1016,
+            "Property1": 4500,
+            "RewardItemCount1": 650000,
+            "RewardItemCount2": 110,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 1017,
+            "Property1": 5000,
+            "RewardItemCount1": 700000,
+            "RewardItemCount2": 120,
+            "RewardItemID1": -100,
+            "RewardItemID2": 208001,
+            "Type": 1
+        },
+        {
+            "Id": 2001,
+            "Property1": 10,
+            "RewardItemCount1": 50,
+            "RewardItemCount2": 0,
+            "RewardItemID1": 208001,
+            "RewardItemID2": 0,
+            "Type": 2
+        },
+        {
+            "Id": 2002,
+            "Property1": 20,
+            "RewardItemCount1": 100,
+            "RewardItemCount2": 0,
+            "RewardItemID1": 208001,
+            "RewardItemID2": 0,
+            "Type": 2
+        },
+        {
+            "Id": 2003,
+            "Property1": 35,
+            "RewardItemCount1": 150,
+            "RewardItemCount2": 0,
+            "RewardItemID1": 208001,
+            "RewardItemID2": 0,
+            "Type": 2
+        },
+        {
+            "Id": 2004,
+            "Property1": 50,
+            "RewardItemCount1": 200,
+            "RewardItemCount2": 1,
+            "RewardItemID1": 208001,
+            "RewardItemID2": 2032201,
+            "Type": 2
+        }
+    ]
+}

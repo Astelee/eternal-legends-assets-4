@@ -1,0 +1,35 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Wartune Skeleton and Swimsuit Reference</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#17191d;color:#eee;font:14px Segoe UI,Arial,sans-serif}
+#title{position:fixed;z-index:3;top:12px;left:18px;background:#111d;padding:8px 12px;border-radius:5px}
+#compare{position:fixed;z-index:2;right:14px;top:52px;width:43vw;height:calc(100vh - 68px);object-fit:contain;background:#222}
+#info{position:fixed;z-index:3;left:18px;bottom:12px;background:#111d;padding:8px 12px;max-width:45vw;white-space:pre-wrap}
+canvas{position:absolute;inset:0 auto auto 0}
+</style>
+<div id="title">Original animated Laya skeleton · pose: stand</div>
+<img id="compare" src="/res/game/login/_swimsuit-option3-source.png" alt="Selected swimsuit reference">
+<div id="info">Loading the shipped skeleton and original atlas…</div>
+<script src="/libs/laya-14c709d9c8.core.js"></script>
+<script src="/libs/laya-1de38b3a2c.ani.js"></script>
+<script>
+window.DATA={status:'starting',errors:[]};const info=document.getElementById('info');
+addEventListener('error',e=>{DATA.errors.push(String(e.message||e.error));info.textContent='Error: '+DATA.errors.join('; ')});
+Laya.init(900,1050);Laya.stage.bgColor='#33343a';Laya.stage.scaleMode='showall';Laya.stage.alignH='left';Laya.stage.alignV='middle';
+const stageCanvas=Laya.Browser.mainCanvas.source;stageCanvas.style.width='55vw';stageCanvas.style.height='100vh';stageCanvas.style.objectFit='contain';stageCanvas.style.background='#33343a';
+function parse(texture,buffer){const t=new Laya.Templet();t.on(Laya.Event.ERROR,null,e=>{DATA.status='templet-error';info.textContent='Skeleton load error: '+String(e)});t.on(Laya.Event.COMPLETE,null,()=>{try{
+  const s=t.buildArmature(0);Laya.stage.addChild(s);s.play(0,true);s._createGraphics(0);
+  const bodySlots=s._boneSlotArray.filter(q=>/^juese_/.test(q.name)&&q.currDisplayData);
+  const measure=(slots)=>{const b={x0:Infinity,y0:Infinity,x1:-Infinity,y1:-Infinity};for(const slot of slots)slot.draw({drawSkin:m=>{for(let i=0;i<m.vertices.length;i+=2){b.x0=Math.min(b.x0,m.vertices[i]);b.x1=Math.max(b.x1,m.vertices[i]);b.y0=Math.min(b.y0,m.vertices[i+1]);b.y1=Math.max(b.y1,m.vertices[i+1])}},drawTexture:(tex,x,y,w,h,m)=>{if(!m)return;for(const [px,py] of [[x,y],[x+w,y],[x+w,y+h],[x,y+h]]){const xx=m.a*px+m.c*py+m.tx,yy=m.b*px+m.d*py+m.ty;b.x0=Math.min(b.x0,xx);b.x1=Math.max(b.x1,xx);b.y0=Math.min(b.y0,yy);b.y1=Math.max(b.y1,yy)}}},s._boneMatrixArray,true);return b};
+  const coreSlots=bodySlots.filter(q=>!/^juese_yifu/.test(q.name)),clothSlots=bodySlots.filter(q=>/^juese_yifu/.test(q.name));
+  const measureAll=()=>({all:measure(bodySlots),core:measure(coreSlots),cloth:measure(clothSlots)});
+  let b=measure(bodySlots);if(!(b.x1>b.x0&&b.y1>b.y0))throw new Error('Could not measure vanilla character meshes');
+  const fit=Math.min(0.85,800/(b.x1-b.x0),940/(b.y1-b.y0));s.scale(fit,fit);s.pos(450-((b.x0+b.x1)/2)*fit,525-((b.y0+b.y1)/2)*fit);
+  DATA.status='complete';DATA.animation=t.getAniNameByIndex(0);DATA.durationMs=t.getAniDuration(0);DATA.visibleSlotCount=s._boneSlotArray.length;DATA.characterSlotCount=bodySlots.length;DATA.textureSize=[texture.width,texture.height];DATA.referenceLoaded=document.getElementById('compare').naturalWidth>0;
+  const samples={all:[],core:[],cloth:[]};const started=performance.now();const sampler=setInterval(()=>{for(const [kind,q] of Object.entries(measureAll()))if(q.x1>q.x0&&q.y1>q.y0)samples[kind].push({t:Math.round(performance.now()-started),cx:(q.x0+q.x1)/2,cy:(q.y0+q.y1)/2,w:q.x1-q.x0,h:q.y1-q.y0});if(performance.now()-started>=DATA.durationMs+150){clearInterval(sampler);const summary=rows=>{const min=k=>Math.min(...rows.map(v=>v[k])),max=k=>Math.max(...rows.map(v=>v[k]));return{samples:rows.length,center:[+(min('cx')).toFixed(1),+(max('cx')).toFixed(1),+(min('cy')).toFixed(1),+(max('cy')).toFixed(1)],size:[+(min('w')).toFixed(1),+(max('w')).toFixed(1),+(min('h')).toFixed(1),+(max('h')).toFixed(1)]}};DATA.scan={all:summary(samples.all),core:summary(samples.core),cloth:summary(samples.cloth)};renderInfo()}},100);
+  function renderInfo(){if(!DATA.scan){info.textContent=`Vanilla ${DATA.animation} · ${Math.round(DATA.durationMs)} ms · ${DATA.characterSlotCount} character slots / ${DATA.visibleSlotCount} total\nMeasuring the complete stand loop and separating body motion from dress motion…`;return}const range=s=>`${(s.center[1]-s.center[0]).toFixed(1)}×${(s.center[3]-s.center[2]).toFixed(1)} center / ${(s.size[1]-s.size[0]).toFixed(1)}×${(s.size[3]-s.size[2]).toFixed(1)} bounds`;info.textContent=`Vanilla ${DATA.animation} loop: ${Math.round(DATA.durationMs)} ms · ${DATA.characterSlotCount} character slots / ${DATA.visibleSlotCount} total\nOne-loop scan (${DATA.scan.all.samples} samples): full ${range(DATA.scan.all)}; body+hair ${range(DATA.scan.core)}; clothes ${range(DATA.scan.cloth)}.`}
+  renderInfo();
+}catch(e){DATA.status='runtime-error';info.textContent='Render error: '+(e.stack||String(e))}});t.parseData(texture,buffer)}
+Promise.all([fetch('/res/game/login/skeleton_png-02f84c0932.sk').then(r=>r.arrayBuffer()),new Promise((resolve,reject)=>Laya.loader.load('/res/game/login/skeleton-92e435d7bd.png',Laya.Handler.create(null,resolve),null,Laya.Loader.IMAGE))]).then(([buffer,texture])=>parse(texture,buffer)).catch(e=>{DATA.status='load-error';info.textContent='Asset load error: '+String(e)});
+</script>

@@ -1,0 +1,724 @@
+{
+    "t_s_petequipstrengthen": [
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 1,
+            "TemplateId": 1
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 2,
+            "TemplateId": 2
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 3,
+            "TemplateId": 3
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 4,
+            "TemplateId": 4
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 5,
+            "TemplateId": 5
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 6,
+            "TemplateId": 6
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 7,
+            "TemplateId": 7
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 8,
+            "TemplateId": 8
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 9,
+            "TemplateId": 9
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 50000,
+            "StrengthenGrow": 10,
+            "TemplateId": 10
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 11,
+            "TemplateId": 11
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 12,
+            "TemplateId": 12
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 13,
+            "TemplateId": 13
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 14,
+            "TemplateId": 14
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 15,
+            "TemplateId": 15
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 16,
+            "TemplateId": 16
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 17,
+            "TemplateId": 17
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 18,
+            "TemplateId": 18
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 19,
+            "TemplateId": 19
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 100,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 75000,
+            "StrengthenGrow": 20,
+            "TemplateId": 20
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 21,
+            "TemplateId": 21
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 22,
+            "TemplateId": 22
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 23,
+            "TemplateId": 23
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 24,
+            "TemplateId": 24
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 25,
+            "TemplateId": 25
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 26,
+            "TemplateId": 26
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 27,
+            "TemplateId": 27
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 28,
+            "TemplateId": 28
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 29,
+            "TemplateId": 29
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 100000,
+            "StrengthenGrow": 30,
+            "TemplateId": 30
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 31,
+            "TemplateId": 31
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 32,
+            "TemplateId": 32
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 33,
+            "TemplateId": 33
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 34,
+            "TemplateId": 34
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 35,
+            "TemplateId": 35
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 36,
+            "TemplateId": 36
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 37,
+            "TemplateId": 37
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 38,
+            "TemplateId": 38
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 39,
+            "TemplateId": 39
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 90,
+            "StrengthenConsume": 100,
+            "StrengthenGold": 125000,
+            "StrengthenGrow": 40,
+            "TemplateId": 40
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 41,
+            "TemplateId": 41
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 42,
+            "TemplateId": 42
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 43,
+            "TemplateId": 43
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 44,
+            "TemplateId": 44
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 45,
+            "TemplateId": 45
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 46,
+            "TemplateId": 46
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 47,
+            "TemplateId": 47
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 48,
+            "TemplateId": 48
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 49,
+            "TemplateId": 49
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 300,
+            "StrengthenGold": 200000,
+            "StrengthenGrow": 50,
+            "TemplateId": 50
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 51,
+            "TemplateId": 51
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 52,
+            "TemplateId": 52
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 53,
+            "TemplateId": 53
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 54,
+            "TemplateId": 54
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 55,
+            "TemplateId": 55
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 56,
+            "TemplateId": 56
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 57,
+            "TemplateId": 57
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 58,
+            "TemplateId": 58
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 59,
+            "TemplateId": 59
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 80,
+            "StrengthenConsume": 500,
+            "StrengthenGold": 250000,
+            "StrengthenGrow": 60,
+            "TemplateId": 60
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 61,
+            "TemplateId": 61
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 62,
+            "TemplateId": 62
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 63,
+            "TemplateId": 63
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 64,
+            "TemplateId": 64
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 65,
+            "TemplateId": 65
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 66,
+            "TemplateId": 66
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 67,
+            "TemplateId": 67
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 68,
+            "TemplateId": 68
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 69,
+            "TemplateId": 69
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 800,
+            "StrengthenGold": 300000,
+            "StrengthenGrow": 70,
+            "TemplateId": 70
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 71,
+            "TemplateId": 71
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 72,
+            "TemplateId": 72
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 73,
+            "TemplateId": 73
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 74,
+            "TemplateId": 74
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 75,
+            "TemplateId": 75
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 76,
+            "TemplateId": 76
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 77,
+            "TemplateId": 77
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 78,
+            "TemplateId": 78
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 79,
+            "TemplateId": 79
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1000,
+            "StrengthenGold": 400000,
+            "StrengthenGrow": 80,
+            "TemplateId": 80
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 81,
+            "TemplateId": 81
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 82,
+            "TemplateId": 82
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 83,
+            "TemplateId": 83
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 84,
+            "TemplateId": 84
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 85,
+            "TemplateId": 85
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 86,
+            "TemplateId": 86
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 87,
+            "TemplateId": 87
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 88,
+            "TemplateId": 88
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 89,
+            "TemplateId": 89
+        },
+        {
+            "Probability": 10000,
+            "Resolveadd": 70,
+            "StrengthenConsume": 1200,
+            "StrengthenGold": 500000,
+            "StrengthenGrow": 90,
+            "TemplateId": 90
+        }
+    ]
+}

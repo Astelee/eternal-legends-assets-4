@@ -1,0 +1,1072 @@
+{
+    "t_s_petequipattr": [
+        {
+            "AttributeId": 10,
+            "BaseValue": "660,880",
+            "StrengthenGrow": 72,
+            "TemplateId": 1
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "165,220",
+            "StrengthenGrow": 14,
+            "TemplateId": 2
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "165,220",
+            "StrengthenGrow": 14,
+            "TemplateId": 3
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "165,220",
+            "StrengthenGrow": 14,
+            "TemplateId": 4
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "165,220",
+            "StrengthenGrow": 14,
+            "TemplateId": 5
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "33,44",
+            "StrengthenGrow": 3,
+            "TemplateId": 6
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "33,44",
+            "StrengthenGrow": 3,
+            "TemplateId": 7
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "33,44",
+            "StrengthenGrow": 3,
+            "TemplateId": 8
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "33,44",
+            "StrengthenGrow": 3,
+            "TemplateId": 9
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "845,1065",
+            "StrengthenGrow": 105,
+            "TemplateId": 10
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "211,277",
+            "StrengthenGrow": 21,
+            "TemplateId": 11
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "211,277",
+            "StrengthenGrow": 21,
+            "TemplateId": 12
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "211,277",
+            "StrengthenGrow": 21,
+            "TemplateId": 13
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "211,277",
+            "StrengthenGrow": 21,
+            "TemplateId": 14
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "43,54",
+            "StrengthenGrow": 4,
+            "TemplateId": 15
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "43,54",
+            "StrengthenGrow": 4,
+            "TemplateId": 16
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "43,54",
+            "StrengthenGrow": 4,
+            "TemplateId": 17
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "43,54",
+            "StrengthenGrow": 4,
+            "TemplateId": 18
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "1175,1395",
+            "StrengthenGrow": 138,
+            "TemplateId": 19
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "294,371",
+            "StrengthenGrow": 28,
+            "TemplateId": 20
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "294,371",
+            "StrengthenGrow": 28,
+            "TemplateId": 21
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "294,371",
+            "StrengthenGrow": 28,
+            "TemplateId": 22
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "294,371",
+            "StrengthenGrow": 28,
+            "TemplateId": 23
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "59,70",
+            "StrengthenGrow": 7,
+            "TemplateId": 24
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "59,70",
+            "StrengthenGrow": 7,
+            "TemplateId": 25
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "59,70",
+            "StrengthenGrow": 7,
+            "TemplateId": 26
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "59,70",
+            "StrengthenGrow": 7,
+            "TemplateId": 27
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "1649,1879",
+            "StrengthenGrow": 204,
+            "TemplateId": 28
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "413,505",
+            "StrengthenGrow": 41,
+            "TemplateId": 29
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "413,505",
+            "StrengthenGrow": 41,
+            "TemplateId": 30
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "413,505",
+            "StrengthenGrow": 41,
+            "TemplateId": 31
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "413,505",
+            "StrengthenGrow": 41,
+            "TemplateId": 32
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "83,94",
+            "StrengthenGrow": 10,
+            "TemplateId": 33
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "83,94",
+            "StrengthenGrow": 10,
+            "TemplateId": 34
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "83,94",
+            "StrengthenGrow": 10,
+            "TemplateId": 35
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "83,94",
+            "StrengthenGrow": 10,
+            "TemplateId": 36
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "2102,2342",
+            "StrengthenGrow": 314,
+            "TemplateId": 46
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "526,634",
+            "StrengthenGrow": 63,
+            "TemplateId": 47
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "526,634",
+            "StrengthenGrow": 63,
+            "TemplateId": 48
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "526,634",
+            "StrengthenGrow": 63,
+            "TemplateId": 49
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "526,634",
+            "StrengthenGrow": 63,
+            "TemplateId": 50
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "106,118",
+            "StrengthenGrow": 13,
+            "TemplateId": 51
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "106,118",
+            "StrengthenGrow": 13,
+            "TemplateId": 52
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "106,118",
+            "StrengthenGrow": 13,
+            "TemplateId": 53
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "106,118",
+            "StrengthenGrow": 13,
+            "TemplateId": 54
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "88,308",
+            "StrengthenGrow": 308,
+            "TemplateId": 55
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "22,33",
+            "StrengthenGrow": 33,
+            "TemplateId": 56
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "22,33",
+            "StrengthenGrow": 33,
+            "TemplateId": 57
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "22,33",
+            "StrengthenGrow": 33,
+            "TemplateId": 58
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "22,33",
+            "StrengthenGrow": 33,
+            "TemplateId": 59
+        },
+        {
+            "AttributeId": 14,
+            "BaseValue": "3,7",
+            "StrengthenGrow": 7,
+            "TemplateId": 60
+        },
+        {
+            "AttributeId": 15,
+            "BaseValue": "3,7",
+            "StrengthenGrow": 7,
+            "TemplateId": 61
+        },
+        {
+            "AttributeId": 16,
+            "BaseValue": "3,7",
+            "StrengthenGrow": 7,
+            "TemplateId": 62
+        },
+        {
+            "AttributeId": 17,
+            "BaseValue": "3,7",
+            "StrengthenGrow": 7,
+            "TemplateId": 63
+        },
+        {
+            "AttributeId": 18,
+            "BaseValue": "3,7",
+            "StrengthenGrow": 7,
+            "TemplateId": 64
+        },
+        {
+            "AttributeId": 19,
+            "BaseValue": "3,7",
+            "StrengthenGrow": 7,
+            "TemplateId": 65
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "113,333",
+            "StrengthenGrow": 333,
+            "TemplateId": 66
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "29,48",
+            "StrengthenGrow": 48,
+            "TemplateId": 67
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "29,48",
+            "StrengthenGrow": 48,
+            "TemplateId": 68
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "29,48",
+            "StrengthenGrow": 48,
+            "TemplateId": 69
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "29,48",
+            "StrengthenGrow": 48,
+            "TemplateId": 70
+        },
+        {
+            "AttributeId": 14,
+            "BaseValue": "4,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 71
+        },
+        {
+            "AttributeId": 15,
+            "BaseValue": "4,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 72
+        },
+        {
+            "AttributeId": 16,
+            "BaseValue": "4,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 73
+        },
+        {
+            "AttributeId": 17,
+            "BaseValue": "4,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 74
+        },
+        {
+            "AttributeId": 18,
+            "BaseValue": "4,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 75
+        },
+        {
+            "AttributeId": 19,
+            "BaseValue": "4,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 76
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "157,377",
+            "StrengthenGrow": 377,
+            "TemplateId": 77
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "40,68",
+            "StrengthenGrow": 68,
+            "TemplateId": 78
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "40,68",
+            "StrengthenGrow": 68,
+            "TemplateId": 79
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "40,68",
+            "StrengthenGrow": 68,
+            "TemplateId": 80
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "40,68",
+            "StrengthenGrow": 68,
+            "TemplateId": 81
+        },
+        {
+            "AttributeId": 14,
+            "BaseValue": "7,10",
+            "StrengthenGrow": 10,
+            "TemplateId": 82
+        },
+        {
+            "AttributeId": 15,
+            "BaseValue": "7,10",
+            "StrengthenGrow": 10,
+            "TemplateId": 83
+        },
+        {
+            "AttributeId": 16,
+            "BaseValue": "7,10",
+            "StrengthenGrow": 10,
+            "TemplateId": 84
+        },
+        {
+            "AttributeId": 17,
+            "BaseValue": "7,10",
+            "StrengthenGrow": 10,
+            "TemplateId": 85
+        },
+        {
+            "AttributeId": 18,
+            "BaseValue": "7,10",
+            "StrengthenGrow": 10,
+            "TemplateId": 86
+        },
+        {
+            "AttributeId": 19,
+            "BaseValue": "7,10",
+            "StrengthenGrow": 10,
+            "TemplateId": 87
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "221,451",
+            "StrengthenGrow": 431,
+            "TemplateId": 88
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "55,101",
+            "StrengthenGrow": 97,
+            "TemplateId": 89
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "55,101",
+            "StrengthenGrow": 97,
+            "TemplateId": 90
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "55,101",
+            "StrengthenGrow": 97,
+            "TemplateId": 91
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "55,101",
+            "StrengthenGrow": 97,
+            "TemplateId": 92
+        },
+        {
+            "AttributeId": 14,
+            "BaseValue": "10,14",
+            "StrengthenGrow": 13,
+            "TemplateId": 93
+        },
+        {
+            "AttributeId": 15,
+            "BaseValue": "10,14",
+            "StrengthenGrow": 13,
+            "TemplateId": 94
+        },
+        {
+            "AttributeId": 16,
+            "BaseValue": "10,14",
+            "StrengthenGrow": 13,
+            "TemplateId": 95
+        },
+        {
+            "AttributeId": 17,
+            "BaseValue": "10,14",
+            "StrengthenGrow": 13,
+            "TemplateId": 96
+        },
+        {
+            "AttributeId": 18,
+            "BaseValue": "10,14",
+            "StrengthenGrow": 13,
+            "TemplateId": 97
+        },
+        {
+            "AttributeId": 19,
+            "BaseValue": "10,14",
+            "StrengthenGrow": 13,
+            "TemplateId": 98
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "281,521",
+            "StrengthenGrow": 477,
+            "TemplateId": 99
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "71,131",
+            "StrengthenGrow": 120,
+            "TemplateId": 100
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "71,131",
+            "StrengthenGrow": 120,
+            "TemplateId": 101
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "71,131",
+            "StrengthenGrow": 120,
+            "TemplateId": 102
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "71,131",
+            "StrengthenGrow": 120,
+            "TemplateId": 103
+        },
+        {
+            "AttributeId": 14,
+            "BaseValue": "14,18",
+            "StrengthenGrow": 17,
+            "TemplateId": 104
+        },
+        {
+            "AttributeId": 15,
+            "BaseValue": "14,18",
+            "StrengthenGrow": 17,
+            "TemplateId": 105
+        },
+        {
+            "AttributeId": 16,
+            "BaseValue": "14,18",
+            "StrengthenGrow": 17,
+            "TemplateId": 106
+        },
+        {
+            "AttributeId": 17,
+            "BaseValue": "14,18",
+            "StrengthenGrow": 17,
+            "TemplateId": 107
+        },
+        {
+            "AttributeId": 18,
+            "BaseValue": "14,18",
+            "StrengthenGrow": 17,
+            "TemplateId": 108
+        },
+        {
+            "AttributeId": 19,
+            "BaseValue": "14,18",
+            "StrengthenGrow": 17,
+            "TemplateId": 109
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "24,24",
+            "StrengthenGrow": 2,
+            "TemplateId": 10101
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "32,32",
+            "StrengthenGrow": 3,
+            "TemplateId": 10102
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "44,44",
+            "StrengthenGrow": 4,
+            "TemplateId": 10103
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 5,
+            "TemplateId": 10104
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "68,68",
+            "StrengthenGrow": 6,
+            "TemplateId": 10105
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "80,80",
+            "StrengthenGrow": 8,
+            "TemplateId": 10106
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "24,24",
+            "StrengthenGrow": 2,
+            "TemplateId": 10201
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "32,32",
+            "StrengthenGrow": 3,
+            "TemplateId": 10202
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "44,44",
+            "StrengthenGrow": 4,
+            "TemplateId": 10203
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 5,
+            "TemplateId": 10204
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "68,68",
+            "StrengthenGrow": 6,
+            "TemplateId": 10205
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "80,80",
+            "StrengthenGrow": 8,
+            "TemplateId": 10206
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "24,24",
+            "StrengthenGrow": 2,
+            "TemplateId": 10301
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "32,32",
+            "StrengthenGrow": 3,
+            "TemplateId": 10302
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "44,44",
+            "StrengthenGrow": 4,
+            "TemplateId": 10303
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 5,
+            "TemplateId": 10304
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "68,68",
+            "StrengthenGrow": 6,
+            "TemplateId": 10305
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "80,80",
+            "StrengthenGrow": 8,
+            "TemplateId": 10306
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "24,24",
+            "StrengthenGrow": 2,
+            "TemplateId": 10401
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "32,32",
+            "StrengthenGrow": 3,
+            "TemplateId": 10402
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "44,44",
+            "StrengthenGrow": 4,
+            "TemplateId": 10403
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 5,
+            "TemplateId": 10404
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "68,68",
+            "StrengthenGrow": 6,
+            "TemplateId": 10405
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "80,80",
+            "StrengthenGrow": 8,
+            "TemplateId": 10406
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "6,6",
+            "StrengthenGrow": 6,
+            "TemplateId": 20101
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "8,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 20102
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "11,11",
+            "StrengthenGrow": 11,
+            "TemplateId": 20103
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "14,14",
+            "StrengthenGrow": 14,
+            "TemplateId": 20104
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "17,17",
+            "StrengthenGrow": 17,
+            "TemplateId": 20105
+        },
+        {
+            "AttributeId": 1,
+            "BaseValue": "20,20",
+            "StrengthenGrow": 20,
+            "TemplateId": 20106
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "6,6",
+            "StrengthenGrow": 6,
+            "TemplateId": 20201
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "8,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 20202
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "11,11",
+            "StrengthenGrow": 11,
+            "TemplateId": 20203
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "14,14",
+            "StrengthenGrow": 14,
+            "TemplateId": 20204
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "17,17",
+            "StrengthenGrow": 17,
+            "TemplateId": 20205
+        },
+        {
+            "AttributeId": 2,
+            "BaseValue": "20,20",
+            "StrengthenGrow": 20,
+            "TemplateId": 20206
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "6,6",
+            "StrengthenGrow": 6,
+            "TemplateId": 20301
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "8,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 20302
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "11,11",
+            "StrengthenGrow": 11,
+            "TemplateId": 20303
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "14,14",
+            "StrengthenGrow": 14,
+            "TemplateId": 20304
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "17,17",
+            "StrengthenGrow": 17,
+            "TemplateId": 20305
+        },
+        {
+            "AttributeId": 3,
+            "BaseValue": "20,20",
+            "StrengthenGrow": 20,
+            "TemplateId": 20306
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "6,6",
+            "StrengthenGrow": 6,
+            "TemplateId": 20401
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "8,8",
+            "StrengthenGrow": 8,
+            "TemplateId": 20402
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "11,11",
+            "StrengthenGrow": 11,
+            "TemplateId": 20403
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "14,14",
+            "StrengthenGrow": 14,
+            "TemplateId": 20404
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "17,17",
+            "StrengthenGrow": 17,
+            "TemplateId": 20405
+        },
+        {
+            "AttributeId": 4,
+            "BaseValue": "20,20",
+            "StrengthenGrow": 20,
+            "TemplateId": 20406
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "30,30",
+            "StrengthenGrow": 30,
+            "TemplateId": 20601
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 56,
+            "TemplateId": 20602
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "110,110",
+            "StrengthenGrow": 110,
+            "TemplateId": 20603
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "182,182",
+            "StrengthenGrow": 182,
+            "TemplateId": 20604
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "289,289",
+            "StrengthenGrow": 289,
+            "TemplateId": 20605
+        },
+        {
+            "AttributeId": 6,
+            "BaseValue": "340,340",
+            "StrengthenGrow": 340,
+            "TemplateId": 20606
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "30,30",
+            "StrengthenGrow": 30,
+            "TemplateId": 20701
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 56,
+            "TemplateId": 20702
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "110,110",
+            "StrengthenGrow": 110,
+            "TemplateId": 20703
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "182,182",
+            "StrengthenGrow": 182,
+            "TemplateId": 20704
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "289,289",
+            "StrengthenGrow": 289,
+            "TemplateId": 20705
+        },
+        {
+            "AttributeId": 7,
+            "BaseValue": "340,340",
+            "StrengthenGrow": 340,
+            "TemplateId": 20706
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "30,30",
+            "StrengthenGrow": 30,
+            "TemplateId": 20801
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 56,
+            "TemplateId": 20802
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "110,110",
+            "StrengthenGrow": 110,
+            "TemplateId": 20803
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "182,182",
+            "StrengthenGrow": 182,
+            "TemplateId": 20804
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "289,289",
+            "StrengthenGrow": 289,
+            "TemplateId": 20805
+        },
+        {
+            "AttributeId": 8,
+            "BaseValue": "340,340",
+            "StrengthenGrow": 340,
+            "TemplateId": 20806
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "30,30",
+            "StrengthenGrow": 30,
+            "TemplateId": 20901
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "56,56",
+            "StrengthenGrow": 56,
+            "TemplateId": 20902
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "110,110",
+            "StrengthenGrow": 110,
+            "TemplateId": 20903
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "182,182",
+            "StrengthenGrow": 182,
+            "TemplateId": 20904
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "289,289",
+            "StrengthenGrow": 289,
+            "TemplateId": 20905
+        },
+        {
+            "AttributeId": 9,
+            "BaseValue": "340,340",
+            "StrengthenGrow": 340,
+            "TemplateId": 20906
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "120,120",
+            "StrengthenGrow": 120,
+            "TemplateId": 21001
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "224,224",
+            "StrengthenGrow": 224,
+            "TemplateId": 21002
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "440,440",
+            "StrengthenGrow": 440,
+            "TemplateId": 21003
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "728,728",
+            "StrengthenGrow": 728,
+            "TemplateId": 21004
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "1156,1156",
+            "StrengthenGrow": 1156,
+            "TemplateId": 21005
+        },
+        {
+            "AttributeId": 10,
+            "BaseValue": "1360,1360",
+            "StrengthenGrow": 1360,
+            "TemplateId": 21006
+        }
+    ]
+}

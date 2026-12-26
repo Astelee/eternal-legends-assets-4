@@ -1,0 +1,1648 @@
+{
+    "t_s_itempricelimit": [
+        {
+            "Id": 1001,
+            "ItemId": 1201020,
+            "MaxPrice": 300,
+            "MinPrice": 50
+        },
+        {
+            "Id": 1002,
+            "ItemId": 1201021,
+            "MaxPrice": 300,
+            "MinPrice": 50
+        },
+        {
+            "Id": 1003,
+            "ItemId": 1201022,
+            "MaxPrice": 300,
+            "MinPrice": 50
+        },
+        {
+            "Id": 1004,
+            "ItemId": 1201025,
+            "MaxPrice": 300,
+            "MinPrice": 50
+        },
+        {
+            "Id": 1005,
+            "ItemId": 1201026,
+            "MaxPrice": 300,
+            "MinPrice": 50
+        },
+        {
+            "Id": 1006,
+            "ItemId": 1201027,
+            "MaxPrice": 300,
+            "MinPrice": 50
+        },
+        {
+            "Id": 1007,
+            "ItemId": 1202020,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 1008,
+            "ItemId": 1202021,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 1009,
+            "ItemId": 1202022,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 1010,
+            "ItemId": 1202025,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 1011,
+            "ItemId": 1202026,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 1012,
+            "ItemId": 1202027,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 1013,
+            "ItemId": 1203020,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1014,
+            "ItemId": 1203021,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1015,
+            "ItemId": 1203022,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1016,
+            "ItemId": 1203025,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1017,
+            "ItemId": 1203026,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1018,
+            "ItemId": 1203027,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1019,
+            "ItemId": 1203031,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1020,
+            "ItemId": 1203032,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1021,
+            "ItemId": 1203033,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1022,
+            "ItemId": 1203036,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1023,
+            "ItemId": 1203037,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1024,
+            "ItemId": 1203038,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1025,
+            "ItemId": 1203520,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1026,
+            "ItemId": 1203521,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1027,
+            "ItemId": 1203522,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1028,
+            "ItemId": 1203525,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1029,
+            "ItemId": 1203526,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1030,
+            "ItemId": 1203527,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1031,
+            "ItemId": 1203531,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1032,
+            "ItemId": 1203532,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1033,
+            "ItemId": 1203533,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1034,
+            "ItemId": 1203536,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1035,
+            "ItemId": 1203537,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1036,
+            "ItemId": 1203538,
+            "MaxPrice": 2000,
+            "MinPrice": 300
+        },
+        {
+            "Id": 1037,
+            "ItemId": 1204020,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1038,
+            "ItemId": 1204021,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1039,
+            "ItemId": 1204022,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1040,
+            "ItemId": 1204025,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1041,
+            "ItemId": 1204026,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1042,
+            "ItemId": 1204027,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1043,
+            "ItemId": 1204031,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1044,
+            "ItemId": 1204032,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1045,
+            "ItemId": 1204033,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1046,
+            "ItemId": 1204036,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1047,
+            "ItemId": 1204037,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1048,
+            "ItemId": 1204038,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1049,
+            "ItemId": 1204520,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1050,
+            "ItemId": 1204521,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1051,
+            "ItemId": 1204522,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1052,
+            "ItemId": 1204525,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1053,
+            "ItemId": 1204526,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1054,
+            "ItemId": 1204527,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1055,
+            "ItemId": 1204531,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1056,
+            "ItemId": 1204532,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1057,
+            "ItemId": 1204533,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1058,
+            "ItemId": 1204536,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1059,
+            "ItemId": 1204537,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1060,
+            "ItemId": 1204538,
+            "MaxPrice": 5000,
+            "MinPrice": 800
+        },
+        {
+            "Id": 1061,
+            "ItemId": 1205020,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1062,
+            "ItemId": 1205021,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1063,
+            "ItemId": 1205022,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1064,
+            "ItemId": 1205025,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1065,
+            "ItemId": 1205026,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1066,
+            "ItemId": 1205027,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1067,
+            "ItemId": 1205031,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1068,
+            "ItemId": 1205032,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1069,
+            "ItemId": 1205033,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1070,
+            "ItemId": 1205036,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1071,
+            "ItemId": 1205037,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1072,
+            "ItemId": 1205038,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1073,
+            "ItemId": 1205044,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1074,
+            "ItemId": 1205049,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1075,
+            "ItemId": 1205320,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1076,
+            "ItemId": 1205321,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1077,
+            "ItemId": 1205322,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1078,
+            "ItemId": 1205325,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1079,
+            "ItemId": 1205326,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1080,
+            "ItemId": 1205327,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1081,
+            "ItemId": 1205331,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1082,
+            "ItemId": 1205332,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1083,
+            "ItemId": 1205333,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1084,
+            "ItemId": 1205336,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1085,
+            "ItemId": 1205337,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1086,
+            "ItemId": 1205338,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1087,
+            "ItemId": 1205344,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1088,
+            "ItemId": 1205349,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1089,
+            "ItemId": 1205620,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1090,
+            "ItemId": 1205621,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1091,
+            "ItemId": 1205622,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1092,
+            "ItemId": 1205625,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1093,
+            "ItemId": 1205626,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1094,
+            "ItemId": 1205627,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1095,
+            "ItemId": 1205631,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1096,
+            "ItemId": 1205632,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1097,
+            "ItemId": 1205633,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1098,
+            "ItemId": 1205636,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1099,
+            "ItemId": 1205637,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1100,
+            "ItemId": 1205638,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1101,
+            "ItemId": 1205644,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1102,
+            "ItemId": 1205649,
+            "MaxPrice": 12000,
+            "MinPrice": 2000
+        },
+        {
+            "Id": 1103,
+            "ItemId": 1206020,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1104,
+            "ItemId": 1206021,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1105,
+            "ItemId": 1206022,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1106,
+            "ItemId": 1206025,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1107,
+            "ItemId": 1206026,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1108,
+            "ItemId": 1206027,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1109,
+            "ItemId": 1206031,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1110,
+            "ItemId": 1206032,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1111,
+            "ItemId": 1206033,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1112,
+            "ItemId": 1206036,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1113,
+            "ItemId": 1206037,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1114,
+            "ItemId": 1206038,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1115,
+            "ItemId": 1206044,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1116,
+            "ItemId": 1206049,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1117,
+            "ItemId": 1206320,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1118,
+            "ItemId": 1206321,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1119,
+            "ItemId": 1206322,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1120,
+            "ItemId": 1206325,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1121,
+            "ItemId": 1206326,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1122,
+            "ItemId": 1206327,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1123,
+            "ItemId": 1206331,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1124,
+            "ItemId": 1206332,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1125,
+            "ItemId": 1206333,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1126,
+            "ItemId": 1206336,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1127,
+            "ItemId": 1206337,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1128,
+            "ItemId": 1206338,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1129,
+            "ItemId": 1206344,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1130,
+            "ItemId": 1206349,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1131,
+            "ItemId": 1206620,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1132,
+            "ItemId": 1206621,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1133,
+            "ItemId": 1206622,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1134,
+            "ItemId": 1206625,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1135,
+            "ItemId": 1206626,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1136,
+            "ItemId": 1206627,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1137,
+            "ItemId": 1206631,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1138,
+            "ItemId": 1206632,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1139,
+            "ItemId": 1206633,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1140,
+            "ItemId": 1206636,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1141,
+            "ItemId": 1206637,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1142,
+            "ItemId": 1206638,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1143,
+            "ItemId": 1206644,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1144,
+            "ItemId": 1206649,
+            "MaxPrice": 40000,
+            "MinPrice": 7000
+        },
+        {
+            "Id": 1145,
+            "ItemId": 1207020,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1146,
+            "ItemId": 1207021,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1147,
+            "ItemId": 1207022,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1148,
+            "ItemId": 1207025,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1149,
+            "ItemId": 1207026,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1150,
+            "ItemId": 1207027,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1151,
+            "ItemId": 1207031,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1152,
+            "ItemId": 1207032,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1153,
+            "ItemId": 1207033,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1154,
+            "ItemId": 1207036,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1155,
+            "ItemId": 1207037,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1156,
+            "ItemId": 1207038,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1157,
+            "ItemId": 1207044,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1158,
+            "ItemId": 1207049,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1159,
+            "ItemId": 1207320,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1160,
+            "ItemId": 1207321,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1161,
+            "ItemId": 1207322,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1162,
+            "ItemId": 1207325,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1163,
+            "ItemId": 1207326,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1164,
+            "ItemId": 1207327,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1165,
+            "ItemId": 1207331,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1166,
+            "ItemId": 1207332,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1167,
+            "ItemId": 1207333,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1168,
+            "ItemId": 1207336,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1169,
+            "ItemId": 1207337,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1170,
+            "ItemId": 1207338,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1171,
+            "ItemId": 1207344,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1172,
+            "ItemId": 1207349,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1173,
+            "ItemId": 1207620,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1174,
+            "ItemId": 1207621,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1175,
+            "ItemId": 1207622,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1176,
+            "ItemId": 1207625,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1177,
+            "ItemId": 1207626,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1178,
+            "ItemId": 1207627,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1179,
+            "ItemId": 1207631,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1180,
+            "ItemId": 1207632,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1181,
+            "ItemId": 1207633,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1182,
+            "ItemId": 1207636,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1183,
+            "ItemId": 1207637,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1184,
+            "ItemId": 1207638,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1185,
+            "ItemId": 1207644,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1186,
+            "ItemId": 1207649,
+            "MaxPrice": 120000,
+            "MinPrice": 20000
+        },
+        {
+            "Id": 1187,
+            "ItemId": 1208020,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1188,
+            "ItemId": 1208021,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1189,
+            "ItemId": 1208022,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1190,
+            "ItemId": 1208025,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1191,
+            "ItemId": 1208026,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1192,
+            "ItemId": 1208027,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1193,
+            "ItemId": 1208031,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1194,
+            "ItemId": 1208032,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1195,
+            "ItemId": 1208033,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1196,
+            "ItemId": 1208036,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1197,
+            "ItemId": 1208037,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1198,
+            "ItemId": 1208038,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1199,
+            "ItemId": 1208044,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1200,
+            "ItemId": 1208049,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1201,
+            "ItemId": 1208320,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1202,
+            "ItemId": 1208321,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1203,
+            "ItemId": 1208322,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1204,
+            "ItemId": 1208325,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1205,
+            "ItemId": 1208326,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1206,
+            "ItemId": 1208327,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1207,
+            "ItemId": 1208331,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1208,
+            "ItemId": 1208332,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1209,
+            "ItemId": 1208333,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1210,
+            "ItemId": 1208336,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1211,
+            "ItemId": 1208337,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1212,
+            "ItemId": 1208338,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1213,
+            "ItemId": 1208344,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1214,
+            "ItemId": 1208349,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1215,
+            "ItemId": 1208620,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1216,
+            "ItemId": 1208621,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1217,
+            "ItemId": 1208622,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1218,
+            "ItemId": 1208625,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1219,
+            "ItemId": 1208626,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1220,
+            "ItemId": 1208627,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1221,
+            "ItemId": 1208631,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1222,
+            "ItemId": 1208632,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1223,
+            "ItemId": 1208633,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1224,
+            "ItemId": 1208636,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1225,
+            "ItemId": 1208637,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1226,
+            "ItemId": 1208638,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1227,
+            "ItemId": 1208644,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1228,
+            "ItemId": 1208649,
+            "MaxPrice": 360000,
+            "MinPrice": 60000
+        },
+        {
+            "Id": 1229,
+            "ItemId": 1209020,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1230,
+            "ItemId": 1209021,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1231,
+            "ItemId": 1209022,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1232,
+            "ItemId": 1209025,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1233,
+            "ItemId": 1209026,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1234,
+            "ItemId": 1209027,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1235,
+            "ItemId": 1209031,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1236,
+            "ItemId": 1209032,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1237,
+            "ItemId": 1209033,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1238,
+            "ItemId": 1209036,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1239,
+            "ItemId": 1209037,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1240,
+            "ItemId": 1209038,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1241,
+            "ItemId": 1209044,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1242,
+            "ItemId": 1209049,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1243,
+            "ItemId": 1209320,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1244,
+            "ItemId": 1209321,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1245,
+            "ItemId": 1209322,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1246,
+            "ItemId": 1209325,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1247,
+            "ItemId": 1209326,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1248,
+            "ItemId": 1209327,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1249,
+            "ItemId": 1209331,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1250,
+            "ItemId": 1209332,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1251,
+            "ItemId": 1209333,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1252,
+            "ItemId": 1209336,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1253,
+            "ItemId": 1209337,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1254,
+            "ItemId": 1209338,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1255,
+            "ItemId": 1209344,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1256,
+            "ItemId": 1209349,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1257,
+            "ItemId": 1209620,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1258,
+            "ItemId": 1209621,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1259,
+            "ItemId": 1209622,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1260,
+            "ItemId": 1209625,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1261,
+            "ItemId": 1209626,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1262,
+            "ItemId": 1209627,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1263,
+            "ItemId": 1209631,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1264,
+            "ItemId": 1209632,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1265,
+            "ItemId": 1209633,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1266,
+            "ItemId": 1209636,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1267,
+            "ItemId": 1209637,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1268,
+            "ItemId": 1209638,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1269,
+            "ItemId": 1209644,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 1270,
+            "ItemId": 1209649,
+            "MaxPrice": 1200000,
+            "MinPrice": 200000
+        },
+        {
+            "Id": 2002,
+            "ItemId": 208068,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 2003,
+            "ItemId": 208069,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 2004,
+            "ItemId": 208070,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        },
+        {
+            "Id": 2005,
+            "ItemId": 208071,
+            "MaxPrice": 600,
+            "MinPrice": 100
+        }
+    ]
+}

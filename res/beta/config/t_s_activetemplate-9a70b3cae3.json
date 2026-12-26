@@ -1,0 +1,286 @@
+{
+    "t_s_activetemplate": [
+        {
+            "ActiveName": "多人竞技",
+            "ActiveTime": "12：00～14：00",
+            "Detail": "多人竞技场每天定时开放两次，需要3人参与，可获得15次奖励，是重要的勋章来源。勋章可以用以兑换荣誉装备，购买装备材料等。",
+            "DropList": [
+                208001
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 22,
+            "MaxCount": 15,
+            "Sort": 1,
+            "Strategy": 0,
+            "TemplateId": 2,
+            "Type": 0
+        },
+        {
+            "ActiveName": "战场",
+            "ActiveTime": "13：00～23：30",
+            "Detail": "战场每天定时开放，可以获得大量荣誉。更高的荣誉等级可开启荣誉商店的高级装备等物品的购买权限，大幅增强人物战斗力。每周在跨服战场获得较多积分的玩家可额外炫目称号。",
+            "DropList": [
+                208001
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 30,
+            "MaxCount": 2,
+            "Sort": 2,
+            "Strategy": 0,
+            "TemplateId": 4,
+            "Type": 0
+        },
+        {
+            "ActiveName": "赤眼狼王",
+            "ActiveTime": "11：30～12：30",
+            "Detail": "世界Boss为每天定时开放活动，参与活动可获得大量黄金和战魂。",
+            "DropList": [
+                0
+            ],
+            "Exp": 0,
+            "Gold": 5,
+            "Levels": 20,
+            "MaxCount": 1,
+            "Sort": 5,
+            "Strategy": 5,
+            "TemplateId": 5,
+            "Type": 0
+        },
+        {
+            "ActiveName": "英雄之门",
+            "ActiveTime": "全天",
+            "Detail": "英雄之门需要4人参与，可获得大量经验和角色装备、装备制作材料等重要道具。",
+            "DropList": [
+                0
+            ],
+            "Exp": 5,
+            "Gold": 0,
+            "Levels": 20,
+            "MaxCount": 1,
+            "Sort": 7,
+            "Strategy": 3,
+            "TemplateId": 6,
+            "Type": 1
+        },
+        {
+            "ActiveName": "个人挑战",
+            "ActiveTime": "全天",
+            "Detail": "个人挑战每3天可领取大量黄金和战魂奖励，在挑战榜上排名越高，获得的奖励越多。",
+            "DropList": [
+                0
+            ],
+            "Exp": 3,
+            "Gold": 5,
+            "Levels": 16,
+            "MaxCount": 20,
+            "Sort": 8,
+            "Strategy": 5,
+            "TemplateId": 8,
+            "Type": 1
+        },
+        {
+            "ActiveName": "悬赏任务",
+            "ActiveTime": "全天",
+            "Detail": "悬赏任务每天可完成20次，定时刷新，提供大量经验奖励。任务品质越高完成后获得奖励越好。",
+            "DropList": [
+                0
+            ],
+            "Exp": 5,
+            "Gold": 3,
+            "Levels": 17,
+            "MaxCount": 20,
+            "Sort": 9,
+            "Strategy": 0,
+            "TemplateId": 9,
+            "Type": 1
+        },
+        {
+            "ActiveName": "多人竞技",
+            "ActiveTime": "18：00～20：00",
+            "Detail": "多人竞技场每天定时开放两次，需要3人参与，可获得15次奖励，是重要的勋章来源。勋章可以用以兑换荣誉装备，购买装备材料等。",
+            "DropList": [
+                208001
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 22,
+            "MaxCount": 15,
+            "Sort": 4,
+            "Strategy": 0,
+            "TemplateId": 10,
+            "Type": 0
+        },
+        {
+            "ActiveName": "试炼之塔",
+            "ActiveTime": "全天",
+            "Detail": "试炼之塔每天可参与一次，需要4人参与，提供大量经验和物品奖励。试炼之塔通过层数越高最终获得的奖励越好。",
+            "DropList": [
+                208012,
+                2040109
+            ],
+            "Exp": 5,
+            "Gold": 2,
+            "Levels": 46,
+            "MaxCount": 1,
+            "Sort": 10,
+            "Strategy": 0,
+            "TemplateId": 11,
+            "Type": 1
+        },
+        {
+            "ActiveName": "魔灵试炼",
+            "ActiveTime": "16：00～16：30",
+            "Detail": "魔灵试炼为独特的载具活动，与战斗力无关。玩家每天可参与1次，可单人或与好友一起参加，奖励符文石等道具。",
+            "DropList": [
+                3020010
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 35,
+            "MaxCount": 1,
+            "Sort": 3,
+            "Strategy": 0,
+            "TemplateId": 12,
+            "Type": 0
+        },
+        {
+            "ActiveName": "紫晶矿场",
+            "ActiveTime": "全天",
+            "Detail": "紫晶矿场产出的紫晶可兑换稀有坐骑、黄金等稀有道具。每晚紫晶矿场双倍时间内参与活动可获得双倍奖励。",
+            "DropList": [
+                208017,
+                208024
+            ],
+            "Exp": 0,
+            "Gold": 5,
+            "Levels": 25,
+            "MaxCount": 2,
+            "Sort": 12,
+            "Strategy": 0,
+            "TemplateId": 13,
+            "Type": 1
+        },
+        {
+            "ActiveName": "英灵竞技",
+            "ActiveTime": "全天",
+            "Detail": "英灵竞技是英灵之间的战斗，选择强大的英灵参与竞技，每天都有丰富奖励。在英灵竞技中争取较高的排名，每周还可获得排名奖励，获得凝神珠、英灵技能宝箱等珍贵物品。",
+            "DropList": [
+                2032002,
+                3040001
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 55,
+            "MaxCount": 10,
+            "Sort": 13,
+            "Strategy": 0,
+            "TemplateId": 14,
+            "Type": 1
+        },
+        {
+            "ActiveName": "环任务",
+            "ActiveTime": "周常",
+            "Detail": "环任务每周更新一次，不限制完成时间。完成环任务可以获得大量的灵魂水晶，用以提升灵魂刻印等级。",
+            "DropList": [
+                208014,
+                208017
+            ],
+            "Exp": 0,
+            "Gold": 3,
+            "Levels": 35,
+            "MaxCount": 200,
+            "Sort": 14,
+            "Strategy": 0,
+            "TemplateId": 15,
+            "Type": 1
+        },
+        {
+            "ActiveName": "藏宝图",
+            "ActiveTime": "全天",
+            "Detail": "通过遗失的宝藏可以获得大量合成守护水晶的碎片，组队参与收益更多，开启橙色品质藏宝图还有额外收益。每天收益次数为5次，还能领取5次藏宝图。",
+            "DropList": [
+                208028
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 55,
+            "MaxCount": 5,
+            "Sort": 15,
+            "Strategy": 0,
+            "TemplateId": 16,
+            "Type": 1
+        },
+        {
+            "ActiveName": "天穹之径",
+            "ActiveTime": "全天",
+            "Detail": "通过天穹之径可以获得大量合成意志水晶的碎片、大量黄金、大量经验，还可以获得英灵融合的材料。",
+            "DropList": [
+                208030,
+                2125057
+            ],
+            "Exp": 0,
+            "Gold": 5,
+            "Levels": 60,
+            "MaxCount": 10,
+            "Sort": 16,
+            "Strategy": 3,
+            "TemplateId": 17,
+            "Type": 1
+        },
+        {
+            "ActiveName": "王者之塔",
+            "ActiveTime": "全天",
+            "Detail": "挑战排行榜顶尖高手的幻影，需要四人组队，可选择不同的难度进行挑战",
+            "DropList": [
+                2131002,
+                2131003,
+                2131004,
+                2131005
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 38,
+            "MaxCount": 1,
+            "Sort": 10,
+            "Strategy": 0,
+            "TemplateId": 18,
+            "Type": 1
+        },
+        {
+            "ActiveName": "寻宝",
+            "ActiveTime": "全天",
+            "Detail": "探索神秘大陆，收集具有强大力量的魔法卡牌",
+            "DropList": [
+                2131016,
+                2131017,
+                2131018
+            ],
+            "Exp": 0,
+            "Gold": 0,
+            "Levels": 32,
+            "MaxCount": 10,
+            "Sort": 15,
+            "Strategy": 0,
+            "TemplateId": 1000,
+            "Type": 1
+        },
+        {
+            "ActiveName": "幽冥骨龙",
+            "ActiveTime": "21：30～22：30",
+            "Detail": "世界Boss为每天定时开放活动，参与活动可获得大量黄金和战魂。",
+            "DropList": [
+                0
+            ],
+            "Exp": 0,
+            "Gold": 5,
+            "Levels": 20,
+            "MaxCount": 1,
+            "Sort": 5,
+            "Strategy": 5,
+            "TemplateId": 1001,
+            "Type": 0
+        }
+    ]
+}

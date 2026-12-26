@@ -1,0 +1,46 @@
+{
+    "t_s_seventreasure": [
+        {
+            "Icon": "icon/item_gift.png",
+            "Id": 1,
+            "Integral": 10,
+            "Item": "-500,400"
+        },
+        {
+            "Icon": "icon/fashion_hat_admiral.png",
+            "Id": 2,
+            "Integral": 20,
+            "Item": "1106101,1"
+        },
+        {
+            "Icon": "icon/fashion_weapon_admiral.png",
+            "Id": 3,
+            "Integral": 30,
+            "Item": "1116101,1"
+        },
+        {
+            "Icon": "icon/item_gift.png",
+            "Id": 4,
+            "Integral": 45,
+            "Item": "-500,600"
+        },
+        {
+            "Icon": "icon/fashion_cloth_admiral.png",
+            "Id": 5,
+            "Integral": 60,
+            "Item": "1126101,1"
+        },
+        {
+            "Icon": "icon/wing_admiral.png",
+            "Id": 6,
+            "Integral": 80,
+            "Item": "1096101,1"
+        },
+        {
+            "Icon": "icon/mount_kingkong_white.png",
+            "Id": 7,
+            "Integral": 100,
+            "Item": "2180939,1"
+        }
+    ]
+}

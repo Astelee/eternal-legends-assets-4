@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Wartune Ultra Z Laya SK Preview</title>
+<style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:radial-gradient(ellipse at center,#19284a,#080c16);font:14px sans-serif;color:white}#status{position:fixed;top:10px;left:12px;z-index:3;text-shadow:0 1px 3px #000}canvas{display:block}</style>
+<div id="status">Loading client LayaAir libraries…</div>
+<script src="/libs/laya-14c709d9c8.core.js"></script>
+<script src="/libs/laya-1de38b3a2c.ani.js"></script>
+<script>
+window.TEST={status:'starting',errors:[]};window.addEventListener('error',e=>{TEST.errors.push(String(e.message||e.error));document.getElementById('status').textContent='ERROR: '+(e.message||e.error)});
+try{Laya.init(1280,720);Laya.stage.scaleMode=Laya.Stage.SCALE_SHOWALL;Laya.stage.bgColor='#111a31';
+ const t=new Laya.Templet();TEST.templet=t;t.on(Laya.Event.ERROR,null,(e)=>{TEST.status='error';TEST.errors.push(String(e));document.getElementById('status').textContent='LOAD ERROR: '+e});
+ t.on(Laya.Event.COMPLETE,null,()=>{try{TEST.status='parsed';TEST.animations=t.getAnimationCount();TEST.animationName=t.getAniNameByIndex(0);TEST.duration=t.getAniDuration(0);const s=t.buildArmature(1);TEST.armature=s;s.scale(0.48,0.48);s.pos(640,360);Laya.stage.addChild(s);s.play(0,true);TEST.status='playing';document.getElementById('status').textContent='PLAYING · '+TEST.animationName+' · '+TEST.duration+' ms · '+TEST.animations+' animation';}catch(e){TEST.status='render-error';TEST.errors.push(e.stack||String(e));document.getElementById('status').textContent='RENDER ERROR: '+e}});
+ t.loadAni('/res/game/logo/wartune-ultra-z.sk?rev=5');
+}catch(e){TEST.status='init-error';TEST.errors.push(e.stack||String(e));document.getElementById('status').textContent='INIT ERROR: '+e}
+</script>
+
+
+
+
+

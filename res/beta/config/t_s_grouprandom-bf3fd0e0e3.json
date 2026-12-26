@@ -1,0 +1,277 @@
+{
+    "t_s_grouprandom": [
+        {
+            "GroupId": 0,
+            "GroupType": 1,
+            "Random": 1000,
+            "TemplateId": 1,
+            "Value": 1
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 1,
+            "Random": 500,
+            "TemplateId": 2,
+            "Value": 2
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 1,
+            "Random": 100,
+            "TemplateId": 3,
+            "Value": 3
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 1,
+            "Random": 50,
+            "TemplateId": 4,
+            "Value": 4
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 1,
+            "Random": 10,
+            "TemplateId": 5,
+            "Value": 5
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 1,
+            "Random": 10,
+            "TemplateId": 6,
+            "Value": 1
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 1,
+            "Random": 10,
+            "TemplateId": 7,
+            "Value": 2
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 1,
+            "Random": 10,
+            "TemplateId": 8,
+            "Value": 3
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 1,
+            "Random": 100,
+            "TemplateId": 9,
+            "Value": 4
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 1,
+            "Random": 100,
+            "TemplateId": 10,
+            "Value": 5
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 1000,
+            "TemplateId": 11,
+            "Value": 1
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 500,
+            "TemplateId": 12,
+            "Value": 2
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 13,
+            "Value": 3
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 50,
+            "TemplateId": 14,
+            "Value": 4
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 10,
+            "TemplateId": 15,
+            "Value": 5
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 1,
+            "TemplateId": 16,
+            "Value": 6
+        },
+        {
+            "GroupId": 0,
+            "GroupType": 2,
+            "Random": 1,
+            "TemplateId": 17,
+            "Value": 7
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 10,
+            "TemplateId": 18,
+            "Value": 1
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 10,
+            "TemplateId": 19,
+            "Value": 2
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 10,
+            "TemplateId": 20,
+            "Value": 3
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 10,
+            "TemplateId": 21,
+            "Value": 4
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 22,
+            "Value": 5
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 23,
+            "Value": 6
+        },
+        {
+            "GroupId": 1,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 24,
+            "Value": 7
+        },
+        {
+            "GroupId": 2,
+            "GroupType": 1,
+            "Random": 100,
+            "TemplateId": 25,
+            "Value": 1
+        },
+        {
+            "GroupId": 2,
+            "GroupType": 1,
+            "Random": 50,
+            "TemplateId": 26,
+            "Value": 2
+        },
+        {
+            "GroupId": 2,
+            "GroupType": 1,
+            "Random": 20,
+            "TemplateId": 27,
+            "Value": 3
+        },
+        {
+            "GroupId": 2,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 28,
+            "Value": 1
+        },
+        {
+            "GroupId": 2,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 29,
+            "Value": 2
+        },
+        {
+            "GroupId": 2,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 30,
+            "Value": 3
+        },
+        {
+            "GroupId": 3,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 31,
+            "Value": 3
+        },
+        {
+            "GroupId": 3,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 32,
+            "Value": 4
+        },
+        {
+            "GroupId": 3,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 33,
+            "Value": 5
+        },
+        {
+            "GroupId": 3,
+            "GroupType": 1,
+            "Random": 100,
+            "TemplateId": 34,
+            "Value": 3
+        },
+        {
+            "GroupId": 4,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 35,
+            "Value": 1
+        },
+        {
+            "GroupId": 4,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 36,
+            "Value": 2
+        },
+        {
+            "GroupId": 4,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 37,
+            "Value": 3
+        },
+        {
+            "GroupId": 4,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 38,
+            "Value": 4
+        },
+        {
+            "GroupId": 4,
+            "GroupType": 2,
+            "Random": 100,
+            "TemplateId": 39,
+            "Value": 5
+        }
+    ]
+}

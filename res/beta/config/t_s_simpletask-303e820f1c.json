@@ -1,0 +1,323 @@
+{
+    "t_s_simpletask": [
+        {
+            "Detail": "任意兵种达到10级",
+            "IParam1": 10,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 10,
+            "Sparam1": 0,
+            "TaskId": 1,
+            "Type": 1
+        },
+        {
+            "Detail": "任意公会技能达到1级",
+            "IParam1": 1,
+            "IParam2": 1,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 13,
+            "Sparam1": 0,
+            "TaskId": 2,
+            "Type": 2
+        },
+        {
+            "Detail": "神学院任意科技达到10级",
+            "IParam1": 10,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 18,
+            "Sparam1": 0,
+            "TaskId": 3,
+            "Type": 3
+        },
+        {
+            "Detail": "等级提升到30级",
+            "IParam1": 30,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 1,
+            "Sparam1": 0,
+            "TaskId": 4,
+            "Type": 4
+        },
+        {
+            "Detail": "装备一个蓝色或以上品质的星运",
+            "IParam1": 1,
+            "IParam2": 3,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 25,
+            "Sparam1": 0,
+            "TaskId": 5,
+            "Type": 5
+        },
+        {
+            "Detail": "装备一件30级以上的装备",
+            "IParam1": 1,
+            "IParam2": 0,
+            "IParam3": 30,
+            "IParam4": 0,
+            "IParam5": 30,
+            "Sparam1": 0,
+            "TaskId": 6,
+            "Type": 6
+        },
+        {
+            "Detail": "单件装备强化到12级以上",
+            "IParam1": 0,
+            "IParam2": 0,
+            "IParam3": 12,
+            "IParam4": 0,
+            "IParam5": 10,
+            "Sparam1": 0,
+            "TaskId": 7,
+            "Type": 7
+        },
+        {
+            "Detail": "通过地下迷宫第20层",
+            "IParam1": 20,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 20,
+            "Sparam1": 0,
+            "TaskId": 8,
+            "Type": 8
+        },
+        {
+            "Detail": "装备一个3级或以上等级的星运",
+            "IParam1": 3,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 25,
+            "Sparam1": 0,
+            "TaskId": 9,
+            "Type": 9
+        },
+        {
+            "Detail": "镶嵌8颗宝石",
+            "IParam1": 8,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 15,
+            "Sparam1": 0,
+            "TaskId": 10,
+            "Type": 10
+        },
+        {
+            "Detail": "学会流血符文",
+            "IParam1": 8,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 35,
+            "Sparam1": 0,
+            "TaskId": 11,
+            "Type": 11
+        },
+        {
+            "Detail": "拥有一匹坐骑",
+            "IParam1": 0,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 40,
+            "Sparam1": 0,
+            "TaskId": 12,
+            "Type": 12
+        },
+        {
+            "Detail": "强化一件史诗装备到21级",
+            "IParam1": 40,
+            "IParam2": 5,
+            "IParam3": 21,
+            "IParam4": 0,
+            "IParam5": 40,
+            "Sparam1": 0,
+            "TaskId": 13,
+            "Type": 7
+        },
+        {
+            "Detail": "3个公会技能达到3级",
+            "IParam1": 3,
+            "IParam2": 3,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 13,
+            "Sparam1": 0,
+            "TaskId": 14,
+            "Type": 2
+        },
+        {
+            "Detail": "镶嵌一颗3级或以上等级的宝石",
+            "IParam1": 1,
+            "IParam2": 3,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 12,
+            "Sparam1": 0,
+            "TaskId": 15,
+            "Type": 10
+        },
+        {
+            "Detail": "通关40级多人副本",
+            "IParam1": 9004,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 40,
+            "Sparam1": 0,
+            "TaskId": 16,
+            "Type": 13
+        },
+        {
+            "Detail": "公会总贡献达到500",
+            "IParam1": 500,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 12,
+            "Sparam1": 0,
+            "TaskId": 17,
+            "Type": 14
+        },
+        {
+            "Detail": "星运值达到1000",
+            "IParam1": 1000,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 25,
+            "Sparam1": 0,
+            "TaskId": 18,
+            "Type": 15
+        },
+        {
+            "Detail": "灵魂刻印等级达到8级",
+            "IParam1": 8,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 35,
+            "Sparam1": 0,
+            "TaskId": 19,
+            "Type": 16
+        },
+        {
+            "Detail": "通关40级多人副本噩梦难度",
+            "IParam1": 9104,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 40,
+            "Sparam1": 0,
+            "TaskId": 20,
+            "Type": 13
+        },
+        {
+            "Detail": "任意符文等级达到3级",
+            "IParam1": 0,
+            "IParam2": 3,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 35,
+            "Sparam1": 0,
+            "TaskId": 21,
+            "Type": 17
+        },
+        {
+            "Detail": "天赋等级达到5级",
+            "IParam1": 5,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 50,
+            "Sparam1": 0,
+            "TaskId": 22,
+            "Type": 18
+        },
+        {
+            "Detail": "坐骑阶数提升至2阶",
+            "IParam1": 2,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 40,
+            "Sparam1": 0,
+            "TaskId": 23,
+            "Type": 20
+        },
+        {
+            "Detail": "拥有一只英灵",
+            "IParam1": 0,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 50,
+            "Sparam1": 0,
+            "TaskId": 24,
+            "Type": 19
+        },
+        {
+            "Detail": "获得列兵称号",
+            "IParam1": 0,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 30,
+            "Sparam1": 0,
+            "TaskId": 25,
+            "Type": 21
+        },
+        {
+            "Detail": "战斗力达到30000",
+            "IParam1": 30000,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 1,
+            "Sparam1": 0,
+            "TaskId": 26,
+            "Type": 22
+        },
+        {
+            "Detail": "获得列兵称号",
+            "IParam1": 0,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 30,
+            "Sparam1": 0,
+            "TaskId": 27,
+            "Type": 21
+        },
+        {
+            "Detail": "通关45级多人副本噩梦难度",
+            "IParam1": 9105,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 45,
+            "Sparam1": 0,
+            "TaskId": 28,
+            "Type": 13
+        },
+        {
+            "Detail": "进入试炼之塔",
+            "IParam1": 8201,
+            "IParam2": 0,
+            "IParam3": 0,
+            "IParam4": 0,
+            "IParam5": 46,
+            "Sparam1": 0,
+            "TaskId": 29,
+            "Type": 23
+        }
+    ]
+}

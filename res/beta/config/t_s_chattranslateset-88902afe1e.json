@@ -1,0 +1,88 @@
+{
+    "t_s_chattranslateset": [
+        {
+            "key": "zh-TW",
+            "value": "中文（繁体）"
+        },
+        {
+            "key": "en",
+            "value": "English"
+        },
+        {
+            "key": "fr",
+            "value": "Français"
+        },
+        {
+            "key": "de",
+            "value": "Deutsch"
+        },
+        {
+            "key": "ru",
+            "value": "Русский"
+        },
+        {
+            "key": "es",
+            "value": "Español"
+        },
+        {
+            "key": "pt",
+            "value": "Português"
+        },
+        {
+            "key": "ar",
+            "value": "َلْعَرَبِيَّةُ"
+        },
+        {
+            "key": "ja",
+            "value": "日本語"
+        },
+        {
+            "key": "tr",
+            "value": "Türkçe"
+        },
+        {
+            "key": "it",
+            "value": "Italiano"
+        },
+        {
+            "key": "sv",
+            "value": "svenska"
+        },
+        {
+            "key": "el",
+            "value": "Ελληνικά"
+        },
+        {
+            "key": "pl",
+            "value": "język polski"
+        },
+        {
+            "key": "nl",
+            "value": "Nederlands"
+        },
+        {
+            "key": "id",
+            "value": "Bahasa Indonesia"
+        },
+        {
+            "key": "hi",
+            "value": "हिन्दी"
+        },
+        {
+            "key": "vi",
+            "value": "Tiếng Việt"
+        },
+        {
+            "key": "ms",
+            "value": "Bahasa Melayu"
+        },
+        {
+            "key": "tl",
+            "value": "Pilipino"
+        },
+        {
+            "key": "th",
+            "value": "ภาษาไทย"
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "t_s_petequipquality": [
+        {
+            "MasterAttrNum": 1,
+            "Profile": 1,
+            "SonAttrNum": 0,
+            "SonAttrOpen": "5,15,25,35",
+            "SonAttrStreng": "10,20,30,40",
+            "StrengMax": 40,
+            "TemplateId": 1
+        },
+        {
+            "MasterAttrNum": 1,
+            "Profile": 2,
+            "SonAttrNum": 1,
+            "SonAttrOpen": "0,5,15,25",
+            "SonAttrStreng": "10,20,30,40,50",
+            "StrengMax": 50,
+            "TemplateId": 2
+        },
+        {
+            "MasterAttrNum": 1,
+            "Profile": 3,
+            "SonAttrNum": 2,
+            "SonAttrOpen": "0,0,5,15",
+            "SonAttrStreng": "10,20,30,40,50,60",
+            "StrengMax": 60,
+            "TemplateId": 3
+        },
+        {
+            "MasterAttrNum": 1,
+            "Profile": 4,
+            "SonAttrNum": 3,
+            "SonAttrOpen": "0,0,0,5",
+            "SonAttrStreng": "10,20,30,40,50,60,70",
+            "StrengMax": 70,
+            "TemplateId": 4
+        },
+        {
+            "MasterAttrNum": 1,
+            "Profile": 5,
+            "SonAttrNum": 4,
+            "SonAttrOpen": "0,0,0,0",
+            "SonAttrStreng": "10,20,30,40,50,60,70,80",
+            "StrengMax": 80,
+            "TemplateId": 5
+        },
+        {
+            "MasterAttrNum": 1,
+            "Profile": 6,
+            "SonAttrNum": 4,
+            "SonAttrOpen": "0,0,0,0",
+            "SonAttrStreng": "10,20,30,40,50,60,70,80,90",
+            "StrengMax": 90,
+            "TemplateId": 6
+        }
+    ]
+}

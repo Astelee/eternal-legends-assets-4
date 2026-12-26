@@ -1,0 +1,202 @@
+{
+    "t_s_firstpay": [
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 101,
+            "Item": "1080215,1|-100,300000|2030503,1|208056,2|2060014,2",
+            "Jobs": 1,
+            "Offset": "10,20",
+            "Scale": 150,
+            "Time": 1
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 102,
+            "Item": "1080215,1|-100,300000|2030503,1|208056,2|2060014,2",
+            "Jobs": 1,
+            "Offset": "10,20",
+            "Scale": 150,
+            "Time": 1
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 103,
+            "Item": "1080235,1|-100,300000|2030503,1|208056,2|2060014,2",
+            "Jobs": 2,
+            "Offset": "10,20",
+            "Scale": 150,
+            "Time": 1
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 104,
+            "Item": "1080235,1|-100,300000|2030503,1|208056,2|2060014,2",
+            "Jobs": 2,
+            "Offset": "10,20",
+            "Scale": 150,
+            "Time": 1
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 105,
+            "Item": "1080255,1|-100,300000|2030503,1|208056,2|2060014,2",
+            "Jobs": 3,
+            "Offset": "10,20",
+            "Scale": 150,
+            "Time": 1
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 106,
+            "Item": "1080255,1|-100,300000|2030503,1|208056,2|2060014,2",
+            "Jobs": 3,
+            "Offset": "10,20",
+            "Scale": 150,
+            "Time": 1
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 201,
+            "Item": "1080225,1|-100,300000|2032101,1|208056,2|3020010,5",
+            "Jobs": 1,
+            "Offset": "10,0",
+            "Scale": 150,
+            "Time": 2
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 202,
+            "Item": "1080225,1|-100,300000|2032101,1|208056,2|3020010,5",
+            "Jobs": 1,
+            "Offset": "10,0",
+            "Scale": 150,
+            "Time": 2
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 203,
+            "Item": "1080245,1|-100,300000|2032101,1|208056,2|3020010,5",
+            "Jobs": 2,
+            "Offset": "10,0",
+            "Scale": 150,
+            "Time": 2
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 204,
+            "Item": "1080245,1|-100,300000|2032101,1|208056,2|3020010,5",
+            "Jobs": 2,
+            "Offset": "10,0",
+            "Scale": 150,
+            "Time": 2
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 205,
+            "Item": "1080265,1|-100,300000|2032101,1|208056,2|3020010,5",
+            "Jobs": 3,
+            "Offset": "10,0",
+            "Scale": 150,
+            "Time": 2
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg1",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 206,
+            "Item": "1080265,1|-100,300000|2032101,1|208056,2|3020010,5",
+            "Jobs": 3,
+            "Offset": "10,0",
+            "Scale": 150,
+            "Time": 2
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg2",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 301,
+            "Item": "208004,2|-100,400000|208008,2|208056,2|208027,2",
+            "Jobs": 1,
+            "Offset": "150,20",
+            "Scale": 150,
+            "Time": 3
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg2",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 302,
+            "Item": "208004,2|-100,400000|208008,2|208056,2|208027,2",
+            "Jobs": 1,
+            "Offset": "150,20",
+            "Scale": 150,
+            "Time": 3
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg2",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 303,
+            "Item": "208004,2|-100,400000|208008,2|208056,2|208027,2",
+            "Jobs": 2,
+            "Offset": "150,20",
+            "Scale": 150,
+            "Time": 3
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg2",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 304,
+            "Item": "208004,2|-100,400000|208008,2|208056,2|208027,2",
+            "Jobs": 2,
+            "Offset": "150,20",
+            "Scale": 150,
+            "Time": 3
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg2",
+            "Avatartype": 2,
+            "Gender": 0,
+            "Id": 305,
+            "Item": "208004,2|-100,400000|208008,2|208056,2|208027,2",
+            "Jobs": 3,
+            "Offset": "150,20",
+            "Scale": 150,
+            "Time": 3
+        },
+        {
+            "AvatarPath": "icon/firstpay/gg2",
+            "Avatartype": 2,
+            "Gender": 1,
+            "Id": 306,
+            "Item": "208004,2|-100,400000|208008,2|208056,2|208027,2",
+            "Jobs": 3,
+            "Offset": "150,20",
+            "Scale": 150,
+            "Time": 3
+        }
+    ]
+}

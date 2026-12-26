@@ -1,0 +1,4204 @@
+{
+    "t_s_pettemplate": [
+        {
+            "Armor": 18,
+            "ArmorApt": [
+                752,
+                1889
+            ],
+            "AtkPotential": 400,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 360,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 615,
+            "HpPotential": 1240,
+            "InitHp": 1500,
+            "Intel": 18,
+            "IntelApt": [
+                185,
+                436
+            ],
+            "LightResi": 0,
+            "MatPotential": 80,
+            "MdfPotential": 320,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1011",
+            "PetType": 101,
+            "Physi": 18,
+            "PhysiApt": [
+                1180,
+                2641
+            ],
+            "Power": 18,
+            "PowerApt": [
+                1179,
+                2628
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101101,
+            "TemplateName": "",
+            "TemplateName_de": "Amazonen-Königin",
+            "TemplateName_en": "Amazon Queen",
+            "TemplateName_es": "Reina amazona",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Rainha Amazona",
+            "TemplateName_tr": "Amazon Kraliçesi",
+            "TemplateName_zhcn": "亚马逊女王",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                893,
+                2256
+            ],
+            "AtkPotential": 460,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 410,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1275,
+            "InitHp": 1500,
+            "Intel": 20,
+            "IntelApt": [
+                226,
+                516
+            ],
+            "LightResi": 0,
+            "MatPotential": 90,
+            "MdfPotential": 365,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1011",
+            "PetType": 101,
+            "Physi": 20,
+            "PhysiApt": [
+                1420,
+                3173
+            ],
+            "Power": 20,
+            "PowerApt": [
+                1410,
+                3155
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101102,
+            "TemplateName": "",
+            "TemplateName_de": "Amazonen-Königin",
+            "TemplateName_en": "Amazon Queen",
+            "TemplateName_es": "Reina amazona",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Rainha Amazona",
+            "TemplateName_tr": "Amazon Kraliçesi",
+            "TemplateName_zhcn": "亚马逊女王",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                1211,
+                2699
+            ],
+            "AtkPotential": 525,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 470,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1315,
+            "InitHp": 1500,
+            "Intel": 23,
+            "IntelApt": [
+                275,
+                624
+            ],
+            "LightResi": 0,
+            "MatPotential": 105,
+            "MdfPotential": 420,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1011",
+            "PetType": 101,
+            "Physi": 23,
+            "PhysiApt": [
+                1703,
+                3806
+            ],
+            "Power": 23,
+            "PowerApt": [
+                1695,
+                3778
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101103,
+            "TemplateName": "",
+            "TemplateName_de": "Amazonen-Königin",
+            "TemplateName_en": "Amazon Queen",
+            "TemplateName_es": "Reina amazona",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Rainha Amazona",
+            "TemplateName_tr": "Amazon Kraliçesi",
+            "TemplateName_zhcn": "亚马逊女王",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1291,
+                3238
+            ],
+            "AtkPotential": 600,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 540,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1360,
+            "InitHp": 1500,
+            "Intel": 26,
+            "IntelApt": [
+                320,
+                745
+            ],
+            "LightResi": 0,
+            "MatPotential": 120,
+            "MdfPotential": 480,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1011",
+            "PetType": 101,
+            "Physi": 26,
+            "PhysiApt": [
+                2043,
+                4563
+            ],
+            "Power": 26,
+            "PowerApt": [
+                2024,
+                4534
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101104,
+            "TemplateName": "",
+            "TemplateName_de": "Amazonen-Königin",
+            "TemplateName_en": "Amazon Queen",
+            "TemplateName_es": "Reina amazona",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Rainha Amazona",
+            "TemplateName_tr": "Amazon Kraliçesi",
+            "TemplateName_zhcn": "亚马逊女王",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1549,
+                3900
+            ],
+            "AtkPotential": 690,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 620,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1410,
+            "InitHp": 1500,
+            "Intel": 29,
+            "IntelApt": [
+                387,
+                891
+            ],
+            "LightResi": 0,
+            "MatPotential": 135,
+            "MdfPotential": 550,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1011",
+            "PetType": 101,
+            "Physi": 29,
+            "PhysiApt": [
+                2448,
+                5532
+            ],
+            "Power": 29,
+            "PowerApt": [
+                2436,
+                5438
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101105,
+            "TemplateName": "",
+            "TemplateName_de": "Amazonen-Königin",
+            "TemplateName_en": "Amazon Queen",
+            "TemplateName_es": "Reina amazona",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Rainha Amazona",
+            "TemplateName_tr": "Amazon Kraliçesi",
+            "TemplateName_zhcn": "亚马逊女王",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                752,
+                2514
+            ],
+            "AtkPotential": 480,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 430,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1285,
+            "InitHp": 3000,
+            "Intel": 20,
+            "IntelApt": [
+                185,
+                579
+            ],
+            "LightResi": 0,
+            "MatPotential": 95,
+            "MdfPotential": 380,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1012",
+            "PetType": 101,
+            "Physi": 20,
+            "PhysiApt": [
+                1180,
+                4221
+            ],
+            "Power": 20,
+            "PowerApt": [
+                1179,
+                3500
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101201,
+            "TemplateName": "",
+            "TemplateName_de": "Cerberus",
+            "TemplateName_en": "Cerberus",
+            "TemplateName_es": "Cerbero",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Cérbero",
+            "TemplateName_tr": "Kerberos",
+            "TemplateName_zhcn": "克尔柏洛斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                893,
+                3006
+            ],
+            "AtkPotential": 550,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 495,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1330,
+            "InitHp": 3000,
+            "Intel": 23,
+            "IntelApt": [
+                226,
+                688
+            ],
+            "LightResi": 0,
+            "MatPotential": 110,
+            "MdfPotential": 440,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1012",
+            "PetType": 101,
+            "Physi": 23,
+            "PhysiApt": [
+                1420,
+                5068
+            ],
+            "Power": 23,
+            "PowerApt": [
+                1410,
+                4202
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101202,
+            "TemplateName": "",
+            "TemplateName_de": "Cerberus",
+            "TemplateName_en": "Cerberus",
+            "TemplateName_es": "Cerbero",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Cérbero",
+            "TemplateName_tr": "Kerberos",
+            "TemplateName_zhcn": "克尔柏洛斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1211,
+                3598
+            ],
+            "AtkPotential": 630,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 565,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1375,
+            "InitHp": 3000,
+            "Intel": 26,
+            "IntelApt": [
+                275,
+                827
+            ],
+            "LightResi": 0,
+            "MatPotential": 125,
+            "MdfPotential": 500,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1012",
+            "PetType": 101,
+            "Physi": 26,
+            "PhysiApt": [
+                1703,
+                6081
+            ],
+            "Power": 26,
+            "PowerApt": [
+                1695,
+                5036
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101203,
+            "TemplateName": "",
+            "TemplateName_de": "Cerberus",
+            "TemplateName_en": "Cerberus",
+            "TemplateName_es": "Cerbero",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Cérbero",
+            "TemplateName_tr": "Kerberos",
+            "TemplateName_zhcn": "克尔柏洛斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1291,
+                4317
+            ],
+            "AtkPotential": 720,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 645,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1430,
+            "InitHp": 3000,
+            "Intel": 29,
+            "IntelApt": [
+                320,
+                992
+            ],
+            "LightResi": 0,
+            "MatPotential": 140,
+            "MdfPotential": 575,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1012",
+            "PetType": 101,
+            "Physi": 29,
+            "PhysiApt": [
+                2043,
+                7292
+            ],
+            "Power": 29,
+            "PowerApt": [
+                2024,
+                6044
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101204,
+            "TemplateName": "",
+            "TemplateName_de": "Cerberus",
+            "TemplateName_en": "Cerberus",
+            "TemplateName_es": "Cerbero",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Cérbero",
+            "TemplateName_tr": "Kerberos",
+            "TemplateName_zhcn": "克尔柏洛斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 34,
+            "ArmorApt": [
+                1549,
+                5194
+            ],
+            "AtkPotential": 825,
+            "ChangeSkills": [
+                704001,
+                708101,
+                706101,
+                704201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 740,
+            "DefaultSkills": [
+                701000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                701101,
+                702101,
+                703101
+            ],
+            "GrowthRate": 1876,
+            "HpPotential": 1495,
+            "InitHp": 3000,
+            "Intel": 34,
+            "IntelApt": [
+                387,
+                1187
+            ],
+            "LightResi": 0,
+            "MatPotential": 165,
+            "MdfPotential": 660,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1012",
+            "PetType": 101,
+            "Physi": 34,
+            "PhysiApt": [
+                2448,
+                8847
+            ],
+            "Power": 34,
+            "PowerApt": [
+                2436,
+                7250
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "1",
+            "TemplateId": 101205,
+            "TemplateName": "",
+            "TemplateName_de": "Cerberus",
+            "TemplateName_en": "Cerberus",
+            "TemplateName_es": "Cerbero",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Cérbero",
+            "TemplateName_tr": "Kerberos",
+            "TemplateName_zhcn": "克尔柏洛斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 18,
+            "ArmorApt": [
+                752,
+                1889
+            ],
+            "AtkPotential": 80,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 320,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 615,
+            "HpPotential": 1240,
+            "InitHp": 1500,
+            "Intel": 18,
+            "IntelApt": [
+                1179,
+                2628
+            ],
+            "LightResi": 0,
+            "MatPotential": 400,
+            "MdfPotential": 360,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1021",
+            "PetType": 102,
+            "Physi": 18,
+            "PhysiApt": [
+                1180,
+                2641
+            ],
+            "Power": 18,
+            "PowerApt": [
+                185,
+                436
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102101,
+            "TemplateName": "",
+            "TemplateName_de": "Iris",
+            "TemplateName_en": "Iris",
+            "TemplateName_es": "Iris",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Iris",
+            "TemplateName_tr": "İris",
+            "TemplateName_zhcn": "伊里斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                893,
+                2256
+            ],
+            "AtkPotential": 90,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 365,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1275,
+            "InitHp": 1500,
+            "Intel": 20,
+            "IntelApt": [
+                1410,
+                3155
+            ],
+            "LightResi": 0,
+            "MatPotential": 460,
+            "MdfPotential": 410,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1021",
+            "PetType": 102,
+            "Physi": 20,
+            "PhysiApt": [
+                1420,
+                3173
+            ],
+            "Power": 20,
+            "PowerApt": [
+                226,
+                516
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102102,
+            "TemplateName": "",
+            "TemplateName_de": "Iris",
+            "TemplateName_en": "Iris",
+            "TemplateName_es": "Iris",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Iris",
+            "TemplateName_tr": "İris",
+            "TemplateName_zhcn": "伊里斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                1211,
+                2699
+            ],
+            "AtkPotential": 105,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 420,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1315,
+            "InitHp": 1500,
+            "Intel": 23,
+            "IntelApt": [
+                1695,
+                3778
+            ],
+            "LightResi": 0,
+            "MatPotential": 525,
+            "MdfPotential": 470,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1021",
+            "PetType": 102,
+            "Physi": 23,
+            "PhysiApt": [
+                1703,
+                3806
+            ],
+            "Power": 23,
+            "PowerApt": [
+                275,
+                624
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102103,
+            "TemplateName": "",
+            "TemplateName_de": "Iris",
+            "TemplateName_en": "Iris",
+            "TemplateName_es": "Iris",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Iris",
+            "TemplateName_tr": "İris",
+            "TemplateName_zhcn": "伊里斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1291,
+                3238
+            ],
+            "AtkPotential": 120,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 480,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1360,
+            "InitHp": 1500,
+            "Intel": 26,
+            "IntelApt": [
+                2024,
+                4534
+            ],
+            "LightResi": 0,
+            "MatPotential": 600,
+            "MdfPotential": 540,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1021",
+            "PetType": 102,
+            "Physi": 26,
+            "PhysiApt": [
+                2043,
+                4563
+            ],
+            "Power": 26,
+            "PowerApt": [
+                320,
+                745
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102104,
+            "TemplateName": "",
+            "TemplateName_de": "Iris",
+            "TemplateName_en": "Iris",
+            "TemplateName_es": "Iris",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Iris",
+            "TemplateName_tr": "İris",
+            "TemplateName_zhcn": "伊里斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1549,
+                3900
+            ],
+            "AtkPotential": 135,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 550,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1410,
+            "InitHp": 1500,
+            "Intel": 29,
+            "IntelApt": [
+                2436,
+                5438
+            ],
+            "LightResi": 0,
+            "MatPotential": 690,
+            "MdfPotential": 620,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1021",
+            "PetType": 102,
+            "Physi": 29,
+            "PhysiApt": [
+                2448,
+                5532
+            ],
+            "Power": 29,
+            "PowerApt": [
+                387,
+                891
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102105,
+            "TemplateName": "",
+            "TemplateName_de": "Iris",
+            "TemplateName_en": "Iris",
+            "TemplateName_es": "Iris",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Iris",
+            "TemplateName_tr": "İris",
+            "TemplateName_zhcn": "伊里斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                752,
+                2514
+            ],
+            "AtkPotential": 95,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 380,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1285,
+            "InitHp": 3000,
+            "Intel": 20,
+            "IntelApt": [
+                1179,
+                3500
+            ],
+            "LightResi": 0,
+            "MatPotential": 480,
+            "MdfPotential": 430,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1022",
+            "PetType": 102,
+            "Physi": 20,
+            "PhysiApt": [
+                1180,
+                4221
+            ],
+            "Power": 20,
+            "PowerApt": [
+                185,
+                579
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102201,
+            "TemplateName": "",
+            "TemplateName_de": "Triton",
+            "TemplateName_en": "Triton",
+            "TemplateName_es": "Tritón",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Tritão",
+            "TemplateName_tr": "Triton",
+            "TemplateName_zhcn": "特里同",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                893,
+                3006
+            ],
+            "AtkPotential": 110,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 440,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1330,
+            "InitHp": 3000,
+            "Intel": 23,
+            "IntelApt": [
+                1410,
+                4202
+            ],
+            "LightResi": 0,
+            "MatPotential": 550,
+            "MdfPotential": 495,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1022",
+            "PetType": 102,
+            "Physi": 23,
+            "PhysiApt": [
+                1420,
+                5068
+            ],
+            "Power": 23,
+            "PowerApt": [
+                226,
+                688
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102202,
+            "TemplateName": "",
+            "TemplateName_de": "Triton",
+            "TemplateName_en": "Triton",
+            "TemplateName_es": "Tritón",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Tritão",
+            "TemplateName_tr": "Triton",
+            "TemplateName_zhcn": "特里同",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1211,
+                3598
+            ],
+            "AtkPotential": 125,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 500,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1375,
+            "InitHp": 3000,
+            "Intel": 26,
+            "IntelApt": [
+                1695,
+                5036
+            ],
+            "LightResi": 0,
+            "MatPotential": 630,
+            "MdfPotential": 565,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1022",
+            "PetType": 102,
+            "Physi": 26,
+            "PhysiApt": [
+                1703,
+                6081
+            ],
+            "Power": 26,
+            "PowerApt": [
+                275,
+                827
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102203,
+            "TemplateName": "",
+            "TemplateName_de": "Triton",
+            "TemplateName_en": "Triton",
+            "TemplateName_es": "Tritón",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Tritão",
+            "TemplateName_tr": "Triton",
+            "TemplateName_zhcn": "特里同",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1291,
+                4317
+            ],
+            "AtkPotential": 140,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 575,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1430,
+            "InitHp": 3000,
+            "Intel": 29,
+            "IntelApt": [
+                2024,
+                6044
+            ],
+            "LightResi": 0,
+            "MatPotential": 720,
+            "MdfPotential": 645,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1022",
+            "PetType": 102,
+            "Physi": 29,
+            "PhysiApt": [
+                2043,
+                7292
+            ],
+            "Power": 29,
+            "PowerApt": [
+                320,
+                992
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102204,
+            "TemplateName": "",
+            "TemplateName_de": "Triton",
+            "TemplateName_en": "Triton",
+            "TemplateName_es": "Tritón",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Tritão",
+            "TemplateName_tr": "Triton",
+            "TemplateName_zhcn": "特里同",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 34,
+            "ArmorApt": [
+                1549,
+                5194
+            ],
+            "AtkPotential": 165,
+            "ChangeSkills": [
+                713001,
+                714101,
+                717101,
+                713201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 660,
+            "DefaultSkills": [
+                710000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                710101,
+                711101,
+                712101
+            ],
+            "GrowthRate": 1876,
+            "HpPotential": 1495,
+            "InitHp": 3000,
+            "Intel": 34,
+            "IntelApt": [
+                2436,
+                7250
+            ],
+            "LightResi": 0,
+            "MatPotential": 825,
+            "MdfPotential": 740,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1022",
+            "PetType": 102,
+            "Physi": 34,
+            "PhysiApt": [
+                2448,
+                8847
+            ],
+            "Power": 34,
+            "PowerApt": [
+                387,
+                1187
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "2",
+            "TemplateId": 102205,
+            "TemplateName": "",
+            "TemplateName_de": "Triton",
+            "TemplateName_en": "Triton",
+            "TemplateName_es": "Tritón",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Tritão",
+            "TemplateName_tr": "Triton",
+            "TemplateName_zhcn": "特里同",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 18,
+            "ArmorApt": [
+                752,
+                1889
+            ],
+            "AtkPotential": 80,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 320,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 615,
+            "HpPotential": 1240,
+            "InitHp": 1500,
+            "Intel": 18,
+            "IntelApt": [
+                1179,
+                2628
+            ],
+            "LightResi": 0,
+            "MatPotential": 400,
+            "MdfPotential": 360,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1031",
+            "PetType": 103,
+            "Physi": 18,
+            "PhysiApt": [
+                1180,
+                2641
+            ],
+            "Power": 18,
+            "PowerApt": [
+                185,
+                436
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103101,
+            "TemplateName": "",
+            "TemplateName_de": "Kleiner Dämon",
+            "TemplateName_en": "Eve",
+            "TemplateName_es": "Eve",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Eve",
+            "TemplateName_tr": "Masal Perisi Eve",
+            "TemplateName_zhcn": "小妖精伊芙",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                893,
+                2256
+            ],
+            "AtkPotential": 90,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 365,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1275,
+            "InitHp": 1500,
+            "Intel": 20,
+            "IntelApt": [
+                1410,
+                3155
+            ],
+            "LightResi": 0,
+            "MatPotential": 460,
+            "MdfPotential": 410,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1031",
+            "PetType": 103,
+            "Physi": 20,
+            "PhysiApt": [
+                1420,
+                3173
+            ],
+            "Power": 20,
+            "PowerApt": [
+                226,
+                516
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103102,
+            "TemplateName": "",
+            "TemplateName_de": "Kleiner Dämon",
+            "TemplateName_en": "Eve",
+            "TemplateName_es": "Eve",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Eve",
+            "TemplateName_tr": "Masal Perisi Eve",
+            "TemplateName_zhcn": "小妖精伊芙",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                1211,
+                2699
+            ],
+            "AtkPotential": 105,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 420,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1315,
+            "InitHp": 1500,
+            "Intel": 23,
+            "IntelApt": [
+                1695,
+                3778
+            ],
+            "LightResi": 0,
+            "MatPotential": 525,
+            "MdfPotential": 470,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1031",
+            "PetType": 103,
+            "Physi": 23,
+            "PhysiApt": [
+                1703,
+                3806
+            ],
+            "Power": 23,
+            "PowerApt": [
+                275,
+                624
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103103,
+            "TemplateName": "",
+            "TemplateName_de": "Kleiner Dämon",
+            "TemplateName_en": "Eve",
+            "TemplateName_es": "Eve",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Eve",
+            "TemplateName_tr": "Masal Perisi Eve",
+            "TemplateName_zhcn": "小妖精伊芙",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1291,
+                3238
+            ],
+            "AtkPotential": 120,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 480,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1360,
+            "InitHp": 1500,
+            "Intel": 26,
+            "IntelApt": [
+                2024,
+                4534
+            ],
+            "LightResi": 0,
+            "MatPotential": 600,
+            "MdfPotential": 540,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1031",
+            "PetType": 103,
+            "Physi": 26,
+            "PhysiApt": [
+                2043,
+                4563
+            ],
+            "Power": 26,
+            "PowerApt": [
+                320,
+                745
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103104,
+            "TemplateName": "",
+            "TemplateName_de": "Kleiner Dämon",
+            "TemplateName_en": "Eve",
+            "TemplateName_es": "Eve",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Eve",
+            "TemplateName_tr": "Masal Perisi Eve",
+            "TemplateName_zhcn": "小妖精伊芙",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1549,
+                3900
+            ],
+            "AtkPotential": 135,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 550,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1410,
+            "InitHp": 1500,
+            "Intel": 29,
+            "IntelApt": [
+                2436,
+                5438
+            ],
+            "LightResi": 0,
+            "MatPotential": 690,
+            "MdfPotential": 620,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1031",
+            "PetType": 103,
+            "Physi": 29,
+            "PhysiApt": [
+                2448,
+                5532
+            ],
+            "Power": 29,
+            "PowerApt": [
+                387,
+                891
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103105,
+            "TemplateName": "",
+            "TemplateName_de": "Kleiner Dämon",
+            "TemplateName_en": "Eve",
+            "TemplateName_es": "Eve",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Eve",
+            "TemplateName_tr": "Masal Perisi Eve",
+            "TemplateName_zhcn": "小妖精伊芙",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                752,
+                2514
+            ],
+            "AtkPotential": 95,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 380,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1285,
+            "InitHp": 3000,
+            "Intel": 20,
+            "IntelApt": [
+                1179,
+                3500
+            ],
+            "LightResi": 0,
+            "MatPotential": 480,
+            "MdfPotential": 430,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1032",
+            "PetType": 103,
+            "Physi": 20,
+            "PhysiApt": [
+                1180,
+                4221
+            ],
+            "Power": 20,
+            "PowerApt": [
+                185,
+                579
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103201,
+            "TemplateName": "",
+            "TemplateName_de": "Herkules",
+            "TemplateName_en": "Hercules",
+            "TemplateName_es": "Hércules",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hércules",
+            "TemplateName_tr": "Herakles",
+            "TemplateName_zhcn": "海格力斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                893,
+                3006
+            ],
+            "AtkPotential": 110,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 440,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1330,
+            "InitHp": 3000,
+            "Intel": 23,
+            "IntelApt": [
+                1410,
+                4202
+            ],
+            "LightResi": 0,
+            "MatPotential": 550,
+            "MdfPotential": 495,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1032",
+            "PetType": 103,
+            "Physi": 23,
+            "PhysiApt": [
+                1420,
+                5068
+            ],
+            "Power": 23,
+            "PowerApt": [
+                226,
+                688
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103202,
+            "TemplateName": "",
+            "TemplateName_de": "Herkules",
+            "TemplateName_en": "Hercules",
+            "TemplateName_es": "Hércules",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hércules",
+            "TemplateName_tr": "Herakles",
+            "TemplateName_zhcn": "海格力斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1211,
+                3598
+            ],
+            "AtkPotential": 125,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 500,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1375,
+            "InitHp": 3000,
+            "Intel": 26,
+            "IntelApt": [
+                1695,
+                5036
+            ],
+            "LightResi": 0,
+            "MatPotential": 630,
+            "MdfPotential": 565,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1032",
+            "PetType": 103,
+            "Physi": 26,
+            "PhysiApt": [
+                1703,
+                6081
+            ],
+            "Power": 26,
+            "PowerApt": [
+                275,
+                827
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103203,
+            "TemplateName": "",
+            "TemplateName_de": "Herkules",
+            "TemplateName_en": "Hercules",
+            "TemplateName_es": "Hércules",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hércules",
+            "TemplateName_tr": "Herakles",
+            "TemplateName_zhcn": "海格力斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1291,
+                4317
+            ],
+            "AtkPotential": 140,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 575,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1430,
+            "InitHp": 3000,
+            "Intel": 29,
+            "IntelApt": [
+                2024,
+                6044
+            ],
+            "LightResi": 0,
+            "MatPotential": 720,
+            "MdfPotential": 645,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1032",
+            "PetType": 103,
+            "Physi": 29,
+            "PhysiApt": [
+                2043,
+                7292
+            ],
+            "Power": 29,
+            "PowerApt": [
+                320,
+                992
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103204,
+            "TemplateName": "",
+            "TemplateName_de": "Herkules",
+            "TemplateName_en": "Hercules",
+            "TemplateName_es": "Hércules",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hércules",
+            "TemplateName_tr": "Herakles",
+            "TemplateName_zhcn": "海格力斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 34,
+            "ArmorApt": [
+                1549,
+                5194
+            ],
+            "AtkPotential": 165,
+            "ChangeSkills": [
+                722001,
+                723201,
+                724101,
+                726101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 660,
+            "DefaultSkills": [
+                719000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                719101,
+                720101,
+                721101
+            ],
+            "GrowthRate": 1876,
+            "HpPotential": 1495,
+            "InitHp": 3000,
+            "Intel": 34,
+            "IntelApt": [
+                2436,
+                7250
+            ],
+            "LightResi": 0,
+            "MatPotential": 825,
+            "MdfPotential": 740,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1032",
+            "PetType": 103,
+            "Physi": 34,
+            "PhysiApt": [
+                2448,
+                8847
+            ],
+            "Power": 34,
+            "PowerApt": [
+                387,
+                1187
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "3",
+            "TemplateId": 103205,
+            "TemplateName": "",
+            "TemplateName_de": "Herkules",
+            "TemplateName_en": "Hercules",
+            "TemplateName_es": "Hércules",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hércules",
+            "TemplateName_tr": "Herakles",
+            "TemplateName_zhcn": "海格力斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 18,
+            "ArmorApt": [
+                752,
+                1889
+            ],
+            "AtkPotential": 400,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 360,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 615,
+            "HpPotential": 1240,
+            "InitHp": 1500,
+            "Intel": 18,
+            "IntelApt": [
+                185,
+                436
+            ],
+            "LightResi": 0,
+            "MatPotential": 80,
+            "MdfPotential": 320,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1041",
+            "PetType": 104,
+            "Physi": 18,
+            "PhysiApt": [
+                1180,
+                2641
+            ],
+            "Power": 18,
+            "PowerApt": [
+                1179,
+                2628
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104101,
+            "TemplateName": "",
+            "TemplateName_de": "Pan",
+            "TemplateName_en": "Pan",
+            "TemplateName_es": "Pan",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Pan",
+            "TemplateName_tr": "Pan",
+            "TemplateName_zhcn": "牧神潘",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                893,
+                2256
+            ],
+            "AtkPotential": 460,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 410,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1275,
+            "InitHp": 1500,
+            "Intel": 20,
+            "IntelApt": [
+                226,
+                516
+            ],
+            "LightResi": 0,
+            "MatPotential": 90,
+            "MdfPotential": 365,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1041",
+            "PetType": 104,
+            "Physi": 20,
+            "PhysiApt": [
+                1420,
+                3173
+            ],
+            "Power": 20,
+            "PowerApt": [
+                1410,
+                3155
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104102,
+            "TemplateName": "",
+            "TemplateName_de": "Pan",
+            "TemplateName_en": "Pan",
+            "TemplateName_es": "Pan",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Pan",
+            "TemplateName_tr": "Pan",
+            "TemplateName_zhcn": "牧神潘",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                1211,
+                2699
+            ],
+            "AtkPotential": 525,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 470,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1315,
+            "InitHp": 1500,
+            "Intel": 23,
+            "IntelApt": [
+                275,
+                624
+            ],
+            "LightResi": 0,
+            "MatPotential": 105,
+            "MdfPotential": 420,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1041",
+            "PetType": 104,
+            "Physi": 23,
+            "PhysiApt": [
+                1703,
+                3806
+            ],
+            "Power": 23,
+            "PowerApt": [
+                1695,
+                3778
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104103,
+            "TemplateName": "",
+            "TemplateName_de": "Pan",
+            "TemplateName_en": "Pan",
+            "TemplateName_es": "Pan",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Pan",
+            "TemplateName_tr": "Pan",
+            "TemplateName_zhcn": "牧神潘",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1291,
+                3238
+            ],
+            "AtkPotential": 600,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 540,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1360,
+            "InitHp": 1500,
+            "Intel": 26,
+            "IntelApt": [
+                320,
+                745
+            ],
+            "LightResi": 0,
+            "MatPotential": 120,
+            "MdfPotential": 480,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1041",
+            "PetType": 104,
+            "Physi": 26,
+            "PhysiApt": [
+                2043,
+                4563
+            ],
+            "Power": 26,
+            "PowerApt": [
+                2024,
+                4534
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104104,
+            "TemplateName": "",
+            "TemplateName_de": "Pan",
+            "TemplateName_en": "Pan",
+            "TemplateName_es": "Pan",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Pan",
+            "TemplateName_tr": "Pan",
+            "TemplateName_zhcn": "牧神潘",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1549,
+                3900
+            ],
+            "AtkPotential": 690,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 620,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1410,
+            "InitHp": 1500,
+            "Intel": 29,
+            "IntelApt": [
+                387,
+                891
+            ],
+            "LightResi": 0,
+            "MatPotential": 135,
+            "MdfPotential": 550,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1041",
+            "PetType": 104,
+            "Physi": 29,
+            "PhysiApt": [
+                2448,
+                5532
+            ],
+            "Power": 29,
+            "PowerApt": [
+                2436,
+                5438
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104105,
+            "TemplateName": "",
+            "TemplateName_de": "Pan",
+            "TemplateName_en": "Pan",
+            "TemplateName_es": "Pan",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Pan",
+            "TemplateName_tr": "Pan",
+            "TemplateName_zhcn": "牧神潘",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 20,
+            "ArmorApt": [
+                752,
+                2514
+            ],
+            "AtkPotential": 480,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 430,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 769,
+            "HpPotential": 1285,
+            "InitHp": 3000,
+            "Intel": 20,
+            "IntelApt": [
+                185,
+                579
+            ],
+            "LightResi": 0,
+            "MatPotential": 95,
+            "MdfPotential": 380,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1042",
+            "PetType": 104,
+            "Physi": 20,
+            "PhysiApt": [
+                1180,
+                4221
+            ],
+            "Power": 20,
+            "PowerApt": [
+                1179,
+                3500
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104201,
+            "TemplateName": "",
+            "TemplateName_de": "Medusa",
+            "TemplateName_en": "Medusa",
+            "TemplateName_es": "Medusa",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Medusa",
+            "TemplateName_tr": "Medusa",
+            "TemplateName_zhcn": "美杜莎",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 23,
+            "ArmorApt": [
+                893,
+                3006
+            ],
+            "AtkPotential": 550,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 495,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 961,
+            "HpPotential": 1330,
+            "InitHp": 3000,
+            "Intel": 23,
+            "IntelApt": [
+                226,
+                688
+            ],
+            "LightResi": 0,
+            "MatPotential": 110,
+            "MdfPotential": 440,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1042",
+            "PetType": 104,
+            "Physi": 23,
+            "PhysiApt": [
+                1420,
+                5068
+            ],
+            "Power": 23,
+            "PowerApt": [
+                1410,
+                4202
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104202,
+            "TemplateName": "",
+            "TemplateName_de": "Medusa",
+            "TemplateName_en": "Medusa",
+            "TemplateName_es": "Medusa",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Medusa",
+            "TemplateName_tr": "Medusa",
+            "TemplateName_zhcn": "美杜莎",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 26,
+            "ArmorApt": [
+                1211,
+                3598
+            ],
+            "AtkPotential": 630,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 565,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 1201,
+            "HpPotential": 1375,
+            "InitHp": 3000,
+            "Intel": 26,
+            "IntelApt": [
+                275,
+                827
+            ],
+            "LightResi": 0,
+            "MatPotential": 125,
+            "MdfPotential": 500,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1042",
+            "PetType": 104,
+            "Physi": 26,
+            "PhysiApt": [
+                1703,
+                6081
+            ],
+            "Power": 26,
+            "PowerApt": [
+                1695,
+                5036
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104203,
+            "TemplateName": "",
+            "TemplateName_de": "Medusa",
+            "TemplateName_en": "Medusa",
+            "TemplateName_es": "Medusa",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Medusa",
+            "TemplateName_tr": "Medusa",
+            "TemplateName_zhcn": "美杜莎",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 29,
+            "ArmorApt": [
+                1291,
+                4317
+            ],
+            "AtkPotential": 720,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 645,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 1501,
+            "HpPotential": 1430,
+            "InitHp": 3000,
+            "Intel": 29,
+            "IntelApt": [
+                320,
+                992
+            ],
+            "LightResi": 0,
+            "MatPotential": 140,
+            "MdfPotential": 575,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1042",
+            "PetType": 104,
+            "Physi": 29,
+            "PhysiApt": [
+                2043,
+                7292
+            ],
+            "Power": 29,
+            "PowerApt": [
+                2024,
+                6044
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104204,
+            "TemplateName": "",
+            "TemplateName_de": "Medusa",
+            "TemplateName_en": "Medusa",
+            "TemplateName_es": "Medusa",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Medusa",
+            "TemplateName_tr": "Medusa",
+            "TemplateName_zhcn": "美杜莎",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 34,
+            "ArmorApt": [
+                1549,
+                5194
+            ],
+            "AtkPotential": 825,
+            "ChangeSkills": [
+                731001,
+                735101,
+                733101,
+                731201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 740,
+            "DefaultSkills": [
+                728000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                728101,
+                729101,
+                730101
+            ],
+            "GrowthRate": 1876,
+            "HpPotential": 1495,
+            "InitHp": 3000,
+            "Intel": 34,
+            "IntelApt": [
+                387,
+                1187
+            ],
+            "LightResi": 0,
+            "MatPotential": 165,
+            "MdfPotential": 660,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1042",
+            "PetType": 104,
+            "Physi": 34,
+            "PhysiApt": [
+                2448,
+                8847
+            ],
+            "Power": 34,
+            "PowerApt": [
+                2436,
+                7250
+            ],
+            "Property1": 1,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "4",
+            "TemplateId": 104205,
+            "TemplateName": "",
+            "TemplateName_de": "Medusa",
+            "TemplateName_en": "Medusa",
+            "TemplateName_es": "Medusa",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Medusa",
+            "TemplateName_tr": "Medusa",
+            "TemplateName_zhcn": "美杜莎",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 19,
+            "ArmorApt": [
+                752,
+                1889
+            ],
+            "AtkPotential": 400,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 360,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 676,
+            "HpPotential": 1240,
+            "InitHp": 1500,
+            "Intel": 19,
+            "IntelApt": [
+                185,
+                436
+            ],
+            "LightResi": 0,
+            "MatPotential": 80,
+            "MdfPotential": 320,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1051",
+            "PetType": 105,
+            "Physi": 19,
+            "PhysiApt": [
+                1180,
+                2641
+            ],
+            "Power": 19,
+            "PowerApt": [
+                1179,
+                2628
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105101,
+            "TemplateName": "",
+            "TemplateName_de": "Hades",
+            "TemplateName_en": "Hades",
+            "TemplateName_es": "Hades",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hades",
+            "TemplateName_tr": "Hades",
+            "TemplateName_zhcn": "冥王哈迪斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 21,
+            "ArmorApt": [
+                893,
+                2256
+            ],
+            "AtkPotential": 460,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 410,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 844,
+            "HpPotential": 1275,
+            "InitHp": 1500,
+            "Intel": 21,
+            "IntelApt": [
+                226,
+                516
+            ],
+            "LightResi": 0,
+            "MatPotential": 90,
+            "MdfPotential": 365,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1051",
+            "PetType": 105,
+            "Physi": 21,
+            "PhysiApt": [
+                1420,
+                3173
+            ],
+            "Power": 21,
+            "PowerApt": [
+                1410,
+                3155
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105102,
+            "TemplateName": "",
+            "TemplateName_de": "Hades",
+            "TemplateName_en": "Hades",
+            "TemplateName_es": "Hades",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hades",
+            "TemplateName_tr": "Hades",
+            "TemplateName_zhcn": "冥王哈迪斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 24,
+            "ArmorApt": [
+                1211,
+                2699
+            ],
+            "AtkPotential": 525,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 470,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 1056,
+            "HpPotential": 1315,
+            "InitHp": 1500,
+            "Intel": 24,
+            "IntelApt": [
+                275,
+                624
+            ],
+            "LightResi": 0,
+            "MatPotential": 105,
+            "MdfPotential": 420,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1051",
+            "PetType": 105,
+            "Physi": 24,
+            "PhysiApt": [
+                1703,
+                3806
+            ],
+            "Power": 24,
+            "PowerApt": [
+                1695,
+                3778
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105103,
+            "TemplateName": "",
+            "TemplateName_de": "Hades",
+            "TemplateName_en": "Hades",
+            "TemplateName_es": "Hades",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hades",
+            "TemplateName_tr": "Hades",
+            "TemplateName_zhcn": "冥王哈迪斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 27,
+            "ArmorApt": [
+                1291,
+                3238
+            ],
+            "AtkPotential": 600,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 540,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 1320,
+            "HpPotential": 1360,
+            "InitHp": 1500,
+            "Intel": 27,
+            "IntelApt": [
+                320,
+                745
+            ],
+            "LightResi": 0,
+            "MatPotential": 120,
+            "MdfPotential": 480,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1051",
+            "PetType": 105,
+            "Physi": 27,
+            "PhysiApt": [
+                2043,
+                4563
+            ],
+            "Power": 27,
+            "PowerApt": [
+                2024,
+                4534
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105104,
+            "TemplateName": "",
+            "TemplateName_de": "Hades",
+            "TemplateName_en": "Hades",
+            "TemplateName_es": "Hades",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hades",
+            "TemplateName_tr": "Hades",
+            "TemplateName_zhcn": "冥王哈迪斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 31,
+            "ArmorApt": [
+                1549,
+                3900
+            ],
+            "AtkPotential": 690,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 620,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 1650,
+            "HpPotential": 1410,
+            "InitHp": 1500,
+            "Intel": 31,
+            "IntelApt": [
+                387,
+                891
+            ],
+            "LightResi": 0,
+            "MatPotential": 135,
+            "MdfPotential": 550,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1051",
+            "PetType": 105,
+            "Physi": 31,
+            "PhysiApt": [
+                2448,
+                5532
+            ],
+            "Power": 31,
+            "PowerApt": [
+                2436,
+                5438
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105105,
+            "TemplateName": "",
+            "TemplateName_de": "Hades",
+            "TemplateName_en": "Hades",
+            "TemplateName_es": "Hades",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Hades",
+            "TemplateName_tr": "Hades",
+            "TemplateName_zhcn": "冥王哈迪斯",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 21,
+            "ArmorApt": [
+                752,
+                2514
+            ],
+            "AtkPotential": 480,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 430,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 844,
+            "HpPotential": 1285,
+            "InitHp": 3000,
+            "Intel": 21,
+            "IntelApt": [
+                185,
+                579
+            ],
+            "LightResi": 0,
+            "MatPotential": 95,
+            "MdfPotential": 380,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1052",
+            "PetType": 105,
+            "Physi": 21,
+            "PhysiApt": [
+                1180,
+                4221
+            ],
+            "Power": 21,
+            "PowerApt": [
+                1179,
+                3500
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105201,
+            "TemplateName": "",
+            "TemplateName_de": "Gaia",
+            "TemplateName_en": "Gaia",
+            "TemplateName_es": "Gaia",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Gaia",
+            "TemplateName_tr": "Gaia",
+            "TemplateName_zhcn": "盖娅",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 24,
+            "ArmorApt": [
+                893,
+                3006
+            ],
+            "AtkPotential": 550,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 495,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 1056,
+            "HpPotential": 1330,
+            "InitHp": 3000,
+            "Intel": 24,
+            "IntelApt": [
+                226,
+                688
+            ],
+            "LightResi": 0,
+            "MatPotential": 110,
+            "MdfPotential": 440,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1052",
+            "PetType": 105,
+            "Physi": 24,
+            "PhysiApt": [
+                1420,
+                5068
+            ],
+            "Power": 24,
+            "PowerApt": [
+                1410,
+                4202
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105202,
+            "TemplateName": "",
+            "TemplateName_de": "Gaia",
+            "TemplateName_en": "Gaia",
+            "TemplateName_es": "Gaia",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Gaia",
+            "TemplateName_tr": "Gaia",
+            "TemplateName_zhcn": "盖娅",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 27,
+            "ArmorApt": [
+                1211,
+                3598
+            ],
+            "AtkPotential": 630,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 565,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 1320,
+            "HpPotential": 1375,
+            "InitHp": 3000,
+            "Intel": 27,
+            "IntelApt": [
+                275,
+                827
+            ],
+            "LightResi": 0,
+            "MatPotential": 125,
+            "MdfPotential": 500,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1052",
+            "PetType": 105,
+            "Physi": 27,
+            "PhysiApt": [
+                1703,
+                6081
+            ],
+            "Power": 27,
+            "PowerApt": [
+                1695,
+                5036
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105203,
+            "TemplateName": "",
+            "TemplateName_de": "Gaia",
+            "TemplateName_en": "Gaia",
+            "TemplateName_es": "Gaia",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Gaia",
+            "TemplateName_tr": "Gaia",
+            "TemplateName_zhcn": "盖娅",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 31,
+            "ArmorApt": [
+                1291,
+                4317
+            ],
+            "AtkPotential": 720,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 645,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 1650,
+            "HpPotential": 1430,
+            "InitHp": 3000,
+            "Intel": 31,
+            "IntelApt": [
+                320,
+                992
+            ],
+            "LightResi": 0,
+            "MatPotential": 140,
+            "MdfPotential": 575,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1052",
+            "PetType": 105,
+            "Physi": 31,
+            "PhysiApt": [
+                2043,
+                7292
+            ],
+            "Power": 31,
+            "PowerApt": [
+                2024,
+                6044
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105204,
+            "TemplateName": "",
+            "TemplateName_de": "Gaia",
+            "TemplateName_en": "Gaia",
+            "TemplateName_es": "Gaia",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Gaia",
+            "TemplateName_tr": "Gaia",
+            "TemplateName_zhcn": "盖娅",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 36,
+            "ArmorApt": [
+                1549,
+                5194
+            ],
+            "AtkPotential": 825,
+            "ChangeSkills": [
+                740001,
+                741201,
+                742101,
+                744101
+            ],
+            "DarkResi": 0,
+            "DefPotential": 740,
+            "DefaultSkills": [
+                737000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                737101,
+                738101,
+                739101
+            ],
+            "GrowthRate": 2062,
+            "HpPotential": 1495,
+            "InitHp": 3000,
+            "Intel": 36,
+            "IntelApt": [
+                387,
+                1187
+            ],
+            "LightResi": 0,
+            "MatPotential": 165,
+            "MdfPotential": 660,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1052",
+            "PetType": 105,
+            "Physi": 36,
+            "PhysiApt": [
+                2448,
+                8847
+            ],
+            "Power": 36,
+            "PowerApt": [
+                2436,
+                7250
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "5",
+            "TemplateId": 105205,
+            "TemplateName": "",
+            "TemplateName_de": "Gaia",
+            "TemplateName_en": "Gaia",
+            "TemplateName_es": "Gaia",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Gaia",
+            "TemplateName_tr": "Gaia",
+            "TemplateName_zhcn": "盖娅",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 19,
+            "ArmorApt": [
+                752,
+                1889
+            ],
+            "AtkPotential": 80,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 320,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 676,
+            "HpPotential": 1240,
+            "InitHp": 1500,
+            "Intel": 19,
+            "IntelApt": [
+                1179,
+                2628
+            ],
+            "LightResi": 0,
+            "MatPotential": 400,
+            "MdfPotential": 360,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1061",
+            "PetType": 106,
+            "Physi": 19,
+            "PhysiApt": [
+                1180,
+                2641
+            ],
+            "Power": 19,
+            "PowerApt": [
+                185,
+                436
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106101,
+            "TemplateName": "",
+            "TemplateName_de": "Apollo",
+            "TemplateName_en": "Apollo",
+            "TemplateName_es": "Apolo",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Apolo",
+            "TemplateName_tr": "Apollo",
+            "TemplateName_zhcn": "阿波罗",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 21,
+            "ArmorApt": [
+                893,
+                2256
+            ],
+            "AtkPotential": 90,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 365,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 844,
+            "HpPotential": 1275,
+            "InitHp": 1500,
+            "Intel": 21,
+            "IntelApt": [
+                1410,
+                3155
+            ],
+            "LightResi": 0,
+            "MatPotential": 460,
+            "MdfPotential": 410,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1061",
+            "PetType": 106,
+            "Physi": 21,
+            "PhysiApt": [
+                1420,
+                3173
+            ],
+            "Power": 21,
+            "PowerApt": [
+                226,
+                516
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106102,
+            "TemplateName": "",
+            "TemplateName_de": "Apollo",
+            "TemplateName_en": "Apollo",
+            "TemplateName_es": "Apolo",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Apolo",
+            "TemplateName_tr": "Apollo",
+            "TemplateName_zhcn": "阿波罗",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 24,
+            "ArmorApt": [
+                1211,
+                2699
+            ],
+            "AtkPotential": 105,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 420,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 1056,
+            "HpPotential": 1315,
+            "InitHp": 1500,
+            "Intel": 24,
+            "IntelApt": [
+                1695,
+                3778
+            ],
+            "LightResi": 0,
+            "MatPotential": 525,
+            "MdfPotential": 470,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1061",
+            "PetType": 106,
+            "Physi": 24,
+            "PhysiApt": [
+                1703,
+                3806
+            ],
+            "Power": 24,
+            "PowerApt": [
+                275,
+                624
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106103,
+            "TemplateName": "",
+            "TemplateName_de": "Apollo",
+            "TemplateName_en": "Apollo",
+            "TemplateName_es": "Apolo",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Apolo",
+            "TemplateName_tr": "Apollo",
+            "TemplateName_zhcn": "阿波罗",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 27,
+            "ArmorApt": [
+                1291,
+                3238
+            ],
+            "AtkPotential": 120,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 480,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 1320,
+            "HpPotential": 1360,
+            "InitHp": 1500,
+            "Intel": 27,
+            "IntelApt": [
+                2024,
+                4534
+            ],
+            "LightResi": 0,
+            "MatPotential": 600,
+            "MdfPotential": 540,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1061",
+            "PetType": 106,
+            "Physi": 27,
+            "PhysiApt": [
+                2043,
+                4563
+            ],
+            "Power": 27,
+            "PowerApt": [
+                320,
+                745
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106104,
+            "TemplateName": "",
+            "TemplateName_de": "Apollo",
+            "TemplateName_en": "Apollo",
+            "TemplateName_es": "Apolo",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Apolo",
+            "TemplateName_tr": "Apollo",
+            "TemplateName_zhcn": "阿波罗",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 31,
+            "ArmorApt": [
+                1549,
+                3900
+            ],
+            "AtkPotential": 135,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 550,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 1650,
+            "HpPotential": 1410,
+            "InitHp": 1500,
+            "Intel": 31,
+            "IntelApt": [
+                2436,
+                5438
+            ],
+            "LightResi": 0,
+            "MatPotential": 690,
+            "MdfPotential": 620,
+            "NeedGrade": 10,
+            "PetAvatar": "/pet_1061",
+            "PetType": 106,
+            "Physi": 31,
+            "PhysiApt": [
+                2448,
+                5532
+            ],
+            "Power": 31,
+            "PowerApt": [
+                387,
+                891
+            ],
+            "Property1": 2,
+            "Property2": 1,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106105,
+            "TemplateName": "",
+            "TemplateName_de": "Apollo",
+            "TemplateName_en": "Apollo",
+            "TemplateName_es": "Apolo",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Apolo",
+            "TemplateName_tr": "Apollo",
+            "TemplateName_zhcn": "阿波罗",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 21,
+            "ArmorApt": [
+                752,
+                2514
+            ],
+            "AtkPotential": 95,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 380,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 844,
+            "HpPotential": 1285,
+            "InitHp": 3000,
+            "Intel": 21,
+            "IntelApt": [
+                1179,
+                3500
+            ],
+            "LightResi": 0,
+            "MatPotential": 480,
+            "MdfPotential": 430,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1062",
+            "PetType": 106,
+            "Physi": 21,
+            "PhysiApt": [
+                1180,
+                4221
+            ],
+            "Power": 21,
+            "PowerApt": [
+                185,
+                579
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 1,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106201,
+            "TemplateName": "",
+            "TemplateName_de": "Athena",
+            "TemplateName_en": "Athena",
+            "TemplateName_es": "Atenea",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Atena",
+            "TemplateName_tr": "Athena",
+            "TemplateName_zhcn": "雅典娜",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 24,
+            "ArmorApt": [
+                893,
+                3006
+            ],
+            "AtkPotential": 110,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 440,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 1056,
+            "HpPotential": 1330,
+            "InitHp": 3000,
+            "Intel": 24,
+            "IntelApt": [
+                1410,
+                4202
+            ],
+            "LightResi": 0,
+            "MatPotential": 550,
+            "MdfPotential": 495,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1062",
+            "PetType": 106,
+            "Physi": 24,
+            "PhysiApt": [
+                1420,
+                5068
+            ],
+            "Power": 24,
+            "PowerApt": [
+                226,
+                688
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 2,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106202,
+            "TemplateName": "",
+            "TemplateName_de": "Athena",
+            "TemplateName_en": "Athena",
+            "TemplateName_es": "Atenea",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Atena",
+            "TemplateName_tr": "Athena",
+            "TemplateName_zhcn": "雅典娜",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 27,
+            "ArmorApt": [
+                1211,
+                3598
+            ],
+            "AtkPotential": 125,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 500,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 1320,
+            "HpPotential": 1375,
+            "InitHp": 3000,
+            "Intel": 27,
+            "IntelApt": [
+                1695,
+                5036
+            ],
+            "LightResi": 0,
+            "MatPotential": 630,
+            "MdfPotential": 565,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1062",
+            "PetType": 106,
+            "Physi": 27,
+            "PhysiApt": [
+                1703,
+                6081
+            ],
+            "Power": 27,
+            "PowerApt": [
+                275,
+                827
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 3,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106203,
+            "TemplateName": "",
+            "TemplateName_de": "Athena",
+            "TemplateName_en": "Athena",
+            "TemplateName_es": "Atenea",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Atena",
+            "TemplateName_tr": "Athena",
+            "TemplateName_zhcn": "雅典娜",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 31,
+            "ArmorApt": [
+                1291,
+                4317
+            ],
+            "AtkPotential": 140,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 575,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 1650,
+            "HpPotential": 1430,
+            "InitHp": 3000,
+            "Intel": 31,
+            "IntelApt": [
+                2024,
+                6044
+            ],
+            "LightResi": 0,
+            "MatPotential": 720,
+            "MdfPotential": 645,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1062",
+            "PetType": 106,
+            "Physi": 31,
+            "PhysiApt": [
+                2043,
+                7292
+            ],
+            "Power": 31,
+            "PowerApt": [
+                320,
+                992
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 4,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106204,
+            "TemplateName": "",
+            "TemplateName_de": "Athena",
+            "TemplateName_en": "Athena",
+            "TemplateName_es": "Atenea",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Atena",
+            "TemplateName_tr": "Athena",
+            "TemplateName_zhcn": "雅典娜",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        },
+        {
+            "Armor": 36,
+            "ArmorApt": [
+                1549,
+                5194
+            ],
+            "AtkPotential": 165,
+            "ChangeSkills": [
+                749001,
+                752101,
+                753101,
+                749201
+            ],
+            "DarkResi": 0,
+            "DefPotential": 660,
+            "DefaultSkills": [
+                746000
+            ],
+            "ElectResi": 0,
+            "FireResi": 0,
+            "FollowSkills": [
+                746101,
+                747101,
+                748101
+            ],
+            "GrowthRate": 2062,
+            "HpPotential": 1495,
+            "InitHp": 3000,
+            "Intel": 36,
+            "IntelApt": [
+                2436,
+                7250
+            ],
+            "LightResi": 0,
+            "MatPotential": 825,
+            "MdfPotential": 740,
+            "NeedGrade": 20,
+            "PetAvatar": "/pet_1062",
+            "PetType": 106,
+            "Physi": 36,
+            "PhysiApt": [
+                2448,
+                8847
+            ],
+            "Power": 36,
+            "PowerApt": [
+                387,
+                1187
+            ],
+            "Property1": 2,
+            "Property2": 2,
+            "Property3": 0,
+            "Property4": 0,
+            "Property5": 0,
+            "Property6": 0,
+            "Quality": 5,
+            "ResiAttackProperty": "6",
+            "TemplateId": 106205,
+            "TemplateName": "",
+            "TemplateName_de": "Athena",
+            "TemplateName_en": "Athena",
+            "TemplateName_es": "Atenea",
+            "TemplateName_fr": "",
+            "TemplateName_pt": "Atena",
+            "TemplateName_tr": "Athena",
+            "TemplateName_zhcn": "雅典娜",
+            "TemplateName_zhtw": "",
+            "WaterResi": 0,
+            "WindResi": 0
+        }
+    ]
+}

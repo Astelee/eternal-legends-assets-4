@@ -1,0 +1,279 @@
+{
+    "t_s_gemmazehelp": [
+        {
+            "Exp": 1,
+            "HelpNum": 1,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 1,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 2,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 2,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 3,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 3,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 4,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 4,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 5,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 5,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 6,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 6,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 7,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 7,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 8,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 8,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 9,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 9,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 20
+        },
+        {
+            "Exp": 1,
+            "HelpNum": 10,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 10,
+            "Rate": 10,
+            "Reward": 2131030,
+            "RewardNum": 2,
+            "Score": 80
+        },
+        {
+            "Exp": 2,
+            "HelpNum": 11,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 11,
+            "Rate": 10,
+            "Reward": 2131031,
+            "RewardNum": 2,
+            "Score": 80
+        },
+        {
+            "Exp": 2,
+            "HelpNum": 12,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 12,
+            "Rate": 10,
+            "Reward": 2131031,
+            "RewardNum": 2,
+            "Score": 80
+        },
+        {
+            "Exp": 2,
+            "HelpNum": 13,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 13,
+            "Rate": 10,
+            "Reward": 2131031,
+            "RewardNum": 2,
+            "Score": 80
+        },
+        {
+            "Exp": 2,
+            "HelpNum": 14,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 14,
+            "Rate": 10,
+            "Reward": 2131031,
+            "RewardNum": 2,
+            "Score": 80
+        },
+        {
+            "Exp": 2,
+            "HelpNum": 15,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 20,
+            "Id": 15,
+            "Rate": 10,
+            "Reward": 2131031,
+            "RewardNum": 2,
+            "Score": 80
+        },
+        {
+            "Exp": 3,
+            "HelpNum": 16,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 16,
+            "Rate": 5,
+            "Reward": 2131032,
+            "RewardNum": 2,
+            "Score": 200
+        },
+        {
+            "Exp": 3,
+            "HelpNum": 17,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 17,
+            "Rate": 5,
+            "Reward": 2131032,
+            "RewardNum": 2,
+            "Score": 200
+        },
+        {
+            "Exp": 3,
+            "HelpNum": 18,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 18,
+            "Rate": 5,
+            "Reward": 2131032,
+            "RewardNum": 2,
+            "Score": 200
+        },
+        {
+            "Exp": 3,
+            "HelpNum": 19,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 19,
+            "Rate": 5,
+            "Reward": 2131032,
+            "RewardNum": 2,
+            "Score": 200
+        },
+        {
+            "Exp": 5,
+            "HelpNum": 20,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 20,
+            "Rate": 5,
+            "Reward": 2131032,
+            "RewardNum": 2,
+            "Score": 200
+        },
+        {
+            "Exp": 5,
+            "HelpNum": 21,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 21,
+            "Rate": 5,
+            "Reward": 2131033,
+            "RewardNum": 3,
+            "Score": 200
+        },
+        {
+            "Exp": 5,
+            "HelpNum": 22,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 22,
+            "Rate": 5,
+            "Reward": 2131033,
+            "RewardNum": 3,
+            "Score": 200
+        },
+        {
+            "Exp": 5,
+            "HelpNum": 23,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 23,
+            "Rate": 5,
+            "Reward": 2131033,
+            "RewardNum": 3,
+            "Score": 200
+        },
+        {
+            "Exp": 15,
+            "HelpNum": 24,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 30,
+            "Id": 24,
+            "Rate": 2,
+            "Reward": 2131033,
+            "RewardNum": 3,
+            "Score": 500
+        },
+        {
+            "Exp": 20,
+            "HelpNum": 25,
+            "HelpReward": 2030101,
+            "HelpRewardNum": 50,
+            "Id": 25,
+            "Rate": 2,
+            "Reward": 2131034,
+            "RewardNum": 4,
+            "Score": 500
+        }
+    ]
+}

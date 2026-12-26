@@ -1,0 +1,2692 @@
+{
+    "t_s_actiontemplate": [
+        {
+            "ActionId": 3,
+            "ActionName": "胜利",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 0
+        },
+        {
+            "ActionId": 999,
+            "ActionName": "临时动作",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 1001,
+            "ActionName": "枪兵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 1002,
+            "ActionName": "枪兵，技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 2001,
+            "ActionName": "弓手，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 2002,
+            "ActionName": "弓手，技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 3001,
+            "ActionName": "剑士，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 3002,
+            "ActionName": "剑士，技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 4001,
+            "ActionName": "狮鹫，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 4002,
+            "ActionName": "狮鹫，技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 5001,
+            "ActionName": "祭司，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 5002,
+            "ActionName": "祭司，技能，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 6001,
+            "ActionName": "骑士，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 6002,
+            "ActionName": "骑士，技能，列伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7001,
+            "ActionName": "天使，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7002,
+            "ActionName": "天使，技能，单体加血",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7010,
+            "ActionName": "火英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7021,
+            "ActionName": "火英灵，跟随技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7031,
+            "ActionName": "火英灵，跟随技能，debuff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7040,
+            "ActionName": "火英灵，炎击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7041,
+            "ActionName": "火英灵，炎噬/烈焰灼烧",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7051,
+            "ActionName": "火英灵，炼狱冥炎/熔岩吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7061,
+            "ActionName": "火英灵，炎龙闪",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7071,
+            "ActionName": "火英灵，烈焰风暴，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7081,
+            "ActionName": "火英灵，火神审判",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7091,
+            "ActionName": "火英灵，火神祝福",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7092,
+            "ActionName": "火英灵，冥河颂",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7100,
+            "ActionName": "水英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7111,
+            "ActionName": "水英灵，跟随技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7121,
+            "ActionName": "水英灵，跟随技能，单体加血",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7130,
+            "ActionName": "水英灵，水之冲击/冰箭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7131,
+            "ActionName": "水英灵，元素冰盾/水疗",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7151,
+            "ActionName": "水英灵，祈灵之雨",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7161,
+            "ActionName": "水英灵，毁灭海啸，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7171,
+            "ActionName": "水英灵，海冰地狱",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7181,
+            "ActionName": "水英灵，水神祝福",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7182,
+            "ActionName": "水英灵，冰晶护盾",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7183,
+            "ActionName": "水英灵，水灵之殇",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7185,
+            "ActionName": "电英灵，跟随技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7186,
+            "ActionName": "电英灵，跟随技能，buff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7190,
+            "ActionName": "电英灵，普攻/魔雷之触",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7221,
+            "ActionName": "电英灵，千钧雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7231,
+            "ActionName": "电英灵，神罚之雷/连锁电击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7241,
+            "ActionName": "电英灵，电流溅射/雷霆领域",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7251,
+            "ActionName": "电英灵，雷牙狂突，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7261,
+            "ActionName": "电英灵，雷霆劈斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7271,
+            "ActionName": "电英灵，雷神祝福/雷霆洗礼，buff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7280,
+            "ActionName": "风英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7291,
+            "ActionName": "风英灵，跟随技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7301,
+            "ActionName": "风英灵，跟随技能/空斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7310,
+            "ActionName": "风英灵，风袭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7321,
+            "ActionName": "风英灵，风之守护",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7331,
+            "ActionName": "风英灵，裂风舞阵",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7341,
+            "ActionName": "风英灵，风神斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7351,
+            "ActionName": "风英灵，末日飓风，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7361,
+            "ActionName": "风英灵，风神祝福/风系祝福",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7362,
+            "ActionName": "风英灵，风之壁垒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7363,
+            "ActionName": "风英灵，窃取",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7370,
+            "ActionName": "暗英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7381,
+            "ActionName": "暗英灵，跟随技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7391,
+            "ActionName": "暗英灵，跟随技能，buff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7400,
+            "ActionName": "暗英灵，暗影突击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7401,
+            "ActionName": "暗英灵，邪恶腐蚀",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7411,
+            "ActionName": "暗英灵，驱散魔法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7421,
+            "ActionName": "暗英灵，灵魂吸取",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7431,
+            "ActionName": "暗英灵，魔王凝视",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7441,
+            "ActionName": "暗英灵，无尽吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7451,
+            "ActionName": "暗英灵，魔神祝福",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7452,
+            "ActionName": "暗英灵，死亡收割",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7453,
+            "ActionName": "暗英灵，震慑",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7454,
+            "ActionName": "暗英灵，泰坦之力",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7460,
+            "ActionName": "光英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7471,
+            "ActionName": "光英灵，跟随技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7481,
+            "ActionName": "光英灵，跟随技能，buff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7490,
+            "ActionName": "光英灵，光耀",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7491,
+            "ActionName": "光英灵，光刃",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7501,
+            "ActionName": "光英灵，圣箭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7511,
+            "ActionName": "光英灵，圣光护体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7521,
+            "ActionName": "光英灵，光明普照，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7531,
+            "ActionName": "光英灵，裁决之剑",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7541,
+            "ActionName": "光英灵，光神祝福",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7542,
+            "ActionName": "光英灵，神圣祷言，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 20
+        },
+        {
+            "ActionId": 7543,
+            "ActionName": "光英灵，光锥突刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7544,
+            "ActionName": "光英灵，圣言术",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 7998,
+            "ActionName": "英灵觉醒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 7999,
+            "ActionName": "英灵觉醒取消",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 8001,
+            "ActionName": "圣印，热血",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8002,
+            "ActionName": "圣印，不屈",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8003,
+            "ActionName": "圣印，集中",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8101,
+            "ActionName": "激怒符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8102,
+            "ActionName": "狂暴符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8103,
+            "ActionName": "守护符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8104,
+            "ActionName": "驱散符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8105,
+            "ActionName": "净化符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8106,
+            "ActionName": "混乱符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8107,
+            "ActionName": "遗忘符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8108,
+            "ActionName": "流血符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8109,
+            "ActionName": "治疗符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 8110,
+            "ActionName": "弱化符文",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 10000,
+            "ActionName": "战士，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 24
+        },
+        {
+            "ActionId": 10010,
+            "ActionName": "战士，斩击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 22
+        },
+        {
+            "ActionId": 10020,
+            "ActionName": "战士，影斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 22
+        },
+        {
+            "ActionId": 10030,
+            "ActionName": "战士，护盾",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 24
+        },
+        {
+            "ActionId": 10040,
+            "ActionName": "战士，强击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 10050,
+            "ActionName": "战士，截取",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 24
+        },
+        {
+            "ActionId": 10060,
+            "ActionName": "战士，战神之盾",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 24
+        },
+        {
+            "ActionId": 10070,
+            "ActionName": "战士，旋风",
+            "AttackTimes": 2,
+            "AttackType": 0,
+            "FrameNum": 22
+        },
+        {
+            "ActionId": 10080,
+            "ActionName": "战士，坚韧",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 24
+        },
+        {
+            "ActionId": 10090,
+            "ActionName": "战士，神袭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 10120,
+            "ActionName": "战士，威慑",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 24
+        },
+        {
+            "ActionId": 10130,
+            "ActionName": "战士，神袭连舞",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 20000,
+            "ActionName": "射手，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20010,
+            "ActionName": "射手，蓄力箭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20020,
+            "ActionName": "射手，连射",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20030,
+            "ActionName": "射手，致命狙击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20040,
+            "ActionName": "射手，剧毒射击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20050,
+            "ActionName": "射手，疯狂扫射",
+            "AttackTimes": 2,
+            "AttackType": 0,
+            "FrameNum": 45
+        },
+        {
+            "ActionId": 20060,
+            "ActionName": "射手，冰封",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20070,
+            "ActionName": "射手，嗜血射击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20080,
+            "ActionName": "射手，驱散射击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 55
+        },
+        {
+            "ActionId": 20090,
+            "ActionName": "射手，毁灭流星",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 45
+        },
+        {
+            "ActionId": 20100,
+            "ActionName": "射手，破甲",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 31
+        },
+        {
+            "ActionId": 20110,
+            "ActionName": "射手，爆裂射击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 45
+        },
+        {
+            "ActionId": 30000,
+            "ActionName": "法师，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 30010,
+            "ActionName": "法师，电流",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 30020,
+            "ActionName": "法师，恢复",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 30030,
+            "ActionName": "法师，鸣雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 30040,
+            "ActionName": "法师，狂雷闪击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 30050,
+            "ActionName": "法师，诅咒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 30060,
+            "ActionName": "法师，晓之光",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 30070,
+            "ActionName": "法师，烈焰",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 35
+        },
+        {
+            "ActionId": 30090,
+            "ActionName": "法师，净化",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 25
+        },
+        {
+            "ActionId": 30100,
+            "ActionName": "法师，光之祝福",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 30110,
+            "ActionName": "法师，鸣雷地狱",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 27
+        },
+        {
+            "ActionId": 30130,
+            "ActionName": "法师，陨石",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 35
+        },
+        {
+            "ActionId": 40011,
+            "ActionName": "魔眼attack01，普射，普通攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40012,
+            "ActionName": "魔眼attack01，放电，特殊攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40021,
+            "ActionName": "魔狼attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40022,
+            "ActionName": "魔狼attack02，咬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40023,
+            "ActionName": "魔狼victory",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40024,
+            "ActionName": "魔狼attack01，抓",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40031,
+            "ActionName": "魔熊attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40032,
+            "ActionName": "魔熊attack02",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40061,
+            "ActionName": "A骷髅attack01，重砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40062,
+            "ActionName": "A骷髅attack02，轻砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40063,
+            "ActionName": "B骷髅attack01，重砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40065,
+            "ActionName": "C骷髅attack01，重砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40066,
+            "ActionName": "C骷髅attack02，轻砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40067,
+            "ActionName": "B骷髅victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40071,
+            "ActionName": "A魔蜥attack01，抓",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40073,
+            "ActionName": "B魔蜥attack01，抓",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40075,
+            "ActionName": "C魔蜥attack01，扫尾",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40076,
+            "ActionName": "C魔蜥attack02，咬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40077,
+            "ActionName": "B魔蜥victory，哀鸣",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40078,
+            "ActionName": "A魔蜥victory，再生",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40080,
+            "ActionName": "洞穴人victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40081,
+            "ActionName": "A洞穴人attack01，刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40082,
+            "ActionName": "A洞穴人attack02，敲",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40083,
+            "ActionName": "B洞穴人attack01，刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40084,
+            "ActionName": "B洞穴人attack02，敲",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40085,
+            "ActionName": "C洞穴人attack01，刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40086,
+            "ActionName": "C洞穴人victory，火球",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40091,
+            "ActionName": "A牛头人attack01，冲撞",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40092,
+            "ActionName": "A牛头人attack02，锤",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40094,
+            "ActionName": "B牛头人attack02，吼",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40095,
+            "ActionName": "C牛头人attack01，扫击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40096,
+            "ActionName": "C牛头人attack02，刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40097,
+            "ActionName": "B牛头人victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40100,
+            "ActionName": "A蛇鹰victory，急速",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40101,
+            "ActionName": "A蛇鹰attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40102,
+            "ActionName": "A蛇鹰attack02，毒液",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40103,
+            "ActionName": "A蛇鹰victory，飓风",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40104,
+            "ActionName": "B蛇鹰attack01，抓",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40105,
+            "ActionName": "B蛇鹰attack02，喷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40108,
+            "ActionName": "A蛇鹰victory，火",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40110,
+            "ActionName": "A魔化祭司victory，分身",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40111,
+            "ActionName": "A魔化祭司attack01，杖射",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40112,
+            "ActionName": "A魔化祭司attack02，手射",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40113,
+            "ActionName": "A魔化祭司victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40114,
+            "ActionName": "A魔化祭司victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40121,
+            "ActionName": "A魔化弓手attack01，普射",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40122,
+            "ActionName": "A魔化弓手attack02，强射",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40131,
+            "ActionName": "A魔化骑士attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40132,
+            "ActionName": "A魔化骑士attack02，列攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40133,
+            "ActionName": "A魔化骑士victory，魔法攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40134,
+            "ActionName": "A魔化骑士victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40161,
+            "ActionName": "魔化剑士attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40162,
+            "ActionName": "魔化剑士attack02，重击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40163,
+            "ActionName": "魔化剑士victory，狂怒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40164,
+            "ActionName": "魔化剑士victory，召唤",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40171,
+            "ActionName": "女战士attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40172,
+            "ActionName": "女战士attack02",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40173,
+            "ActionName": "女战士victory",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40181,
+            "ActionName": "民女attack01，加血",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40191,
+            "ActionName": "地精A",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40192,
+            "ActionName": "地精B",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40193,
+            "ActionName": "地精C",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40194,
+            "ActionName": "地精D",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40201,
+            "ActionName": "魔化枪兵attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40202,
+            "ActionName": "魔化枪兵attack02，特殊攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40211,
+            "ActionName": "A沙虫attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40212,
+            "ActionName": "B沙虫attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40213,
+            "ActionName": "A沙虫attack02，吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40214,
+            "ActionName": "B沙虫attack02，吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40221,
+            "ActionName": "怪盾attack02",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40231,
+            "ActionName": "木乃伊victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40232,
+            "ActionName": "B木乃伊attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40233,
+            "ActionName": "A木乃伊attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40234,
+            "ActionName": "A木乃伊attack02",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40241,
+            "ActionName": "魔剑attack01，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40242,
+            "ActionName": "魔剑attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40251,
+            "ActionName": "铠甲attack01，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40252,
+            "ActionName": "铠甲attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40253,
+            "ActionName": "铠甲victory，吼",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40261,
+            "ActionName": "魔枪attack01，强",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40262,
+            "ActionName": "魔枪attack02，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40271,
+            "ActionName": "蚂蚁attack01，撞",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40272,
+            "ActionName": "蚂蚁attack02，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40273,
+            "ActionName": "飞蚂蚁attack01，刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40274,
+            "ActionName": "飞蚂蚁attack02，砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40275,
+            "ActionName": "飞蚂蚁victory，召唤",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40281,
+            "ActionName": "深渊怪Aattack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40282,
+            "ActionName": "深渊怪Avictory，多体攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40283,
+            "ActionName": "深渊怪Battack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40284,
+            "ActionName": "深渊怪Battack02，全体攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40285,
+            "ActionName": "深渊怪Cattack01，吹风",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40286,
+            "ActionName": "深渊怪Cattack02，羽毛多体攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40287,
+            "ActionName": "深渊怪Dattack01，多体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40288,
+            "ActionName": "深渊怪Dattack02，全体攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40289,
+            "ActionName": "蚁后attack01，单体落雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40290,
+            "ActionName": "蚁后attack01，全体攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40291,
+            "ActionName": "蚁后attack02，全体扫射",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40292,
+            "ActionName": "蚁后attack02，列攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40293,
+            "ActionName": "蚂蚁王attack01，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40294,
+            "ActionName": "蚂蚁王attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40295,
+            "ActionName": "蚂蚁王victory，buff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40296,
+            "ActionName": "火元素attack01，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40297,
+            "ActionName": "火元素attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40298,
+            "ActionName": "火元素victory，buff",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40299,
+            "ActionName": "诅咒君主attack01，单体落雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40300,
+            "ActionName": "诅咒君主attack01，全体落雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40301,
+            "ActionName": "诅咒君主attack01，流星",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 40302,
+            "ActionName": "诅咒君主attack01，诅咒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47010,
+            "ActionName": "怪物临时-火英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47040,
+            "ActionName": "怪物临时-火英灵，炎击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47041,
+            "ActionName": "怪物临时-火英灵，炎噬/烈焰灼烧",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47051,
+            "ActionName": "怪物临时-火英灵，炼狱冥炎/熔岩吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47061,
+            "ActionName": "临时火英灵，炎龙闪",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47071,
+            "ActionName": "怪物临时-火英灵，烈焰风暴，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47081,
+            "ActionName": "怪物临时-火英灵，火神审判",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47100,
+            "ActionName": "怪物临时-水英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47130,
+            "ActionName": "怪物临时-水英灵，水之冲击/冰箭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47131,
+            "ActionName": "临时水英灵，元素冰盾/水疗",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47161,
+            "ActionName": "怪物临时-水英灵，毁灭海啸，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47171,
+            "ActionName": "怪物临时-水英灵，海冰地狱",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47190,
+            "ActionName": "怪物临时-电英灵，普攻/魔雷之触",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47221,
+            "ActionName": "怪物临时-电英灵，千钧雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47231,
+            "ActionName": "怪物临时-电英灵，神罚之雷/连锁电击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47241,
+            "ActionName": "怪物临时-电英灵，电流溅射/雷霆领域",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47251,
+            "ActionName": "怪物临时-电英灵，雷牙狂突，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47261,
+            "ActionName": "怪物临时-电英灵，雷霆劈斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47280,
+            "ActionName": "怪物临时-风英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47301,
+            "ActionName": "怪物临时-风英灵，跟随技能/空斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47310,
+            "ActionName": "怪物临时-风英灵，风袭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47331,
+            "ActionName": "怪物临时-风英灵，裂风舞阵",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47341,
+            "ActionName": "怪物临时-风英灵，风神斩",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47351,
+            "ActionName": "怪物临时-风英灵，末日飓风，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47363,
+            "ActionName": "临时风英灵，窃取",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47370,
+            "ActionName": "怪物临时-暗英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47400,
+            "ActionName": "怪物临时-暗英灵，暗影突击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47401,
+            "ActionName": "怪物临时-暗英灵，邪恶腐蚀",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47421,
+            "ActionName": "怪物临时-暗英灵，灵魂吸取",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47431,
+            "ActionName": "怪物临时-暗英灵，魔王凝视",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47441,
+            "ActionName": "怪物临时-暗英灵，无尽吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47460,
+            "ActionName": "怪物临时-光英灵，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47490,
+            "ActionName": "临时光英灵，光耀",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47491,
+            "ActionName": "怪物临时-光英灵，光刃",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47501,
+            "ActionName": "怪物临时-光英灵，圣箭",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47511,
+            "ActionName": "怪物临时-光英灵，圣光护体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47521,
+            "ActionName": "怪物临时-光英灵，光明普照，全体伤害",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 47531,
+            "ActionName": "怪物临时-光英灵，裁决之剑",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50011,
+            "ActionName": "炎魔attack01，砸",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50012,
+            "ActionName": "炎魔attack02，砸2",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50013,
+            "ActionName": "炎魔attack03，吐火",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50014,
+            "ActionName": "炎魔attack05，连砸",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50015,
+            "ActionName": "炎魔victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50021,
+            "ActionName": "巨牛attack01，扫",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50022,
+            "ActionName": "巨牛attack02，反扫",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50023,
+            "ActionName": "巨牛attack03，砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50024,
+            "ActionName": "巨牛attack04，连砍",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50025,
+            "ActionName": "巨牛victory，狂怒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50026,
+            "ActionName": "巨牛victory，护盾",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50030,
+            "ActionName": "巨大魔眼attack01，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50031,
+            "ActionName": "巨大魔眼attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50032,
+            "ActionName": "巨大魔眼attack01，落雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50033,
+            "ActionName": "巨大魔眼attack02，转",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50041,
+            "ActionName": "巨狼attack01，单攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50042,
+            "ActionName": "巨狼attack02，群攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50051,
+            "ActionName": "世界龙attack01，单攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50052,
+            "ActionName": "世界龙attack01，群攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50141,
+            "ActionName": "木乃伊attack01，火球",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50142,
+            "ActionName": "木乃伊attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50143,
+            "ActionName": "木乃伊attack02，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50151,
+            "ActionName": "小BOSS沙虫attack01，吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50152,
+            "ActionName": "小BOSS沙虫attack02，沙爆",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50153,
+            "ActionName": "小BOSS沙虫attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50154,
+            "ActionName": "大BOSS沙虫attack01，吞噬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50155,
+            "ActionName": "大BOSS沙虫attack02，沙爆",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50156,
+            "ActionName": "大BOSS沙虫attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50161,
+            "ActionName": "世界BOSS沙虫attack01，沙爆",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50162,
+            "ActionName": "世界BOSS沙虫attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50171,
+            "ActionName": "死神attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50172,
+            "ActionName": "死神attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50173,
+            "ActionName": "死神attack02，单攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50174,
+            "ActionName": "死神attack02，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50201,
+            "ActionName": "骨龙普攻，stand",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50202,
+            "ActionName": "骨龙单体，stand",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50203,
+            "ActionName": "骨龙自身，stand",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 50204,
+            "ActionName": "骨龙全体，attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60021,
+            "ActionName": "魔狼BOSSattack02，咬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60022,
+            "ActionName": "魔狼BOSSattack01，连咬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60023,
+            "ActionName": "魔狼victory",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60065,
+            "ActionName": "C骷髅attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60066,
+            "ActionName": "C骷髅attack02，重击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60067,
+            "ActionName": "B骷髅victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60073,
+            "ActionName": "B魔蜥BOSSattack01，抓",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60075,
+            "ActionName": "C魔蜥attack01，扫尾",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60076,
+            "ActionName": "C魔蜥attack02，咬",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60077,
+            "ActionName": "B魔蜥BOSSvictory，哀鸣",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60078,
+            "ActionName": "A魔蜥victory，再生",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60091,
+            "ActionName": "A牛头人BOSSattack01，冲撞",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60092,
+            "ActionName": "A牛头人BOSSattack02，锤",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60093,
+            "ActionName": "B牛头人BOSSattack01，刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60095,
+            "ActionName": "C牛头人BOSSattack02，砸",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60096,
+            "ActionName": "C牛头人BOSSattack01，扫击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60097,
+            "ActionName": "B牛头人BOSSvictory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60110,
+            "ActionName": "A魔化祭司BOSSvictory，分身",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60111,
+            "ActionName": "A魔化祭司BOSSattack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60112,
+            "ActionName": "A魔化祭司BOSSattack02，全体攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60113,
+            "ActionName": "A魔化祭司BOSSvictory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60114,
+            "ActionName": "A魔化祭司BOSSvictory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60131,
+            "ActionName": "A魔化骑士attack01，普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60132,
+            "ActionName": "A魔化骑士attack02，列攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60133,
+            "ActionName": "A魔化骑士victory，魔法攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60134,
+            "ActionName": "A魔化骑士victory，施法",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60142,
+            "ActionName": "A魔化天使attack02，飞刺",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60143,
+            "ActionName": "A魔化天使victory，治疗",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60144,
+            "ActionName": "A魔化天使victory，审判之雷",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60145,
+            "ActionName": "A魔化天使victory，召唤",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60149,
+            "ActionName": "A魔化天使victory，束缚",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60161,
+            "ActionName": "魔化剑士attack01",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60162,
+            "ActionName": "魔化剑士attack02，重击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60163,
+            "ActionName": "魔化剑士victory，狂怒",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60164,
+            "ActionName": "魔化剑士victory，召唤",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60415,
+            "ActionName": "魅灵女妖普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60416,
+            "ActionName": "魅灵女妖全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60419,
+            "ActionName": "远古祭司普攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60420,
+            "ActionName": "远古祭司技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60421,
+            "ActionName": "鱼人长老前排单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60422,
+            "ActionName": "鱼人长老群攻全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60423,
+            "ActionName": "鱼人长老抗性群攻2~4",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60424,
+            "ActionName": "鱼人长老抗性群攻2~4",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60429,
+            "ActionName": "阿兹撒尔(boss)前排单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60430,
+            "ActionName": "阿兹撒尔(boss)随机3~4",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60431,
+            "ActionName": "阿兹撒尔(boss)全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60432,
+            "ActionName": "阿兹撒尔(boss)前排单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60433,
+            "ActionName": "阿兹撒尔(boss)前排单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60434,
+            "ActionName": "阿兹撒尔(boss)前排单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60457,
+            "ActionName": "雅尼克,单攻1",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60458,
+            "ActionName": "雅尼克,单攻2",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60471,
+            "ActionName": "英灵岛小水单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60472,
+            "ActionName": "英灵岛小水群体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 60473,
+            "ActionName": "英灵岛小水群体秒人",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 65998,
+            "ActionName": "元素森林，共生技能",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100001,
+            "ActionName": "火系小BOSSattack01，普通攻击",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100013,
+            "ActionName": "大火BOSSVictory，狂化",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100100,
+            "ActionName": "小水BossAttack01,随机单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100108,
+            "ActionName": "大水BossAttack01,强随机单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100400,
+            "ActionName": "小暗BossAttack01,随机单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100402,
+            "ActionName": "小暗BossVictory,群攻",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100403,
+            "ActionName": "大暗attack01，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100404,
+            "ActionName": "大暗attack01，2目标",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100405,
+            "ActionName": "大暗attack02，全体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        },
+        {
+            "ActionId": 100406,
+            "ActionName": "大暗attack01，单体",
+            "AttackTimes": 1,
+            "AttackType": 0,
+            "FrameNum": 15
+        }
+    ]
+}

@@ -1,0 +1,644 @@
+{
+    "t_s_rewardgood": [
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 10,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 20,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 30,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 40,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 50,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060409,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 60,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 70,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 80,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 90,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 100,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060409,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 110,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 120,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 130,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 140,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 150,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060409,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 160,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 170,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 180,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 190,
+            "RewardItemCount": 40,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 45,
+            "RepeatMinLevel": 35,
+            "RepeatStep": 200,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060410,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 10,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 20,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 30,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 40,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 50,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060411,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 60,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 70,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 80,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 90,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 100,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060411,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 110,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 120,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 130,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 140,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 150,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060411,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 160,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 170,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 180,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 190,
+            "RewardItemCount": 60,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 55,
+            "RepeatMinLevel": 45,
+            "RepeatStep": 200,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060412,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 10,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 20,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 30,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 40,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 50,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060413,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 60,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 70,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 80,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 90,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 100,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060413,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 110,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 120,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 130,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 140,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 150,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060413,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 160,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 170,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 180,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 190,
+            "RewardItemCount": 80,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 65,
+            "RepeatMinLevel": 55,
+            "RepeatStep": 200,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060414,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 10,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 20,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 30,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 40,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 50,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060413,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 60,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 70,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 80,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 90,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 100,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060413,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 110,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 120,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 130,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 140,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 150,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060413,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 160,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 170,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 180,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 190,
+            "RewardItemCount": 100,
+            "RewardItemID": 208014,
+            "TemplateId": 1000
+        },
+        {
+            "RepeatMaxLevel": 100,
+            "RepeatMinLevel": 65,
+            "RepeatStep": 200,
+            "RewardItemCount": 1,
+            "RewardItemID": 2060414,
+            "TemplateId": 1000
+        }
+    ]
+}

@@ -1,0 +1,208 @@
+{
+    "t_s_relationprovince": [
+        {
+            "CountryId": 1,
+            "Id": 1,
+            "Province": "北京市",
+            "ProvinceId": 110000
+        },
+        {
+            "CountryId": 1,
+            "Id": 2,
+            "Province": "天津市",
+            "ProvinceId": 120000
+        },
+        {
+            "CountryId": 1,
+            "Id": 3,
+            "Province": "河北省",
+            "ProvinceId": 130000
+        },
+        {
+            "CountryId": 1,
+            "Id": 4,
+            "Province": "山西省",
+            "ProvinceId": 140000
+        },
+        {
+            "CountryId": 1,
+            "Id": 5,
+            "Province": "内蒙古自治区",
+            "ProvinceId": 150000
+        },
+        {
+            "CountryId": 1,
+            "Id": 6,
+            "Province": "辽宁省",
+            "ProvinceId": 210000
+        },
+        {
+            "CountryId": 1,
+            "Id": 7,
+            "Province": "吉林省",
+            "ProvinceId": 220000
+        },
+        {
+            "CountryId": 1,
+            "Id": 8,
+            "Province": "黑龙江省",
+            "ProvinceId": 230000
+        },
+        {
+            "CountryId": 1,
+            "Id": 9,
+            "Province": "上海市",
+            "ProvinceId": 310000
+        },
+        {
+            "CountryId": 1,
+            "Id": 10,
+            "Province": "江苏省",
+            "ProvinceId": 320000
+        },
+        {
+            "CountryId": 1,
+            "Id": 11,
+            "Province": "浙江省",
+            "ProvinceId": 330000
+        },
+        {
+            "CountryId": 1,
+            "Id": 12,
+            "Province": "安徽省",
+            "ProvinceId": 340000
+        },
+        {
+            "CountryId": 1,
+            "Id": 13,
+            "Province": "福建省",
+            "ProvinceId": 350000
+        },
+        {
+            "CountryId": 1,
+            "Id": 14,
+            "Province": "江西省",
+            "ProvinceId": 360000
+        },
+        {
+            "CountryId": 1,
+            "Id": 15,
+            "Province": "山东省",
+            "ProvinceId": 370000
+        },
+        {
+            "CountryId": 1,
+            "Id": 16,
+            "Province": "河南省",
+            "ProvinceId": 410000
+        },
+        {
+            "CountryId": 1,
+            "Id": 17,
+            "Province": "湖北省",
+            "ProvinceId": 420000
+        },
+        {
+            "CountryId": 1,
+            "Id": 18,
+            "Province": "湖南省",
+            "ProvinceId": 430000
+        },
+        {
+            "CountryId": 1,
+            "Id": 19,
+            "Province": "广东省",
+            "ProvinceId": 440000
+        },
+        {
+            "CountryId": 1,
+            "Id": 20,
+            "Province": "广西壮族自治区",
+            "ProvinceId": 450000
+        },
+        {
+            "CountryId": 1,
+            "Id": 21,
+            "Province": "海南省",
+            "ProvinceId": 460000
+        },
+        {
+            "CountryId": 1,
+            "Id": 22,
+            "Province": "重庆市",
+            "ProvinceId": 500000
+        },
+        {
+            "CountryId": 1,
+            "Id": 23,
+            "Province": "四川省",
+            "ProvinceId": 510000
+        },
+        {
+            "CountryId": 1,
+            "Id": 24,
+            "Province": "贵州省",
+            "ProvinceId": 520000
+        },
+        {
+            "CountryId": 1,
+            "Id": 25,
+            "Province": "云南省",
+            "ProvinceId": 530000
+        },
+        {
+            "CountryId": 1,
+            "Id": 26,
+            "Province": "西藏自治区",
+            "ProvinceId": 540000
+        },
+        {
+            "CountryId": 1,
+            "Id": 27,
+            "Province": "陕西省",
+            "ProvinceId": 610000
+        },
+        {
+            "CountryId": 1,
+            "Id": 28,
+            "Province": "甘肃省",
+            "ProvinceId": 620000
+        },
+        {
+            "CountryId": 1,
+            "Id": 29,
+            "Province": "青海省",
+            "ProvinceId": 630000
+        },
+        {
+            "CountryId": 1,
+            "Id": 30,
+            "Province": "宁夏回族自治区",
+            "ProvinceId": 640000
+        },
+        {
+            "CountryId": 1,
+            "Id": 31,
+            "Province": "新疆维吾尔自治区",
+            "ProvinceId": 650000
+        },
+        {
+            "CountryId": 1,
+            "Id": 32,
+            "Province": "台湾省",
+            "ProvinceId": 710000
+        },
+        {
+            "CountryId": 1,
+            "Id": 33,
+            "Province": "香港特别行政区",
+            "ProvinceId": 810000
+        },
+        {
+            "CountryId": 1,
+            "Id": 34,
+            "Province": "澳门特别行政区",
+            "ProvinceId": 820000
+        }
+    ]
+}

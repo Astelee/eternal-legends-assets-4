@@ -1,0 +1,3204 @@
+{
+    "t_s_extrajob": [
+        {
+            "CostGold": 0,
+            "CostItemCount": 0,
+            "CostItemId": 0,
+            "Id": 41001,
+            "JobLevel": 1,
+            "JobType": 41,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 41002,
+            "JobLevel": 2,
+            "JobType": 41,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 41003,
+            "JobLevel": 3,
+            "JobType": 41,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 41004,
+            "JobLevel": 4,
+            "JobType": 41,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 41005,
+            "JobLevel": 5,
+            "JobType": 41,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 41006,
+            "JobLevel": 6,
+            "JobType": 41,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 41007,
+            "JobLevel": 7,
+            "JobType": 41,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 41008,
+            "JobLevel": 8,
+            "JobType": 41,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 41009,
+            "JobLevel": 9,
+            "JobType": 41,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 41010,
+            "JobLevel": 10,
+            "JobType": 41,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 41011,
+            "JobLevel": 11,
+            "JobType": 41,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 41012,
+            "JobLevel": 12,
+            "JobType": 41,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 41013,
+            "JobLevel": 13,
+            "JobType": 41,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 41014,
+            "JobLevel": 14,
+            "JobType": 41,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 41015,
+            "JobLevel": 15,
+            "JobType": 41,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 41016,
+            "JobLevel": 16,
+            "JobType": 41,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 41017,
+            "JobLevel": 17,
+            "JobType": 41,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 41018,
+            "JobLevel": 18,
+            "JobType": 41,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 41019,
+            "JobLevel": 19,
+            "JobType": 41,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 41020,
+            "JobLevel": 20,
+            "JobType": 41,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 41021,
+            "JobLevel": 21,
+            "JobType": 41,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 41022,
+            "JobLevel": 22,
+            "JobType": 41,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 41023,
+            "JobLevel": 23,
+            "JobType": 41,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 41024,
+            "JobLevel": 24,
+            "JobType": 41,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 41025,
+            "JobLevel": 25,
+            "JobType": 41,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 41026,
+            "JobLevel": 26,
+            "JobType": 41,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 41027,
+            "JobLevel": 27,
+            "JobType": 41,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 41028,
+            "JobLevel": 28,
+            "JobType": 41,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 41029,
+            "JobLevel": 29,
+            "JobType": 41,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 41030,
+            "JobLevel": 30,
+            "JobType": 41,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 41031,
+            "JobLevel": 31,
+            "JobType": 41,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 41032,
+            "JobLevel": 32,
+            "JobType": 41,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 41033,
+            "JobLevel": 33,
+            "JobType": 41,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 41034,
+            "JobLevel": 34,
+            "JobType": 41,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 41035,
+            "JobLevel": 35,
+            "JobType": 41,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 41036,
+            "JobLevel": 36,
+            "JobType": 41,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 41037,
+            "JobLevel": 37,
+            "JobType": 41,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 41038,
+            "JobLevel": 38,
+            "JobType": 41,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 41039,
+            "JobLevel": 39,
+            "JobType": 41,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 41040,
+            "JobLevel": 40,
+            "JobType": 41,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 41041,
+            "JobLevel": 41,
+            "JobType": 41,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 41042,
+            "JobLevel": 42,
+            "JobType": 41,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 41043,
+            "JobLevel": 43,
+            "JobType": 41,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 41044,
+            "JobLevel": 44,
+            "JobType": 41,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 41045,
+            "JobLevel": 45,
+            "JobType": 41,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 41046,
+            "JobLevel": 46,
+            "JobType": 41,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 41047,
+            "JobLevel": 47,
+            "JobType": 41,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 41048,
+            "JobLevel": 48,
+            "JobType": 41,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 41049,
+            "JobLevel": 49,
+            "JobType": 41,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 41050,
+            "JobLevel": 50,
+            "JobType": 41,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 41051,
+            "JobLevel": 51,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 41052,
+            "JobLevel": 52,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 41053,
+            "JobLevel": 53,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 41054,
+            "JobLevel": 54,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 41055,
+            "JobLevel": 55,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 41056,
+            "JobLevel": 56,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 41057,
+            "JobLevel": 57,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 41058,
+            "JobLevel": 58,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 41059,
+            "JobLevel": 59,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 41060,
+            "JobLevel": 60,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 41061,
+            "JobLevel": 61,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 41062,
+            "JobLevel": 62,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 41063,
+            "JobLevel": 63,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 41064,
+            "JobLevel": 64,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 41065,
+            "JobLevel": 65,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 41066,
+            "JobLevel": 66,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 41067,
+            "JobLevel": 67,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 41068,
+            "JobLevel": 68,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 41069,
+            "JobLevel": 69,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 41070,
+            "JobLevel": 70,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 41071,
+            "JobLevel": 71,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 41072,
+            "JobLevel": 72,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 41073,
+            "JobLevel": 73,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 41074,
+            "JobLevel": 74,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 41075,
+            "JobLevel": 75,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 41076,
+            "JobLevel": 76,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 41077,
+            "JobLevel": 77,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 41078,
+            "JobLevel": 78,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 41079,
+            "JobLevel": 79,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 41080,
+            "JobLevel": 80,
+            "JobType": 41,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 0,
+            "CostItemCount": 0,
+            "CostItemId": 0,
+            "Id": 42001,
+            "JobLevel": 1,
+            "JobType": 42,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 42002,
+            "JobLevel": 2,
+            "JobType": 42,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 42003,
+            "JobLevel": 3,
+            "JobType": 42,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 42004,
+            "JobLevel": 4,
+            "JobType": 42,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 42005,
+            "JobLevel": 5,
+            "JobType": 42,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 42006,
+            "JobLevel": 6,
+            "JobType": 42,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 42007,
+            "JobLevel": 7,
+            "JobType": 42,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 42008,
+            "JobLevel": 8,
+            "JobType": 42,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 42009,
+            "JobLevel": 9,
+            "JobType": 42,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 42010,
+            "JobLevel": 10,
+            "JobType": 42,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 42011,
+            "JobLevel": 11,
+            "JobType": 42,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 42012,
+            "JobLevel": 12,
+            "JobType": 42,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 42013,
+            "JobLevel": 13,
+            "JobType": 42,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 42014,
+            "JobLevel": 14,
+            "JobType": 42,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 42015,
+            "JobLevel": 15,
+            "JobType": 42,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 42016,
+            "JobLevel": 16,
+            "JobType": 42,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 42017,
+            "JobLevel": 17,
+            "JobType": 42,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 42018,
+            "JobLevel": 18,
+            "JobType": 42,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 42019,
+            "JobLevel": 19,
+            "JobType": 42,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 42020,
+            "JobLevel": 20,
+            "JobType": 42,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 42021,
+            "JobLevel": 21,
+            "JobType": 42,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 42022,
+            "JobLevel": 22,
+            "JobType": 42,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 42023,
+            "JobLevel": 23,
+            "JobType": 42,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 42024,
+            "JobLevel": 24,
+            "JobType": 42,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 42025,
+            "JobLevel": 25,
+            "JobType": 42,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 42026,
+            "JobLevel": 26,
+            "JobType": 42,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 42027,
+            "JobLevel": 27,
+            "JobType": 42,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 42028,
+            "JobLevel": 28,
+            "JobType": 42,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 42029,
+            "JobLevel": 29,
+            "JobType": 42,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 42030,
+            "JobLevel": 30,
+            "JobType": 42,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 42031,
+            "JobLevel": 31,
+            "JobType": 42,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 42032,
+            "JobLevel": 32,
+            "JobType": 42,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 42033,
+            "JobLevel": 33,
+            "JobType": 42,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 42034,
+            "JobLevel": 34,
+            "JobType": 42,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 42035,
+            "JobLevel": 35,
+            "JobType": 42,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 42036,
+            "JobLevel": 36,
+            "JobType": 42,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 42037,
+            "JobLevel": 37,
+            "JobType": 42,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 42038,
+            "JobLevel": 38,
+            "JobType": 42,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 42039,
+            "JobLevel": 39,
+            "JobType": 42,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 42040,
+            "JobLevel": 40,
+            "JobType": 42,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 42041,
+            "JobLevel": 41,
+            "JobType": 42,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 42042,
+            "JobLevel": 42,
+            "JobType": 42,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 42043,
+            "JobLevel": 43,
+            "JobType": 42,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 42044,
+            "JobLevel": 44,
+            "JobType": 42,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 42045,
+            "JobLevel": 45,
+            "JobType": 42,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 42046,
+            "JobLevel": 46,
+            "JobType": 42,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 42047,
+            "JobLevel": 47,
+            "JobType": 42,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 42048,
+            "JobLevel": 48,
+            "JobType": 42,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 42049,
+            "JobLevel": 49,
+            "JobType": 42,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 42050,
+            "JobLevel": 50,
+            "JobType": 42,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 42051,
+            "JobLevel": 51,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 42052,
+            "JobLevel": 52,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 42053,
+            "JobLevel": 53,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 42054,
+            "JobLevel": 54,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 42055,
+            "JobLevel": 55,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 42056,
+            "JobLevel": 56,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 42057,
+            "JobLevel": 57,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 42058,
+            "JobLevel": 58,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 42059,
+            "JobLevel": 59,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 42060,
+            "JobLevel": 60,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 42061,
+            "JobLevel": 61,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 42062,
+            "JobLevel": 62,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 42063,
+            "JobLevel": 63,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 42064,
+            "JobLevel": 64,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 42065,
+            "JobLevel": 65,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 42066,
+            "JobLevel": 66,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 42067,
+            "JobLevel": 67,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 42068,
+            "JobLevel": 68,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 42069,
+            "JobLevel": 69,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 42070,
+            "JobLevel": 70,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 42071,
+            "JobLevel": 71,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 42072,
+            "JobLevel": 72,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 42073,
+            "JobLevel": 73,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 42074,
+            "JobLevel": 74,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 42075,
+            "JobLevel": 75,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 42076,
+            "JobLevel": 76,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 42077,
+            "JobLevel": 77,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 42078,
+            "JobLevel": 78,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 42079,
+            "JobLevel": 79,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 42080,
+            "JobLevel": 80,
+            "JobType": 42,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 0,
+            "CostItemCount": 0,
+            "CostItemId": 0,
+            "Id": 43001,
+            "JobLevel": 1,
+            "JobType": 43,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 43002,
+            "JobLevel": 2,
+            "JobType": 43,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 43003,
+            "JobLevel": 3,
+            "JobType": 43,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 43004,
+            "JobLevel": 4,
+            "JobType": 43,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 43005,
+            "JobLevel": 5,
+            "JobType": 43,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 43006,
+            "JobLevel": 6,
+            "JobType": 43,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 43007,
+            "JobLevel": 7,
+            "JobType": 43,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 43008,
+            "JobLevel": 8,
+            "JobType": 43,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 43009,
+            "JobLevel": 9,
+            "JobType": 43,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 43010,
+            "JobLevel": 10,
+            "JobType": 43,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 43011,
+            "JobLevel": 11,
+            "JobType": 43,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 43012,
+            "JobLevel": 12,
+            "JobType": 43,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 43013,
+            "JobLevel": 13,
+            "JobType": 43,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 43014,
+            "JobLevel": 14,
+            "JobType": 43,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 43015,
+            "JobLevel": 15,
+            "JobType": 43,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 43016,
+            "JobLevel": 16,
+            "JobType": 43,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 43017,
+            "JobLevel": 17,
+            "JobType": 43,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 43018,
+            "JobLevel": 18,
+            "JobType": 43,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 43019,
+            "JobLevel": 19,
+            "JobType": 43,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 43020,
+            "JobLevel": 20,
+            "JobType": 43,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 43021,
+            "JobLevel": 21,
+            "JobType": 43,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 43022,
+            "JobLevel": 22,
+            "JobType": 43,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 43023,
+            "JobLevel": 23,
+            "JobType": 43,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 43024,
+            "JobLevel": 24,
+            "JobType": 43,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 43025,
+            "JobLevel": 25,
+            "JobType": 43,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 43026,
+            "JobLevel": 26,
+            "JobType": 43,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 43027,
+            "JobLevel": 27,
+            "JobType": 43,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 43028,
+            "JobLevel": 28,
+            "JobType": 43,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 43029,
+            "JobLevel": 29,
+            "JobType": 43,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 43030,
+            "JobLevel": 30,
+            "JobType": 43,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 43031,
+            "JobLevel": 31,
+            "JobType": 43,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 43032,
+            "JobLevel": 32,
+            "JobType": 43,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 43033,
+            "JobLevel": 33,
+            "JobType": 43,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 43034,
+            "JobLevel": 34,
+            "JobType": 43,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 43035,
+            "JobLevel": 35,
+            "JobType": 43,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 43036,
+            "JobLevel": 36,
+            "JobType": 43,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 43037,
+            "JobLevel": 37,
+            "JobType": 43,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 43038,
+            "JobLevel": 38,
+            "JobType": 43,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 43039,
+            "JobLevel": 39,
+            "JobType": 43,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 43040,
+            "JobLevel": 40,
+            "JobType": 43,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 43041,
+            "JobLevel": 41,
+            "JobType": 43,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 43042,
+            "JobLevel": 42,
+            "JobType": 43,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 43043,
+            "JobLevel": 43,
+            "JobType": 43,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 43044,
+            "JobLevel": 44,
+            "JobType": 43,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 43045,
+            "JobLevel": 45,
+            "JobType": 43,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 43046,
+            "JobLevel": 46,
+            "JobType": 43,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 43047,
+            "JobLevel": 47,
+            "JobType": 43,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 43048,
+            "JobLevel": 48,
+            "JobType": 43,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 43049,
+            "JobLevel": 49,
+            "JobType": 43,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 43050,
+            "JobLevel": 50,
+            "JobType": 43,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 43051,
+            "JobLevel": 51,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 43052,
+            "JobLevel": 52,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 43053,
+            "JobLevel": 53,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 43054,
+            "JobLevel": 54,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 43055,
+            "JobLevel": 55,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 43056,
+            "JobLevel": 56,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 43057,
+            "JobLevel": 57,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 43058,
+            "JobLevel": 58,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 43059,
+            "JobLevel": 59,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 43060,
+            "JobLevel": 60,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 43061,
+            "JobLevel": 61,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 43062,
+            "JobLevel": 62,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 43063,
+            "JobLevel": 63,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 43064,
+            "JobLevel": 64,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 43065,
+            "JobLevel": 65,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 43066,
+            "JobLevel": 66,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 43067,
+            "JobLevel": 67,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 43068,
+            "JobLevel": 68,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 43069,
+            "JobLevel": 69,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 43070,
+            "JobLevel": 70,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 43071,
+            "JobLevel": 71,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 43072,
+            "JobLevel": 72,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 43073,
+            "JobLevel": 73,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 43074,
+            "JobLevel": 74,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 43075,
+            "JobLevel": 75,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 43076,
+            "JobLevel": 76,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 43077,
+            "JobLevel": 77,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 43078,
+            "JobLevel": 78,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 43079,
+            "JobLevel": 79,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 43080,
+            "JobLevel": 80,
+            "JobType": 43,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 0,
+            "CostItemCount": 0,
+            "CostItemId": 0,
+            "Id": 44001,
+            "JobLevel": 1,
+            "JobType": 44,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 44002,
+            "JobLevel": 2,
+            "JobType": 44,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 44003,
+            "JobLevel": 3,
+            "JobType": 44,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 44004,
+            "JobLevel": 4,
+            "JobType": 44,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208072,
+            "Id": 44005,
+            "JobLevel": 5,
+            "JobType": 44,
+            "NeedPlayerLevel": 70,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 44006,
+            "JobLevel": 6,
+            "JobType": 44,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 44007,
+            "JobLevel": 7,
+            "JobType": 44,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 44008,
+            "JobLevel": 8,
+            "JobType": 44,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 44009,
+            "JobLevel": 9,
+            "JobType": 44,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208072,
+            "Id": 44010,
+            "JobLevel": 10,
+            "JobType": 44,
+            "NeedPlayerLevel": 71,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 44011,
+            "JobLevel": 11,
+            "JobType": 44,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 44012,
+            "JobLevel": 12,
+            "JobType": 44,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 44013,
+            "JobLevel": 13,
+            "JobType": 44,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 44014,
+            "JobLevel": 14,
+            "JobType": 44,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208072,
+            "Id": 44015,
+            "JobLevel": 15,
+            "JobType": 44,
+            "NeedPlayerLevel": 72,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 44016,
+            "JobLevel": 16,
+            "JobType": 44,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 44017,
+            "JobLevel": 17,
+            "JobType": 44,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 44018,
+            "JobLevel": 18,
+            "JobType": 44,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 44019,
+            "JobLevel": 19,
+            "JobType": 44,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208072,
+            "Id": 44020,
+            "JobLevel": 20,
+            "JobType": 44,
+            "NeedPlayerLevel": 73,
+            "NeedTotalJobLevel": 0
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 44021,
+            "JobLevel": 21,
+            "JobType": 44,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 44022,
+            "JobLevel": 22,
+            "JobType": 44,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 44023,
+            "JobLevel": 23,
+            "JobType": 44,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 44024,
+            "JobLevel": 24,
+            "JobType": 44,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 3500000,
+            "CostItemCount": 15,
+            "CostItemId": 208080,
+            "Id": 44025,
+            "JobLevel": 25,
+            "JobType": 44,
+            "NeedPlayerLevel": 74,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 44026,
+            "JobLevel": 26,
+            "JobType": 44,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 44027,
+            "JobLevel": 27,
+            "JobType": 44,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 44028,
+            "JobLevel": 28,
+            "JobType": 44,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 44029,
+            "JobLevel": 29,
+            "JobType": 44,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208080,
+            "Id": 44030,
+            "JobLevel": 30,
+            "JobType": 44,
+            "NeedPlayerLevel": 75,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 44031,
+            "JobLevel": 31,
+            "JobType": 44,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 44032,
+            "JobLevel": 32,
+            "JobType": 44,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 44033,
+            "JobLevel": 33,
+            "JobType": 44,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 44034,
+            "JobLevel": 34,
+            "JobType": 44,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208080,
+            "Id": 44035,
+            "JobLevel": 35,
+            "JobType": 44,
+            "NeedPlayerLevel": 76,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 44036,
+            "JobLevel": 36,
+            "JobType": 44,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 44037,
+            "JobLevel": 37,
+            "JobType": 44,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 44038,
+            "JobLevel": 38,
+            "JobType": 44,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 44039,
+            "JobLevel": 39,
+            "JobType": 44,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208080,
+            "Id": 44040,
+            "JobLevel": 40,
+            "JobType": 44,
+            "NeedPlayerLevel": 77,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 44041,
+            "JobLevel": 41,
+            "JobType": 44,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 44042,
+            "JobLevel": 42,
+            "JobType": 44,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 44043,
+            "JobLevel": 43,
+            "JobType": 44,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 44044,
+            "JobLevel": 44,
+            "JobType": 44,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 7000000,
+            "CostItemCount": 40,
+            "CostItemId": 208080,
+            "Id": 44045,
+            "JobLevel": 45,
+            "JobType": 44,
+            "NeedPlayerLevel": 78,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 44046,
+            "JobLevel": 46,
+            "JobType": 44,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 44047,
+            "JobLevel": 47,
+            "JobType": 44,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 44048,
+            "JobLevel": 48,
+            "JobType": 44,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 44049,
+            "JobLevel": 49,
+            "JobType": 44,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 8000000,
+            "CostItemCount": 50,
+            "CostItemId": 208080,
+            "Id": 44050,
+            "JobLevel": 50,
+            "JobType": 44,
+            "NeedPlayerLevel": 79,
+            "NeedTotalJobLevel": 30
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 44051,
+            "JobLevel": 51,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 44052,
+            "JobLevel": 52,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 44053,
+            "JobLevel": 53,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 44054,
+            "JobLevel": 54,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 9000000,
+            "CostItemCount": 15,
+            "CostItemId": 208081,
+            "Id": 44055,
+            "JobLevel": 55,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 44056,
+            "JobLevel": 56,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 44057,
+            "JobLevel": 57,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 44058,
+            "JobLevel": 58,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 44059,
+            "JobLevel": 59,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 10000000,
+            "CostItemCount": 20,
+            "CostItemId": 208081,
+            "Id": 44060,
+            "JobLevel": 60,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 44061,
+            "JobLevel": 61,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 44062,
+            "JobLevel": 62,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 44063,
+            "JobLevel": 63,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 44064,
+            "JobLevel": 64,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 12500000,
+            "CostItemCount": 25,
+            "CostItemId": 208081,
+            "Id": 44065,
+            "JobLevel": 65,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 44066,
+            "JobLevel": 66,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 44067,
+            "JobLevel": 67,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 44068,
+            "JobLevel": 68,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 44069,
+            "JobLevel": 69,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208081,
+            "Id": 44070,
+            "JobLevel": 70,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 44071,
+            "JobLevel": 71,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 44072,
+            "JobLevel": 72,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 44073,
+            "JobLevel": 73,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 44074,
+            "JobLevel": 74,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 20000000,
+            "CostItemCount": 40,
+            "CostItemId": 208081,
+            "Id": 44075,
+            "JobLevel": 75,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 44076,
+            "JobLevel": 76,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 44077,
+            "JobLevel": 77,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 44078,
+            "JobLevel": 78,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 44079,
+            "JobLevel": 79,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        },
+        {
+            "CostGold": 25000000,
+            "CostItemCount": 50,
+            "CostItemId": 208081,
+            "Id": 44080,
+            "JobLevel": 80,
+            "JobType": 44,
+            "NeedPlayerLevel": 80,
+            "NeedTotalJobLevel": 70
+        }
+    ]
+}

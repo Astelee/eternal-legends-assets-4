@@ -1,0 +1,24 @@
+{
+    "t_s_chatbubble": [
+        {
+            "ChatBubbleDes": "默认气泡",
+            "ChatBubbleTitle": "经典传世",
+            "GetType": 1,
+            "Id": 1,
+            "Para1": 1,
+            "Para2": 0,
+            "Para3": 0,
+            "Resources": "bubble_default"
+        },
+        {
+            "ChatBubbleDes": "通过钻石购买获得",
+            "ChatBubbleTitle": "钻石星辰",
+            "GetType": 2,
+            "Id": 2,
+            "Para1": 300,
+            "Para2": 0,
+            "Para3": 0,
+            "Resources": "bubble_diamonddust"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "t_s_consortiaboss": [
+        {
+            "ASection": 1,
+            "ATotal": 5,
+            "AttackPercent": 100,
+            "BSection": 30,
+            "BTotal": 30,
+            "CSection": 1,
+            "CTotal": 30,
+            "HpPercent": 100,
+            "Level": 1,
+            "LostReward": "-1400,150",
+            "WinReward": "-1400,300|2040109,1"
+        }
+    ]
+}

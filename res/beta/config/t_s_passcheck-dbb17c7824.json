@@ -1,0 +1,1620 @@
+{
+    "t_s_passcheck": [
+        {
+            "FreeReward": "2131058,1",
+            "Grade": -1,
+            "Id": 10000,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": ""
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 1,
+            "Id": 10001,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000|2131059,1"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 2,
+            "Id": 10002,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 3,
+            "Id": 10003,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "2032101,1",
+            "Grade": 4,
+            "Id": 10004,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "2032101,2"
+        },
+        {
+            "FreeReward": "-5500,100",
+            "Grade": 5,
+            "Id": 10005,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-5500,200"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 6,
+            "Id": 10006,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 7,
+            "Id": 10007,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 8,
+            "Id": 10008,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 9,
+            "Id": 10009,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208001,150",
+            "Grade": 10,
+            "Id": 10010,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "208001,300|2032201,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 11,
+            "Id": 10011,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208020,1",
+            "Grade": 12,
+            "Id": 10012,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208020,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 13,
+            "Id": 10013,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 14,
+            "Id": 10014,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "2032101,1",
+            "Grade": 15,
+            "Id": 10015,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "2032101,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 16,
+            "Id": 10016,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 17,
+            "Id": 10017,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 18,
+            "Id": 10018,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "4010001,5",
+            "Grade": 19,
+            "Id": 10019,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "4010001,10"
+        },
+        {
+            "FreeReward": "208057,1",
+            "Grade": 20,
+            "Id": 10020,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "208057,2|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 21,
+            "Id": 10021,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208020,1",
+            "Grade": 22,
+            "Id": 10022,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208020,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 23,
+            "Id": 10023,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 24,
+            "Id": 10024,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "-500,100",
+            "Grade": 25,
+            "Id": 10025,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-500,200"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 26,
+            "Id": 10026,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 27,
+            "Id": 10027,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 28,
+            "Id": 10028,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 29,
+            "Id": 10029,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208001,150",
+            "Grade": 30,
+            "Id": 10030,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "208001,300|2032201,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 31,
+            "Id": 10031,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "4010001,5",
+            "Grade": 32,
+            "Id": 10032,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "4010001,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 33,
+            "Id": 10033,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 34,
+            "Id": 10034,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "-5500,100",
+            "Grade": 35,
+            "Id": 10035,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-5500,200"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 36,
+            "Id": 10036,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 37,
+            "Id": 10037,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 38,
+            "Id": 10038,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 39,
+            "Id": 10039,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 40,
+            "Id": 10040,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "3040001,10|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 41,
+            "Id": 10041,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 42,
+            "Id": 10042,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 43,
+            "Id": 10043,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 44,
+            "Id": 10044,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208023,5",
+            "Grade": 45,
+            "Id": 10045,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208023,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 46,
+            "Id": 10046,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 47,
+            "Id": 10047,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 48,
+            "Id": 10048,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 49,
+            "Id": 10049,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208057,1",
+            "Grade": 50,
+            "Id": 10050,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "208057,2|2131059,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 51,
+            "Id": 10051,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 52,
+            "Id": 10052,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 53,
+            "Id": 10053,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 54,
+            "Id": 10054,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208051,1",
+            "Grade": 55,
+            "Id": 10055,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208051,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 56,
+            "Id": 10056,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 57,
+            "Id": 10057,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 58,
+            "Id": 10058,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 59,
+            "Id": 10059,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 60,
+            "Id": 10060,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "3040001,10|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 61,
+            "Id": 10061,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 62,
+            "Id": 10062,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 63,
+            "Id": 10063,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 64,
+            "Id": 10064,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208023,5",
+            "Grade": 65,
+            "Id": 10065,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208023,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 66,
+            "Id": 10066,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 67,
+            "Id": 10067,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 68,
+            "Id": 10068,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 69,
+            "Id": 10069,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "2131059,1",
+            "Grade": 70,
+            "Id": 10070,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "2131059,1|-500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 71,
+            "Id": 10071,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 72,
+            "Id": 10072,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 73,
+            "Id": 10073,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 74,
+            "Id": 10074,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208051,1",
+            "Grade": 75,
+            "Id": 10075,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208051,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 76,
+            "Id": 10076,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 77,
+            "Id": 10077,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 78,
+            "Id": 10078,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 79,
+            "Id": 10079,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 80,
+            "Id": 10080,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "3040001,10|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 81,
+            "Id": 10081,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 82,
+            "Id": 10082,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 83,
+            "Id": 10083,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 84,
+            "Id": 10084,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208023,5",
+            "Grade": 85,
+            "Id": 10085,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208023,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 86,
+            "Id": 10086,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 87,
+            "Id": 10087,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 88,
+            "Id": 10088,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 89,
+            "Id": 10089,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208056,5",
+            "Grade": 90,
+            "Id": 10090,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "208056,10|208057,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 91,
+            "Id": 10091,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 92,
+            "Id": 10092,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 93,
+            "Id": 10093,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 94,
+            "Id": 10094,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208023,5",
+            "Grade": 95,
+            "Id": 10095,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208023,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 96,
+            "Id": 10096,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 97,
+            "Id": 10097,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 98,
+            "Id": 10098,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 99,
+            "Id": 10099,
+            "Index": 5,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 100,
+            "Id": 10100,
+            "Index": 5,
+            "IsTips": 1,
+            "PayReward": "3040001,10|208055,1"
+        },
+        {
+            "FreeReward": "2131058,1",
+            "Grade": -1,
+            "Id": 40000,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": ""
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 1,
+            "Id": 40001,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000|208057,10"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 2,
+            "Id": 40002,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 3,
+            "Id": 40003,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "2032101,1",
+            "Grade": 4,
+            "Id": 40004,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "2032101,2"
+        },
+        {
+            "FreeReward": "-5500,100",
+            "Grade": 5,
+            "Id": 40005,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-5500,200"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 6,
+            "Id": 40006,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 7,
+            "Id": 40007,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 8,
+            "Id": 40008,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 9,
+            "Id": 40009,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208001,150",
+            "Grade": 10,
+            "Id": 40010,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208001,300|2032201,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 11,
+            "Id": 40011,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208020,1",
+            "Grade": 12,
+            "Id": 40012,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208020,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 13,
+            "Id": 40013,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 14,
+            "Id": 40014,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "2032101,1",
+            "Grade": 15,
+            "Id": 40015,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "2032101,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 16,
+            "Id": 40016,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 17,
+            "Id": 40017,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 18,
+            "Id": 40018,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "4010001,5",
+            "Grade": 19,
+            "Id": 40019,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "4010001,10"
+        },
+        {
+            "FreeReward": "208057,1",
+            "Grade": 20,
+            "Id": 40020,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208057,2|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 21,
+            "Id": 40021,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208020,1",
+            "Grade": 22,
+            "Id": 40022,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208020,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 23,
+            "Id": 40023,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 24,
+            "Id": 40024,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "-500,100",
+            "Grade": 25,
+            "Id": 40025,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-500,200"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 26,
+            "Id": 40026,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 27,
+            "Id": 40027,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 28,
+            "Id": 40028,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 29,
+            "Id": 40029,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208001,150",
+            "Grade": 30,
+            "Id": 40030,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208001,300|2032201,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 31,
+            "Id": 40031,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "4010001,5",
+            "Grade": 32,
+            "Id": 40032,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "4010001,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 33,
+            "Id": 40033,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 34,
+            "Id": 40034,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "-5500,100",
+            "Grade": 35,
+            "Id": 40035,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-5500,200"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 36,
+            "Id": 40036,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 37,
+            "Id": 40037,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 38,
+            "Id": 40038,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 39,
+            "Id": 40039,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 40,
+            "Id": 40040,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "3040001,10|2131074,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 41,
+            "Id": 40041,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 42,
+            "Id": 40042,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 43,
+            "Id": 40043,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 44,
+            "Id": 40044,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208023,5",
+            "Grade": 45,
+            "Id": 40045,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208023,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 46,
+            "Id": 40046,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 47,
+            "Id": 40047,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 48,
+            "Id": 40048,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 49,
+            "Id": 40049,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208057,1",
+            "Grade": 50,
+            "Id": 40050,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208057,2|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 51,
+            "Id": 40051,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 52,
+            "Id": 40052,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 53,
+            "Id": 40053,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 54,
+            "Id": 40054,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208051,1",
+            "Grade": 55,
+            "Id": 40055,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208051,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 56,
+            "Id": 40056,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 57,
+            "Id": 40057,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 58,
+            "Id": 40058,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 59,
+            "Id": 40059,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 60,
+            "Id": 40060,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "3040001,10|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 61,
+            "Id": 40061,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 62,
+            "Id": 40062,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 63,
+            "Id": 40063,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 64,
+            "Id": 40064,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208023,5",
+            "Grade": 65,
+            "Id": 40065,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208023,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 66,
+            "Id": 40066,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 67,
+            "Id": 40067,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 68,
+            "Id": 40068,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 69,
+            "Id": 40069,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "2131072,1",
+            "Grade": 70,
+            "Id": 40070,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "2131072,1|2131073,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 71,
+            "Id": 40071,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 72,
+            "Id": 40072,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 73,
+            "Id": 40073,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 74,
+            "Id": 40074,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "208051,1",
+            "Grade": 75,
+            "Id": 40075,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208051,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 76,
+            "Id": 40076,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 77,
+            "Id": 40077,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 78,
+            "Id": 40078,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 79,
+            "Id": 40079,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208067,1",
+            "Grade": 80,
+            "Id": 40080,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208067,2|-5500,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 81,
+            "Id": 40081,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 82,
+            "Id": 40082,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 83,
+            "Id": 40083,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 84,
+            "Id": 40084,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 85,
+            "Id": 40085,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "3040001,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 86,
+            "Id": 40086,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208056,1",
+            "Grade": 87,
+            "Id": 40087,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208056,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 88,
+            "Id": 40088,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 89,
+            "Id": 40089,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208056,5",
+            "Grade": 90,
+            "Id": 40090,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208056,10|208057,1"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 91,
+            "Id": 40091,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-910,50",
+            "Grade": 92,
+            "Id": 40092,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-910,100"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 93,
+            "Id": 40093,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "-1000,100",
+            "Grade": 94,
+            "Id": 40094,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-1000,200"
+        },
+        {
+            "FreeReward": "3040001,5",
+            "Grade": 95,
+            "Id": 40095,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "3040001,10"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 96,
+            "Id": 40096,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208052,1",
+            "Grade": 97,
+            "Id": 40097,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208052,2"
+        },
+        {
+            "FreeReward": "-100,1000000",
+            "Grade": 98,
+            "Id": 40098,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "-100,2000000"
+        },
+        {
+            "FreeReward": "208017,10",
+            "Grade": 99,
+            "Id": 40099,
+            "Index": 0,
+            "IsTips": 0,
+            "PayReward": "208017,20"
+        },
+        {
+            "FreeReward": "208067,1",
+            "Grade": 100,
+            "Id": 40100,
+            "Index": 0,
+            "IsTips": 1,
+            "PayReward": "208067,2|208055,1"
+        }
+    ]
+}

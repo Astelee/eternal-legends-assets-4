@@ -1,0 +1,61 @@
+{
+    "t_s_cardgroupProfile": [
+        {
+            "Agility": "",
+            "Attack": "",
+            "Captain": "",
+            "Conat": "",
+            "Defence": "",
+            "ForceHit": "",
+            "Intellect": "",
+            "Live": "",
+            "MagicAttack": "",
+            "MagicDefence": "",
+            "Parry": "",
+            "Physique": "",
+            "Power": "",
+            "Profile": 0,
+            "StarLevel": 10,
+            "StarLevelMax": 0,
+            "Strengthen": "6001011,1|-700,500|-100,100"
+        },
+        {
+            "Agility": "",
+            "Attack": 100,
+            "Captain": "",
+            "Conat": "",
+            "Defence": 100,
+            "ForceHit": "",
+            "Intellect": "",
+            "Live": 500,
+            "MagicAttack": 100,
+            "MagicDefence": 100,
+            "Parry": "",
+            "Physique": "",
+            "Power": "",
+            "Profile": 1,
+            "StarLevel": 10,
+            "StarLevelMax": 5,
+            "Strengthen": "6001021,1|-700,500|-100,100"
+        },
+        {
+            "Agility": "",
+            "Attack": 300,
+            "Captain": "",
+            "Conat": "",
+            "Defence": 300,
+            "ForceHit": "",
+            "Intellect": "",
+            "Live": 1500,
+            "MagicAttack": 300,
+            "MagicDefence": 300,
+            "Parry": "",
+            "Physique": "",
+            "Power": "",
+            "Profile": 2,
+            "StarLevel": 10,
+            "StarLevelMax": 10,
+            "Strengthen": "6001031,1|-700,500|-100,100"
+        }
+    ]
+}

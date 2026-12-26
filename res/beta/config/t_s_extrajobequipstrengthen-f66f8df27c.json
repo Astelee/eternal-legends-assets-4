@@ -1,0 +1,644 @@
+{
+    "t_s_extrajobequipstrengthen": [
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 7,
+            "NeedEquipLevel": 1,
+            "StrengthenLevel": 1
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 13,
+            "NeedEquipLevel": 1,
+            "StrengthenLevel": 2
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 20,
+            "NeedEquipLevel": 1,
+            "StrengthenLevel": 3
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 27,
+            "NeedEquipLevel": 1,
+            "StrengthenLevel": 4
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 34,
+            "NeedEquipLevel": 1,
+            "StrengthenLevel": 5
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 42,
+            "NeedEquipLevel": 2,
+            "StrengthenLevel": 6
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 51,
+            "NeedEquipLevel": 2,
+            "StrengthenLevel": 7
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 60,
+            "NeedEquipLevel": 2,
+            "StrengthenLevel": 8
+        },
+        {
+            "CostGold": 1000000,
+            "CostItemCount": 10,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 69,
+            "NeedEquipLevel": 2,
+            "StrengthenLevel": 9
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 80,
+            "NeedEquipLevel": 2,
+            "StrengthenLevel": 10
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 90,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 11
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 102,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 12
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 114,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 13
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 127,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 14
+        },
+        {
+            "CostGold": 1500000,
+            "CostItemCount": 15,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 140,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 15
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 155,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 16
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 170,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 17
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 186,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 18
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 203,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 19
+        },
+        {
+            "CostGold": 2000000,
+            "CostItemCount": 20,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 221,
+            "NeedEquipLevel": 3,
+            "StrengthenLevel": 20
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 240,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 21
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 261,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 22
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 282,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 23
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 305,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 24
+        },
+        {
+            "CostGold": 2500000,
+            "CostItemCount": 25,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 330,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 25
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 355,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 26
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 383,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 27
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 412,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 28
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 442,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 29
+        },
+        {
+            "CostGold": 3000000,
+            "CostItemCount": 30,
+            "CostItemId": 208073,
+            "ExtraPropertyPercent": 475,
+            "NeedEquipLevel": 4,
+            "StrengthenLevel": 30
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 489,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 31
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 504,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 32
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 519,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 33
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 534,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 34
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 550,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 35
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 567,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 36
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 583,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 37
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 600,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 38
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 618,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 39
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 636,
+            "NeedEquipLevel": 5,
+            "StrengthenLevel": 40
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 654,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 41
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 673,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 42
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 692,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 43
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 712,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 44
+        },
+        {
+            "CostGold": 4000000,
+            "CostItemCount": 20,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 732,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 45
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 753,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 46
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 774,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 47
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 796,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 48
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 819,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 49
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 842,
+            "NeedEquipLevel": 6,
+            "StrengthenLevel": 50
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 865,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 51
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 889,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 52
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 914,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 53
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 939,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 54
+        },
+        {
+            "CostGold": 5000000,
+            "CostItemCount": 25,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 965,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 55
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 992,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 56
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 1019,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 57
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 1047,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 58
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 1076,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 59
+        },
+        {
+            "CostGold": 6000000,
+            "CostItemCount": 30,
+            "CostItemId": 208074,
+            "ExtraPropertyPercent": 1105,
+            "NeedEquipLevel": 7,
+            "StrengthenLevel": 60
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1129,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 61
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1154,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 62
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1179,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 63
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1205,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 64
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1231,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 65
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1257,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 66
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1284,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 67
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1312,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 68
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1340,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 69
+        },
+        {
+            "CostGold": 15000000,
+            "CostItemCount": 30,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1369,
+            "NeedEquipLevel": 8,
+            "StrengthenLevel": 70
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1398,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 71
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1428,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 72
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1459,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 73
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1490,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 74
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1522,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 75
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1554,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 76
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1587,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 77
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1621,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 78
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1656,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 79
+        },
+        {
+            "CostGold": 17500000,
+            "CostItemCount": 35,
+            "CostItemId": 208075,
+            "ExtraPropertyPercent": 1691,
+            "NeedEquipLevel": 9,
+            "StrengthenLevel": 80
+        }
+    ]
+}

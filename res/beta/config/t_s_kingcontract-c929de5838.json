@@ -1,0 +1,60 @@
+{
+    "t_s_kingcontract": [
+        {
+            "CanAdd": 1,
+            "Description": "可以在任意场景打开市场界面",
+            "Duration": 44640,
+            "Id": 1,
+            "Name": "随身市场",
+            "NeedPoint": 30
+        },
+        {
+            "CanAdd": 1,
+            "Description": "接到悬赏任务后，可选择立即完成",
+            "Duration": 44640,
+            "Id": 2,
+            "Name": "悬赏助手",
+            "NeedPoint": 90
+        },
+        {
+            "CanAdd": 1,
+            "Description": "补充血量时不耗费血包",
+            "Duration": 44640,
+            "Id": 3,
+            "Name": "治疗之力",
+            "NeedPoint": 150
+        },
+        {
+            "CanAdd": 1,
+            "Description": "修行神殿内修行加速不耗费钻石",
+            "Duration": 44640,
+            "Id": 4,
+            "Name": "时间之神",
+            "NeedPoint": 80
+        },
+        {
+            "CanAdd": 1,
+            "Description": "使用扫荡功能不耗费黄金",
+            "Duration": 44640,
+            "Id": 5,
+            "Name": "扫荡免费",
+            "NeedPoint": 100
+        },
+        {
+            "CanAdd": 1,
+            "Description": "每日可领取持续30分钟的强力Buff，只在单人战役、多人副本、地下迷宫和深渊迷宫内生效",
+            "Duration": 44640,
+            "Id": 6,
+            "Name": "属性增强",
+            "NeedPoint": 50
+        },
+        {
+            "CanAdd": 1,
+            "Description": "物理攻击增加10% 物理防御增加10% 魔法攻击增加10% 魔法防御增加10% 生命增加10% 带兵量增加10% 只在单人战役、多人副本、地下迷宫和深渊迷宫内生效",
+            "Duration": 30,
+            "Id": 7,
+            "Name": "属性增强",
+            "NeedPoint": 50
+        }
+    ]
+}
