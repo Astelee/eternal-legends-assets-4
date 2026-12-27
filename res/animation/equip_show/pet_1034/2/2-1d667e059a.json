@@ -1,0 +1,160 @@
+{
+  "frames": {
+    "0000.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0001.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0002.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0003.png": {
+      "frame": { "idx": 0, "x": 1, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0004.png": {
+      "frame": { "idx": 0, "x": 1, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0005.png": {
+      "frame": { "idx": 0, "x": 1, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0006.png": {
+      "frame": { "idx": 0, "x": 1, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0007.png": {
+      "frame": { "idx": 0, "x": 1, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0008.png": {
+      "frame": { "idx": 0, "x": 503, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0009.png": {
+      "frame": { "idx": 0, "x": 503, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0010.png": {
+      "frame": { "idx": 0, "x": 503, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0011.png": {
+      "frame": { "idx": 0, "x": 503, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0012.png": {
+      "frame": { "idx": 0, "x": 503, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0013.png": {
+      "frame": { "idx": 0, "x": 503, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0014.png": {
+      "frame": { "idx": 0, "x": 503, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0015.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 378, "w": 478, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 478, "h": 375 }
+    },
+    "0016.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 378, "w": 478, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 478, "h": 375 }
+    },
+    "0017.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 378, "w": 478, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 478, "h": 375 }
+    },
+    "0018.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 378, "w": 478, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 478, "h": 375 }
+    },
+    "0019.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 1, "w": 489, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 489, "h": 375 }
+    },
+    "0020.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 1, "w": 489, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 489, "h": 375 }
+    },
+    "0021.png": {
+      "frame": { "idx": 0, "x": 1507, "y": 1, "w": 489, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 489, "h": 375 }
+    },
+    "0022.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0023.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0024.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0025.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 1, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0026.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0027.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0028.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    },
+    "0029.png": {
+      "frame": { "idx": 0, "x": 1005, "y": 378, "w": 500, "h": 375 },
+      "sourceSize": { "w": 500, "h": 375 },
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 500, "h": 375 }
+    }
+  },
+  "meta": {
+    "image": "2.png",
+    "prefix": "equip_show/pet_1034/2/",
+    "scale": "1"
+  },
+  "offset": { "posUpY": -19.95, "footX": -114, "footY": -117, "posUpX": 141.6,"posDownX": 115,"posDownY": 180 }
+}
