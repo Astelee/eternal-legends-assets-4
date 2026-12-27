@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 371,
+                "h": 355
+            },
+            "sourceSize": {
+                "w": 371,
+                "h": 383
+            },
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 8,
+                "w": 371,
+                "h": 355
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "./equip_show/mount_starsmoonbrightly_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "posDownY": 281,
+        "footY": -26.95,
+        "posDownX": 257,
+        "footX": 138
+    }
+}

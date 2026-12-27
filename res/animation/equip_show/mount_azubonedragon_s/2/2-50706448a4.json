@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 468,
+                "h": 269
+            },
+            "sourceSize": {
+                "w": 495,
+                "h": 328
+            },
+            "spriteSourceSize": {
+                "x": 17,
+                "y": 59,
+                "w": 468,
+                "h": 269
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "equip_show/mount_azubonedragon_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": 22.95,
+        "footX": 145,
+        "posUpY": 93.05,
+        "posUpX": 357.6
+    }
+}

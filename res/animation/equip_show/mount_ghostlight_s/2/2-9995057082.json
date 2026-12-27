@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 315,
+                "h": 329
+            },
+            "sourceSize": {
+                "w": 365,
+                "h": 394
+            },
+            "spriteSourceSize": {
+                "x": 25,
+                "y": 25,
+                "w": 315,
+                "h": 329
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "./equip_show/mount_ghostlight_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "posUpY": -46.95,
+        "footY": -55.95,
+        "posUpX": 122.6,
+        "footX": -48
+    }
+}

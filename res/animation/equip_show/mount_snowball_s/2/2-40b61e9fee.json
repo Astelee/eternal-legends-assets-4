@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 393,
+                "h": 340
+            },
+            "sourceSize": {
+                "w": 439,
+                "h": 376
+            },
+            "spriteSourceSize": {
+                "x": 1,
+                "y": 36,
+                "w": 393,
+                "h": 340
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "./equip_show/mount_snowball_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": -53,
+        "posUpX": 194.6,
+        "posUpY": -15.95,
+        "footX": 53
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 306,
+                "h": 277
+            },
+            "sourceSize": {
+                "w": 367,
+                "h": 295
+            },
+            "spriteSourceSize": {
+                "x": 20,
+                "y": 6,
+                "w": 306,
+                "h": 277
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "./equip_show/mount_archangel_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": 35,
+        "posUpX": 146.6,
+        "posUpY": 77.05,
+        "footX": 21
+    }
+}

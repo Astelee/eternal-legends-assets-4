@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 333,
+                "h": 379
+            },
+            "sourceSize": {
+                "w": 346,
+                "h": 379
+            },
+            "spriteSourceSize": {
+                "x": 8,
+                "y": 0,
+                "w": 333,
+                "h": 379
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "./equip_show/mount_firebaby_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": -59,
+        "posUpX": 194.6,
+        "posUpY": -15.95,
+        "footX": 19
+    }
+}

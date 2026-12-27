@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 456,
+                "h": 364
+            },
+            "sourceSize": {
+                "w": 528,
+                "h": 421
+            },
+            "spriteSourceSize": {
+                "x": 17,
+                "y": 12,
+                "w": 456,
+                "h": 364
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "equip_show/mount_lovebirds_s/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "footY": -21.45,
+        "footX": 153,
+        "posUpY": 111.05,
+        "posUpX": 357.6
+    }
+}
